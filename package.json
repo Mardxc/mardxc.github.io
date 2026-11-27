@@ -1,0 +1,50 @@
+{
+  "title": "Mardxc - Marca Personal",
+  "name": "mardxc.github.io",
+  "version": "2.0.0",
+  "scripts": {
+    "start": "node_modules/.bin/gulp watch",
+    "build": "node_modules/.bin/gulp",
+    "css": "node_modules/.bin/gulp css",
+    "js": "node_modules/.bin/gulp js",
+    "vendor": "node_modules/.bin/gulp vendor"
+  },
+  "description": "Sitio principal de marca personal de Angel Medina Ferretiz (@mardxcx) con secciones de portafolio Dev (/dev) y 3D & Personalizados en DTF, sublimacion y bordado (/3d).",
+  "keywords": [
+    "mardxc",
+    "portfolio",
+    "software-dev",
+    "impresion-3d",
+    "dtf",
+    "sublimacion",
+    "bordado",
+    "github-pages"
+  ],
+  "homepage": "https://mardxc.github.io",
+  "license": "MIT",
+  "author": "Angel Medina Ferretiz (Mardxc)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Mardxc/mardxc.github.io.git"
+  },
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "5.15.1",
+    "bootstrap": "4.5.3",
+    "jquery": "^3.5.1",
+    "jquery.easing": "^1.4.1",
+    "simple-line-icons": "2.5.5"
+  },
+  "devDependencies": {
+    "browser-sync": "2.26.13",
+    "del": "6.0.0",
+    "gulp": "4.0.2",
+    "gulp-autoprefixer": "7.0.1",
+    "gulp-clean-css": "4.3.0",
+    "gulp-header": "2.0.9",
+    "gulp-plumber": "^1.2.1",
+    "gulp-rename": "2.0.0",
+    "gulp-sass": "4.1.0",
+    "gulp-uglify": "3.0.2",
+    "merge-stream": "2.0.0"
+  }
+}
