@@ -1,330 +1,579 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mardxc — Angel Medina Ferretiz | Software Dev, 3D &amp; Personalizados</title>
+    <meta
+      name="description"
+      content="Marca personal de Angel Medina Ferretiz (@mardxcx): desarrollo de software web y móvil a la medida, impresión 3D y artículos personalizados en DTF, sublimación y bordado desde San Luis Potosí, México."
+    />
+    <meta name="author" content="Angel Medina Ferretiz (Mardxc)" />
 
-<head>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/css/brand.css" />
 
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-  <meta name="description" content="Desarrollador de software freelance, experiencia en aplicaciones moviles y web">
-  <meta name="author" content="Mardxc">
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-EGTPRFRJ6B"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-EGTPRFRJ6B');
+    </script>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top brand-navbar py-3">
+      <div class="container">
+        <a class="navbar-brand d-flex flex-column lh-sm" href="#inicio">
+          <span class="fw-bold text-uppercase" style="letter-spacing: 0.16em;">Mardxc</span>
+          <span class="font-mono text-uppercase" style="font-size: 0.68rem; color: #b3aca3;"
+            >Angel Medina Ferretiz</span
+          >
+        </a>
 
-  <title>Angel Medina Ferretiz - Desarrollador Freelance</title>
+        <button
+          class="navbar-toggler border-0"
+          type="button"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#brandOffcanvas"
+          aria-controls="brandOffcanvas"
+          aria-label="Abrir menú"
+        >
+          <i class="bi bi-list fs-2 text-white"></i>
+        </button>
 
-  <!-- Bootstrap Core CSS -->
-  <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+        <div class="collapse navbar-collapse">
+          <ul class="navbar-nav mx-auto gap-lg-2">
+            <li class="nav-item"><a class="nav-link active" href="#inicio">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="#sobre-mi">Marca Personal</a></li>
+            <li class="nav-item"><a class="nav-link" href="#software">Software Dev</a></li>
+            <li class="nav-item"><a class="nav-link" href="#tres-d">3D &amp; Personalizados</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+          </ul>
+          <div class="d-flex gap-2">
+            <a href="./dev/index.html" class="btn btn-sm btn-outline-light">
+              <i class="bi bi-code-slash me-1"></i> Sitio Dev
+            </a>
+            <a href="./3d/index.html" class="btn btn-sm btn-maker">
+              <i class="bi bi-box-seam me-1"></i> 3D &amp; Custom
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
 
-  <!-- Custom Fonts -->
-  <link href="vendor/fontawesome-free/css/all.min.css" rel="stylesheet" type="text/css">
-  <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,700,300italic,400italic,700italic"
-    rel="stylesheet" type="text/css">
-  <link href="vendor/simple-line-icons/css/simple-line-icons.css" rel="stylesheet">
-
-  <!-- Custom CSS -->
-  <link href="css/stylish-portfolio.min.css" rel="stylesheet">
-  <!-- Global site tag (gtag.js) - Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EGTPRFRJ6B"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-
-    gtag('config', 'G-EGTPRFRJ6B');
-  </script>
-
-</head>
-
-<body id="page-top">
-
-  <!-- Navigation -->
-  <a class="menu-toggle rounded" href="#">
-    <i class="fas fa-bars"></i>
-  </a>
-  <nav id="sidebar-wrapper">
-    <ul class="sidebar-nav">
-      <li class="sidebar-nav-item">
-        <a class="js-scroll-trigger" href="#page-top">Home</a>
-      </li>
-      <li class="sidebar-nav-item">
-        <a class="js-scroll-trigger" href="#about">Conoceme</a>
-      </li>
-      <li class="sidebar-nav-item">
-        <a class="js-scroll-trigger" href="#services">Servicios</a>
-      </li>
-      <li class="sidebar-nav-item">
-        <a class="js-scroll-trigger" href="#portfolio">Portfolio</a>
-      </li>
-      <li class="sidebar-nav-item">
-        <a class="js-scroll-trigger" href="#contact">Contacto</a>
-      </li>
-    </ul>
-  </nav>
-
-  <!-- Header -->
-  <header class="masthead d-flex">
-    <div class="container text-center my-auto">
-      <h1 class="mb-1">Angel Medina Ferretiz</h1>
-      <h3 class="mb-5">
-        <em>Desarrollador Freelance</em>
-      </h3>
-      <a class="btn btn-primary btn-xl js-scroll-trigger" href="#about">Conoceme</a>
-    </div>
-    <div class="overlay"></div>
-  </header>
-
-  <!-- About -->
-  <section class="content-section bg-light" id="about">
-    <div class="container text-center">
-      <div class="row">
-        <div class="col-lg-10 mx-auto">
-          <h2>Programa tus sueños</h2>
-          <p class="lead mb-5">
-            Me dedico a crear paginas y aplicaciones web a tu medida, tambien podemos trabajar juntos para crear la APP
-            que siempre soñaste.
-            ¿Buscas algo rapido? Tambien hay sistemas creados que te pueden interesar.
-          </p>
-          <a class="btn btn-dark btn-xl js-scroll-trigger" href="#services">Que ofrezco</a>
+    <!-- Mobile Offcanvas -->
+    <div
+      class="offcanvas offcanvas-end bg-dark text-white"
+      tabindex="-1"
+      id="brandOffcanvas"
+      aria-labelledby="brandOffcanvasLabel"
+    >
+      <div class="offcanvas-header border-bottom border-secondary border-opacity-25">
+        <h5 class="offcanvas-title text-uppercase" id="brandOffcanvasLabel" style="letter-spacing: 0.14em;">
+          Mardxc
+        </h5>
+        <button
+          type="button"
+          class="btn-close btn-close-white"
+          data-bs-dismiss="offcanvas"
+          aria-label="Cerrar"
+        ></button>
+      </div>
+      <div class="offcanvas-body d-flex flex-column justify-content-between">
+        <ul class="navbar-nav gap-2 fs-5">
+          <li class="nav-item"><a class="nav-link text-white" href="#inicio" data-bs-dismiss="offcanvas">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#sobre-mi" data-bs-dismiss="offcanvas">Marca Personal</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#software" data-bs-dismiss="offcanvas">Software Dev</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#tres-d" data-bs-dismiss="offcanvas">3D &amp; Personalizados</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#contacto" data-bs-dismiss="offcanvas">Contacto</a></li>
+        </ul>
+        <div class="d-grid gap-2 pt-4 border-top border-secondary border-opacity-25">
+          <a href="./dev/index.html" class="btn btn-dev">Ir al Portafolio Dev</a>
+          <a href="./3d/index.html" class="btn btn-maker">Ir a 3D &amp; Personalizados</a>
         </div>
       </div>
     </div>
-  </section>
 
-  <!-- Services -->
-  <section class="content-section bg-primary text-white text-center" id="services">
-    <div class="container">
-      <div class="content-section-heading">
-        <h3 class="text-secondary mb-0">Servicios</h3>
-        <h2 class="mb-5">Que ofrezco</h2>
-      </div>
-      <div class="row">
-        <div class="col-lg-3 col-md-6 mb-5 mb-lg-0">
-          <span class="service-icon rounded-circle mx-auto mb-3">
-            <i class="icon-screen-smartphone"></i>
-          </span>
-          <h4>
-            <strong>APPS moviles</strong>
-          </h4>
-          <p class="text-faded mb-0">¿Tienes en mente el proximo boom de los moviles? Te ayudo hacer realidad tu sueño
-          </p>
-        </div>
-        <div class="col-lg-3 col-md-6 mb-5 mb-lg-0">
-          <span class="service-icon rounded-circle mx-auto mb-3">
-            <i class="icon-pencil"></i>
-          </span>
-          <h4>
-            <strong>Apoyo en el diseño</strong>
-          </h4>
-          <p class="text-faded mb-0">Si no tienes una idea clara de como lucira tu proyecto. No te preocupes te brindo
-            opciones y decides el que mas te guste.</p>
-        </div>
-        <div class="col-lg-3 col-md-6 mb-5 mb-md-0">
-          <span class="service-icon rounded-circle mx-auto mb-3">
-            <i class="fa fa-globe"></i>
-          </span>
-          <h4>
-            <strong>Llega a todo el mundo</strong>
-          </h4>
-          <p class="text-faded mb-0">
-            Publica tu app o sitio en donde todos puedan verla o contactarte
-          </p>
-        </div>
-        <div class="col-lg-3 col-md-6">
-          <span class="service-icon rounded-circle mx-auto mb-3">
-            <i class="fas fa-question"></i>
-          </span>
-          <h4>
-            <strong>¿Tienes dudas? No dudes en preguntar</strong>
-          </h4>
-          <p class="text-faded mb-0">Sigueme en mis redes
-            <a href="http://instagram.com/mardxcx" style="color:wheat;">@mardxcx</a>
-            en Instagram y <a href="https://www.facebook.com/mardxcCoding" style="color:wheat;">mardxcCoding</a>
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Callout -->
-  <!--<section class="callout">
-    <div class="container text-center">
-      <h2 class="mx-auto mb-5">Welcome to
-        <em>your</em>
-        next website!
-      </h2>
-      <a class="btn btn-primary btn-xl" href="https://startbootstrap.com/theme/stylish-portfolio/">Download Now!</a>
-    </div>
-  </section>-->
-
-  <!-- Portfolio -->
-  <section class="content-section" id="portfolio">
-    <div class="container">
-      <div class="content-section-heading text-center">
-        <h3 class="text-secondary mb-0">Portfolio</h3>
-        <h2 class="mb-5">Proyectos recientes</h2>
-      </div>
-      <div class="row no-gutters">
-        <div class="col-lg-6">
-          <a class="portfolio-item" href="#!">
-            <div class="caption">
-              <div class="caption-content">
-                <div class="h2">Sistema de logística</div>
-                <p class="mb-0">Un sistema integral para llevar desde la parte operativa hasta la administrativa en la
-                  logística, incorpora tambien el rastreo GPS de unidades y las muestra en una interfaz amigable</p>
+    <main>
+      <!-- Hero -->
+      <section id="inicio" class="hero-section">
+        <div class="container">
+          <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+              <div class="d-flex flex-wrap gap-2 mb-4">
+                <span class="pillar-tag pillar-tag--dev font-mono">
+                  <i class="bi bi-terminal"></i> Dev
+                </span>
+                <span class="pillar-tag pillar-tag--maker font-mono">
+                  <i class="bi bi-printer"></i> Maker 3D &amp; Custom
+                </span>
+                <span class="pillar-tag font-mono text-white-50">
+                  <i class="bi bi-controller"></i> Gamer
+                </span>
               </div>
-            </div>
-            <img class="img-fluid" src="img/home/logistica-erp.PNG" alt="">
-          </a>
-        </div>
-        <div class="col-lg-6">
-          <a class="portfolio-item" href="#!">
-            <div class="caption">
-              <div class="caption-content">
-                <div class="h2">Gestión de personal</div>
-                <p class="mb-0">Increible aplicación movil para administrar las incidencias del personal. Disponible en
-                  iOS y Android</p>
-              </div>
-            </div>
-            <img class="img-fluid" src="img/home/app-gestion-personal.PNG" alt="">
-          </a>
-        </div>
-        <div class="col-lg-6">
-          <a class="portfolio-item" href="#!">
-            <div class="caption">
-              <div class="caption-content">
-                <div class="h2">Gestión de nóminas</div>
-                <p class="mb-0">Informa a tus empleados sobre su nómina, los empleados podran referir familiares y
-                  amigos, tambien da a conocer la cultura de tu empresa a travez de quiz y sistema de puntos</p>
-              </div>
-            </div>
-            <img class="img-fluid" src="img/home/app-gestion-nomina.PNG" alt="">
-          </a>
-        </div>
-        <div class="col-lg-6">
-          <a class="portfolio-item" href="#!">
-            <div class="caption">
-              <div class="caption-content">
-                <div class="h2">Akire Shop</div>
-                <p class="mb-0">App de ecommerce, en Akire Shop encontrarás lo último en moda, contacta a tus clientes
-                  de forma personalizada y brinda una atención sin igual, lista de favoritos para organizar tus deseos y
-                  recibe notificaciones de nuevas ofertas y mercancia</p>
-              </div>
-            </div>
-            <img class="img-fluid" src="img/home/app-tienda-ropa.PNG" alt="">
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
 
-  <!-- Call to Action -->
-  <section class="content-section bg-primary text-white">
-    <div class="container text-center">
-      <div class="row justify-content-center">
-        <div class="col-12 col-md-8 col-lg-6 pb-5">
-          <!--Form with header-->
-          <form action="https://formspree.io/f/xvovnwwn" method="POST">
-            <div class="card border-primary rounded-0">
-              <div class="card-header p-0">
-                <div class="bg-info text-white text-center py-2">
-                  <h3><i class="fa fa-envelope"></i> Contactame</h3>
-                  <p class="m-0">Con gusto te ayudare</p>
+              <h1 class="display-4 fw-semibold lh-sm mb-3">
+                Código a la medida y piezas físicas personalizadas.
+              </h1>
+              <p class="lead mb-4" style="color: #c5c0b9;">
+                Soy <strong>Angel Medina Ferretiz</strong> (<a
+                  href="https://www.instagram.com/mardxcx/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="font-mono text-white text-decoration-underline"
+                  >@mardxcx</a
+                >), desarrollador de software freelance y maker desde San Luis Potosí, México.
+                Conecto el desarrollo de apps y sistemas web con la creación de piezas en impresión
+                3D y personalizados en DTF, sublimación y bordado.
+              </p>
+
+              <div class="d-flex flex-wrap gap-3 mb-5">
+                <a href="./dev/index.html" class="btn btn-dev">
+                  <i class="bi bi-laptop me-2"></i>Portafolio Software Dev
+                </a>
+                <a href="./3d/index.html" class="btn btn-maker">
+                  <i class="bi bi-box me-2"></i>Landing 3D &amp; Personalizados
+                </a>
+              </div>
+
+              <div class="row g-3 pt-3 border-top border-secondary border-opacity-25">
+                <div class="col-sm-4 col-6">
+                  <div class="font-mono small text-white-50">DIGITAL</div>
+                  <div class="fw-medium">Web, iOS &amp; Android</div>
+                </div>
+                <div class="col-sm-4 col-6">
+                  <div class="font-mono small text-white-50">FÍSICO</div>
+                  <div class="fw-medium">3D, DTF, Sublimación &amp; Bordado</div>
+                </div>
+                <div class="col-sm-4 col-12">
+                  <div class="font-mono small text-white-50">UBICACIÓN</div>
+                  <div class="fw-medium">Río Verde · SLP · Qro</div>
                 </div>
               </div>
-              <div class="card-body p-3">
-                <!--Body-->
-                <div class="form-group">
-                  <div class="input-group mb-2">
-                    <div class="input-group-prepend">
-                      <div class="input-group-text"><i class="fa fa-user text-info"></i></div>
+            </div>
+
+            <div class="col-lg-6">
+              <div class="hero-frame">
+                <img
+                  src="./3d/assets/images/workshop-banner.jpg"
+                  alt="Estación de trabajo híbrida de Angel Medina Ferretiz: desarrollo de software e impresión 3D"
+                />
+                <div class="p-4 d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-3">
+                  <div>
+                    <div class="font-mono small" style="color: #d47f31;">ESTUDIO MARDXC</div>
+                    <div class="small" style="color: #c5c0b9;">
+                      Del editor de código al taller de personalización, todo bajo una misma marca personal.
                     </div>
-                    <input type="text" class="form-control" id="nombre" name="name" placeholder="Nombre y Apellido"
-                      required>
                   </div>
-                </div>
-                <div class="form-group">
-                  <div class="input-group mb-2">
-                    <div class="input-group-prepend">
-                      <div class="input-group-text"><i class="fa fa-envelope text-info"></i></div>
-                    </div>
-                    <input type="email" class="form-control" id="email" name="_replyto" placeholder="ejemplo@gmail.com"
-                      required>
-                  </div>
-                </div>
-                <div class="form-group">
-                  <div class="input-group mb-2">
-                    <div class="input-group-prepend">
-                      <div class="input-group-text"><i class="fa fa-comment text-info"></i></div>
-                    </div>
-                    <textarea class="form-control" placeholder="Envianos tu Mensaje" name="message" required></textarea>
-                  </div>
-                </div>
-
-                <div class="text-center">
-                  <input type="submit" value="Enviar" class="btn btn-info btn-block rounded-0 py-2">
+                  <a href="#sobre-mi" class="btn btn-sm btn-outline-light flex-shrink-0">
+                    Conoce más
+                  </a>
                 </div>
               </div>
-
             </div>
-          </form>
-          <!--Form with header-->
+          </div>
+        </div>
+      </section>
 
+      <!-- About Personal Brand -->
+      <section id="sobre-mi" class="section-surface py-5 py-lg-6">
+        <div class="container py-lg-4">
+          <div class="row justify-content-between align-items-end mb-5 g-4">
+            <div class="col-lg-7">
+              <div class="font-mono small text-uppercase mb-2" style="color: #d47f31;">
+                01 / Marca Personal
+              </div>
+              <h2 class="display-5 mb-0">Dos disciplinas, un mismo enfoque de construcción</h2>
+            </div>
+            <div class="col-lg-5">
+              <p class="mb-0" style="color: #b3aca3;">
+                En Instagram (<a
+                  href="https://www.instagram.com/mardxcx/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-white text-decoration-underline"
+                  >@mardxcx</a
+                >) comparto el proceso detrás de ambos mundos, mientras cada línea de trabajo tiene
+                su espacio dedicado para clientes y encargos.
+              </p>
+            </div>
+          </div>
 
+          <div class="row g-4">
+            <div class="col-md-6">
+              <div class="card card-dark h-100 p-4 p-lg-5">
+                <div class="d-flex align-items-center justify-content-between mb-4">
+                  <span class="pillar-tag pillar-tag--dev font-mono">Pilar 01 · Software</span>
+                  <i class="bi bi-code-square fs-3" style="color: #1d809f;"></i>
+                </div>
+                <h3 class="h3 mb-3">Desarrollo de Software Freelance</h3>
+                <p style="color: #b3aca3;" class="mb-4">
+                  Diseño y programación de páginas web, aplicaciones móviles (iOS y Android) y
+                  sistemas administrativos a la medida: logística con rastreo GPS, gestión de
+                  personal, nóminas y comercio electrónico.
+                </p>
+                <div class="mt-auto d-flex flex-wrap gap-2">
+                  <a href="#software" class="btn btn-outline-light btn-sm">Ver proyectos</a>
+                  <a href="./dev/index.html" class="btn btn-dev btn-sm">Abrir sitio Dev completo</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="card card-dark h-100 p-4 p-lg-5">
+                <div class="d-flex align-items-center justify-content-between mb-4">
+                  <span class="pillar-tag pillar-tag--maker font-mono">Pilar 02 · 3D &amp; Personalizados</span>
+                  <i class="bi bi-boxes fs-3" style="color: #d47f31;"></i>
+                </div>
+                <h3 class="h3 mb-3">Impresión 3D, DTF, Sublimación &amp; Bordado</h3>
+                <p style="color: #b3aca3;" class="mb-4">
+                  Piezas en filamento PLA y resina (coleccionables gamer/anime, setup y litofanías),
+                  además de textiles y artículos personalizados en DTF, sublimación y bordado a través
+                  de <span class="text-white">@mardxcx</span>.
+                </p>
+                <div class="mt-auto d-flex flex-wrap gap-2">
+                  <a href="#tres-d" class="btn btn-outline-light btn-sm">Ver catálogo</a>
+                  <a href="./3d/index.html" class="btn btn-maker btn-sm">Abrir landing 3D completa</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Software Work Reference -->
+      <section id="software" class="py-5 py-lg-6">
+        <div class="container py-lg-4">
+          <div class="row align-items-end justify-content-between mb-5 g-4">
+            <div class="col-lg-7">
+              <div class="font-mono small text-uppercase mb-2" style="color: #6bc4e0;">
+                02 / Trabajo como Desarrollador de Software
+              </div>
+              <h2 class="display-5 mb-2">Aplicaciones y sistemas reales en producción</h2>
+              <p class="mb-0" style="color: #b3aca3;">
+                Resumen del portafolio alojado en el sub-sitio <span class="font-mono">/dev</span>
+                de <span class="font-mono">mardxc.github.io</span>.
+              </p>
+            </div>
+            <div class="col-lg-auto">
+              <a href="./dev/index.html" class="btn btn-dev">
+                Ir al sitio completo de Software <i class="bi bi-arrow-right ms-2"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-md-6 col-lg-3">
+              <div class="card card-dark h-100">
+                <div class="project-thumb">
+                  <img src="./dev/img/home/logistica-erp.PNG" alt="Sistema de logística ERP" />
+                </div>
+                <div class="card-body p-4 d-flex flex-column">
+                  <div class="font-mono small mb-2" style="color: #6bc4e0;">WEB · ERP &amp; GPS</div>
+                  <h3 class="h5 mb-2">Sistema de logística</h3>
+                  <p class="small mb-0" style="color: #b3aca3;">
+                    Control operativo y administrativo integral con rastreo GPS de unidades en interfaz web.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+              <div class="card card-dark h-100">
+                <div class="project-thumb">
+                  <img src="./dev/img/home/app-gestion-personal.PNG" alt="App de gestión de personal" />
+                </div>
+                <div class="card-body p-4 d-flex flex-column">
+                  <div class="font-mono small mb-2" style="color: #6bc4e0;">MÓVIL · iOS &amp; ANDROID</div>
+                  <h3 class="h5 mb-2">Gestión de personal</h3>
+                  <p class="small mb-0" style="color: #b3aca3;">
+                    Aplicación móvil para administrar y dar seguimiento a incidencias del personal.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+              <div class="card card-dark h-100">
+                <div class="project-thumb">
+                  <img src="./dev/img/home/app-gestion-nomina.PNG" alt="App de gestión de nóminas" />
+                </div>
+                <div class="card-body p-4 d-flex flex-column">
+                  <div class="font-mono small mb-2" style="color: #6bc4e0;">EMPRESARIAL · RRHH</div>
+                  <h3 class="h5 mb-2">Gestión de nóminas</h3>
+                  <p class="small mb-0" style="color: #b3aca3;">
+                    Consulta de nómina para empleados, sistema de referidos, quizzes y puntos.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+              <div class="card card-dark h-100">
+                <div class="project-thumb">
+                  <img src="./dev/img/home/app-tienda-ropa.PNG" alt="Akire Shop ecommerce" />
+                </div>
+                <div class="card-body p-4 d-flex flex-column">
+                  <div class="font-mono small mb-2" style="color: #6bc4e0;">ECOMMERCE · MÓVIL</div>
+                  <h3 class="h5 mb-2">Akire Shop</h3>
+                  <p class="small mb-0" style="color: #b3aca3;">
+                    App de comercio electrónico con lista de favoritos, notificaciones y atención directa.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3D & Personalized Work Reference -->
+      <section id="tres-d" class="section-stone py-5 py-lg-6">
+        <div class="container py-lg-4">
+          <div class="row align-items-end justify-content-between mb-5 g-4">
+            <div class="col-lg-7">
+              <div class="font-mono small text-uppercase mb-2" style="color: #d47f31;">
+                03 / Trabajo en 3D y Artículos Personalizados
+              </div>
+              <h2 class="display-5 mb-2">Del archivo digital al objeto y prenda en tus manos</h2>
+              <p class="mb-0 text-muted">
+                Explora la landing dedicada en <span class="font-mono">/3d</span> con piezas en
+                impresión 3D, estampado DTF, sublimación y bordado personalizado vía
+                <a
+                  href="https://www.instagram.com/mardxcx/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="font-mono text-dark text-decoration-underline"
+                  >@mardxcx</a
+                >.
+              </p>
+            </div>
+            <div class="col-lg-auto">
+              <a href="./3d/index.html" class="btn btn-dark">
+                Ir a la Landing de 3D &amp; Personalizados <i class="bi bi-arrow-right ms-2"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-md-6 col-lg-3">
+              <div class="card card-stone h-100">
+                <div class="project-thumb">
+                  <img src="./3d/assets/images/hero-3d-1.jpg" alt="Figuras, soportes y litofanías en impresión 3D" />
+                </div>
+                <div class="card-body p-4 d-flex flex-column">
+                  <div class="font-mono small text-uppercase mb-2" style="color: #d47f31;">
+                    Impresión 3D
+                  </div>
+                  <h3 class="h5 mb-2">Figuras, Setup &amp; Litofanías</h3>
+                  <p class="small text-muted mb-3">
+                    Coleccionables gamer/anime, soportes de escritorio, llaveros y lámparas con foto en PLA y resina.
+                  </p>
+                  <a href="./3d/index.html#coleccion" class="mt-auto fw-medium small text-dark">
+                    Ver en Landing 3D →
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+              <div class="card card-stone h-100">
+                <div class="project-thumb">
+                  <img src="./3d/assets/images/custom-dtf.jpg" alt="Playeras y tote bags estampadas con DTF" />
+                </div>
+                <div class="card-body p-4 d-flex flex-column">
+                  <div class="font-mono small text-uppercase mb-2" style="color: #d47f31;">
+                    DTF Textil
+                  </div>
+                  <h3 class="h5 mb-2">Playeras, Hoodies &amp; Totes</h3>
+                  <p class="small text-muted mb-3">
+                    Estampado full color de alta durabilidad sobre prendas claras u oscuras, desde una pieza o por lote.
+                  </p>
+                  <a href="./3d/index.html#coleccion" class="mt-auto fw-medium small text-dark">
+                    Explorar DTF →
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+              <div class="card card-stone h-100">
+                <div class="project-thumb">
+                  <img src="./3d/assets/images/custom-sublimacion.jpg" alt="Tazas, termos y mousepads personalizados por sublimación" />
+                </div>
+                <div class="card-body p-4 d-flex flex-column">
+                  <div class="font-mono small text-uppercase mb-2" style="color: #d47f31;">
+                    Sublimación
+                  </div>
+                  <h3 class="h5 mb-2">Tazas, Termos &amp; Mousepads</h3>
+                  <p class="small text-muted mb-3">
+                    Impresión permanente integrada al material para regalos, escritorios y kits de marca.
+                  </p>
+                  <a href="./3d/index.html#coleccion" class="mt-auto fw-medium small text-dark">
+                    Explorar Sublimación →
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+              <div class="card card-stone h-100">
+                <div class="project-thumb">
+                  <img src="./3d/assets/images/custom-bordado.jpg" alt="Gorras y prendas con bordado personalizado" />
+                </div>
+                <div class="card-body p-4 d-flex flex-column">
+                  <div class="font-mono small text-uppercase mb-2" style="color: #d47f31;">
+                    Bordado
+                  </div>
+                  <h3 class="h5 mb-2">Gorras, Polos &amp; Parches</h3>
+                  <p class="small text-muted mb-3">
+                    Bordado computarizado con hilo de alta resistencia y relieve profesional para logotipos y diseños.
+                  </p>
+                  <a href="./3d/index.html#cotizar" class="mt-auto fw-medium small text-dark">
+                    Cotizar bordado →
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact & Links -->
+      <section id="contacto" class="py-5 py-lg-6">
+        <div class="container py-lg-4">
+          <div class="row g-5 align-items-start">
+            <div class="col-lg-5">
+              <div class="font-mono small text-uppercase mb-2" style="color: #d47f31;">
+                04 / Contacto directo
+              </div>
+              <h2 class="display-5 mb-3">¿Proyecto de software o artículo personalizado?</h2>
+              <p style="color: #b3aca3;" class="mb-4">
+                Atiendo proyectos freelance de desarrollo web/móvil y encargos de impresión 3D, DTF,
+                sublimación y bordado desde Río Verde y San Luis Potosí, México.
+              </p>
+
+              <div class="mb-4">
+                <div class="font-mono small text-white-50 mb-2">CUENTAS Y REDES</div>
+                <div class="d-flex flex-wrap gap-2">
+                  <a
+                    href="https://www.instagram.com/mardxcx/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-btn"
+                    title="Instagram @mardxcx"
+                  >
+                    <i class="bi bi-instagram"></i>
+                  </a>
+                  <a
+                    href="https://www.facebook.com/mardxcCoding"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-btn"
+                    title="Facebook mardxcCoding"
+                  >
+                    <i class="bi bi-facebook"></i>
+                  </a>
+                  <a
+                    href="https://www.linkedin.com/in/mardxc/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-btn"
+                    title="LinkedIn Mardxc"
+                  >
+                    <i class="bi bi-linkedin"></i>
+                  </a>
+                </div>
+                <div class="small mt-3" style="color: #b3aca3;">
+                  Instagram oficial (Dev + 3D + Personalizados):
+                  <a
+                    href="https://www.instagram.com/mardxcx/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="text-white text-decoration-underline"
+                    >@mardxcx</a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-7">
+              <div class="card card-dark p-4 p-lg-5">
+                <form action="https://formspree.io/f/xvovnwwn" method="POST">
+                  <input type="hidden" name="origen" value="sitio-padre-mardxc" />
+                  <div class="row g-3">
+                    <div class="col-md-6">
+                      <label class="form-label small text-uppercase font-mono">Nombre</label>
+                      <input
+                        type="text"
+                        name="name"
+                        class="form-control form-control-dark"
+                        placeholder="Tu nombre"
+                        required
+                      />
+                    </div>
+                    <div class="col-md-6">
+                      <label class="form-label small text-uppercase font-mono">Correo</label>
+                      <input
+                        type="email"
+                        name="_replyto"
+                        class="form-control form-control-dark"
+                        placeholder="tu@correo.com"
+                        required
+                      />
+                    </div>
+                    <div class="col-12">
+                      <label class="form-label small text-uppercase font-mono">Área de interés</label>
+                      <select name="area" class="form-select form-select-dark">
+                        <option value="Software / App / Web">Desarrollo de Software (Web / App / Sistema)</option>
+                        <option value="Impresion 3D">Impresión 3D (Figuras / Setup / Litofanías)</option>
+                        <option value="DTF / Sublimacion / Bordado">Personalizados (DTF / Sublimación / Bordado)</option>
+                        <option value="Ambos / Colaboracion">Colaboración / Otro tema</option>
+                      </select>
+                    </div>
+                    <div class="col-12">
+                      <label class="form-label small text-uppercase font-mono">Mensaje</label>
+                      <textarea
+                        name="message"
+                        rows="4"
+                        class="form-control form-control-dark"
+                        placeholder="Cuéntame brevemente qué necesitas construir, imprimir o personalizar..."
+                        required
+                      ></textarea>
+                    </div>
+                    <div class="col-12 d-flex justify-content-end">
+                      <button type="submit" class="btn btn-maker px-5">Enviar mensaje</button>
+                    </div>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-4 border-top border-secondary border-opacity-25">
+      <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3 small" style="color: #837a6d;">
+        <div>&copy; 2026 Mardxc — Angel Medina Ferretiz. San Luis Potosí, México.</div>
+        <div class="d-flex gap-4">
+          <a href="./dev/index.html" class="text-white-50">Sitio Desarrollador</a>
+          <a href="./3d/index.html" class="text-white-50">Landing 3D &amp; Personalizados</a>
         </div>
       </div>
-      <!--<a href="#!" class="btn btn-xl btn-light mr-4">Click Me!</a>
-      <a href="#!" class="btn btn-xl btn-dark">Look at Me!</a>-->
-    </div>
-  </section>
+    </footer>
 
-  <!-- Map -->
-  <div id="contact" class="map">
-    <iframe
-      src="https://maps.google.com/maps?width=100%25&amp;height=600&amp;hl=es&amp;q=nuevo%20carrillo%20queretaro+(Angel%20Medina%20Ferretiz%20-%20Mardxc)&amp;t=&amp;z=14&amp;ie=UTF8&amp;iwloc=B&amp;output=embed"></iframe>
-    <br />
-    <small>
-      <a
-        href="src=https://maps.google.com/maps?width=100%25&amp;height=600&amp;hl=es&amp;q=nuevo%20carrillo%20queretaro+(Angel%20Medina%20Ferretiz%20-%20Mardxc)&amp;t=&amp;z=14&amp;ie=UTF8&amp;iwloc=B&amp;output=embed"></a>
-    </small>
-  </div>
-
-  <!-- Footer -->
-  <footer class="footer text-center">
-    <div class="container">
-      <ul class="list-inline mb-5">
-        <li class="list-inline-item">
-          <a class="social-link rounded-circle text-white mr-3" href="https://www.facebook.com/mardxcCoding">
-            <i class="icon-social-facebook"></i>
-          </a>
-        </li>
-        <li class="list-inline-item">
-          <a class="social-link rounded-circle text-white mr-3" href="https://www.linkedin.com/in/mardxc/">
-            <i class="icon-social-linkedin"></i>
-          </a>
-        </li>
-        <li class="list-inline-item">
-          <a class="social-link rounded-circle text-white" href="https://www.instagram.com/mardxcx/">
-            <i class="icon-social-instagram"></i>
-          </a>
-        </li>
-      </ul>
-      <p class="text-muted small mb-0">Copyright &copy; Mardxc 2021</p>
-    </div>
-  </footer>
-
-  <!-- Scroll to Top Button-->
-  <a class="scroll-to-top rounded js-scroll-trigger" href="#page-top">
-    <i class="fas fa-angle-up"></i>
-  </a>
-
-  <!-- Bootstrap core JavaScript -->
-  <script src="vendor/jquery/jquery.min.js"></script>
-  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-
-  <!-- Plugin JavaScript -->
-  <script src="vendor/jquery-easing/jquery.easing.min.js"></script>
-
-  <!-- Custom scripts for this template -->
-  <script src="js/stylish-portfolio.min.js"></script>
-
-</body>
-
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./assets/js/brand.js"></script>
+  </body>
 </html>

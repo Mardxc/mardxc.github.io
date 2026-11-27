@@ -1,0 +1,1006 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mardxc 3D &amp; Personalizados — Impresión 3D, DTF, Sublimación y Bordado</title>
+    <meta
+      name="description"
+      content="Impresión 3D y artículos personalizados en DTF, sublimación y bordado en San Luis Potosí y Río Verde: figuras, setup, playeras, gorras, tazas y regalos a medida por @mardxcx."
+    />
+
+    <!-- Bootstrap 5 + Bootstrap Icons + Swiper (basado en plantilla Furnish) -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-EGTPRFRJ6B"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-EGTPRFRJ6B');
+    </script>
+  </head>
+  <body>
+    <!-- Barra puente hacia el sitio padre de Marca Personal -->
+    <div class="brand-bridge-bar py-2 px-4">
+      <div class="container-fluid d-flex flex-wrap justify-content-between align-items-center gap-2">
+        <a href="../index.html" class="d-inline-flex align-items-center gap-2">
+          <i class="bi bi-arrow-left"></i>
+          <span>Volver a <strong>Mardxc · Marca Personal</strong></span>
+        </a>
+        <div class="d-flex align-items-center gap-3">
+          <a href="../dev/index.html" class="d-none d-sm-inline">Ver Portafolio Software Dev</a>
+          <span class="text-secondary fw-semibold">Río Verde · SLP, México</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navbar (estilo Furnish) -->
+    <nav class="navbar navbar-expand-lg bg-white shadow-sm px-4 py-3 navbar-custom sticky-top">
+      <div class="container-fluid px-0">
+        <a class="navbar-brand" href="#inicio">
+          <span class="d-flex flex-column text-uppercase text-xs fw-bold lh-sm">
+            <span style="letter-spacing: 0.12rem;">Mardxc</span>
+            <span>3D &amp; Custom</span>
+          </span>
+        </a>
+
+        <div class="mx-auto d-lg-block d-none">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#inicio">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#coleccion">Colección</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#tecnicas">Técnicas</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#taller">Taller</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#proceso">Personalizados</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#cotizar">Cotizar</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="d-flex align-items-center gap-4">
+          <a
+            href="https://www.instagram.com/mardxcx/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="d-none d-md-flex align-items-center gap-2 fw-bold text-dark"
+          >
+            <i class="bi bi-instagram text-secondary"></i>
+            <span>@mardxcx</span>
+          </a>
+          <a
+            data-bs-toggle="offcanvas"
+            href="#offcanvasMenu"
+            role="button"
+            aria-controls="offcanvasMenu"
+            aria-label="Abrir navegación"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              fill="currentColor"
+              class="bi bi-list"
+              viewBox="0 0 16 16"
+            >
+              <path
+                fill-rule="evenodd"
+                d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <main id="inicio">
+      <!-- Hero Slider (estructura #swiper-6 de la plantilla) -->
+      <section class="py-lg-8 pt-6">
+        <div class="container">
+          <div class="row justify-content-center">
+            <div class="col-xxl-10 col-12">
+              <div
+                class="swiper-container swiper"
+                id="heroSwiper"
+                data-speed="800"
+                data-space-between="40"
+                data-pagination="true"
+                data-navigation="true"
+                data-autoplay="true"
+                data-autoplay-delay="4500"
+                data-effect="slide"
+              >
+                <div class="swiper-wrapper">
+                  <!-- Slide 1 -->
+                  <div class="swiper-slide">
+                    <div class="position-relative hero-slide-card">
+                      <img
+                        src="./assets/images/hero-3d-1.jpg"
+                        alt="Soporte geométrico para control y busto coleccionable impreso en 3D"
+                        class="hero-slide-img"
+                      />
+                      <div class="position-absolute top-0 start-0 w-100 text-center hero-overlay-top">
+                        <span class="fs-5 fst-italic text-secondary d-block mb-1"
+                          >Coleccionables &amp; Setup Gamer</span
+                        >
+                        <h1 class="display-4 lh-1 mb-0">Figuras y soportes impresos en 3D</h1>
+                      </div>
+                      <div class="position-absolute bottom-0 start-0 w-100 text-center hero-overlay-bottom">
+                        <p class="d-none d-md-block mb-3 mx-auto" style="max-width: 560px;">
+                          Piezas en filamento PLA y resina de alta definición para tu escritorio o
+                          vitrina, inspiradas en tus sagas favoritas.
+                        </p>
+                        <a href="#coleccion" class="btn btn-primary">Ver colección</a>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Slide 2 -->
+                  <div class="swiper-slide">
+                    <div class="position-relative hero-slide-card">
+                      <img
+                        src="./assets/images/custom-dtf.jpg"
+                        alt="Playera negra y tote bag personalizados con estampado DTF"
+                        class="hero-slide-img"
+                      />
+                      <div class="position-absolute top-0 start-0 w-100 text-center hero-overlay-top">
+                        <span class="fs-5 fst-italic text-secondary d-block mb-1"
+                          >DTF, Sublimación &amp; Bordado</span
+                        >
+                        <h2 class="display-4 lh-1 mb-0">Prendas y artículos personalizados</h2>
+                      </div>
+                      <div class="position-absolute bottom-0 start-0 w-100 text-center hero-overlay-bottom">
+                        <p class="d-none d-md-block mb-3 mx-auto" style="max-width: 560px;">
+                          Playeras, gorras, tote bags, tazas, termos y mousepads personalizados
+                          desde 1 pieza o por lote con acabado profesional.
+                        </p>
+                        <a href="#coleccion" class="btn btn-primary">Explorar personalizados</a>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Slide 3 -->
+                  <div class="swiper-slide">
+                    <div class="position-relative hero-slide-card">
+                      <img
+                        src="./assets/images/hero-3d-2.jpg"
+                        alt="Kit de escritorio minimalista impreso en 3D: base de audífonos y organizador"
+                        class="hero-slide-img"
+                      />
+                      <div class="position-absolute top-0 start-0 w-100 text-center hero-overlay-top">
+                        <span class="fs-5 fst-italic text-secondary d-block mb-1"
+                          >Organización de Escritorio</span
+                        >
+                        <h2 class="display-4 lh-1 mb-0">Accesorios funcionales para tu setup</h2>
+                      </div>
+                      <div class="position-absolute bottom-0 start-0 w-100 text-center hero-overlay-bottom">
+                        <p class="d-none d-md-block mb-3 mx-auto" style="max-width: 560px;">
+                          Bases para audífonos, organizadores modulares y charolas minimalistas
+                          diseñadas para mantener limpio tu espacio de trabajo.
+                        </p>
+                        <a href="#coleccion" class="btn btn-primary">Explorar piezas</a>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Slide 4 -->
+                  <div class="swiper-slide">
+                    <div class="position-relative hero-slide-card">
+                      <img
+                        src="./assets/images/custom-bordado.jpg"
+                        alt="Gorra negra y playera tipo polo con bordado personalizado"
+                        class="hero-slide-img"
+                      />
+                      <div class="position-absolute top-0 start-0 w-100 text-center hero-overlay-top">
+                        <span class="fs-5 fst-italic text-secondary d-block mb-1"
+                          >Hecho bajo pedido</span
+                        >
+                        <h2 class="display-4 lh-1 mb-0">Regalos, marcas y bordado a medida</h2>
+                      </div>
+                      <div class="position-absolute bottom-0 start-0 w-100 text-center hero-overlay-bottom">
+                        <p class="d-none d-md-block mb-3 mx-auto" style="max-width: 560px;">
+                          Bordado computarizado en gorras y polos, litofanías 3D con tus fotos y
+                          kits personalizados en Río Verde, SLP y envíos a todo México.
+                        </p>
+                        <a href="#cotizar" class="btn btn-primary">Cotizar encargo</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="swiper-pagination mt-4 position-static"></div>
+                <div class="swiper-navigation d-none d-md-block">
+                  <div class="swiper-button-prev"></div>
+                  <div class="swiper-button-next"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Colección Destacada (estructura #swiper-3 + catálogo filtrable) -->
+      <section id="coleccion" class="py-lg-10 py-6 mx-3 mx-lg-0 bg-white">
+        <div class="container">
+          <div class="row mb-md-6 mb-4 align-items-end justify-content-between g-4">
+            <div class="col-lg-5">
+              <h2 class="display-4 mb-3">Colección destacada</h2>
+              <p class="mb-0 lead text-muted">
+                Piezas impresas en 3D y artículos personalizados en DTF, sublimación y bordado.
+                Cada encargo se fabrica bajo pedido en el diseño, talla o color que elijas.
+              </p>
+            </div>
+            <div class="col-lg-auto">
+              <div class="d-flex flex-wrap gap-2" role="group" aria-label="Filtrar por técnica">
+                <button type="button" class="btn btn-sm btn-primary active" data-filter="all">
+                  Todos
+                </button>
+                <button type="button" class="btn btn-sm btn-outline-dark" data-filter="3d">
+                  Impresión 3D
+                </button>
+                <button type="button" class="btn btn-sm btn-outline-dark" data-filter="dtf">
+                  DTF
+                </button>
+                <button type="button" class="btn btn-sm btn-outline-dark" data-filter="sublimacion">
+                  Sublimación
+                </button>
+                <button type="button" class="btn btn-sm btn-outline-dark" data-filter="bordado">
+                  Bordado
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="row g-4">
+            <!-- Card 1 (3D) -->
+            <div class="col-sm-6 col-lg-4" data-category="3d">
+              <div class="card product-card h-100">
+                <div class="product-thumb-wrap">
+                  <img
+                    src="./assets/images/hero-3d-1.jpg"
+                    alt="Soporte geométrico para control y busto de colección"
+                  />
+                </div>
+                <div class="card-body p-4 d-flex flex-column">
+                  <p class="text-muted text-uppercase text-xs mb-2">Impresión 3D · Gamer &amp; Anime</p>
+                  <h3 class="h5 mb-2">Soporte para control + Busto</h3>
+                  <p class="text-muted small mb-3">
+                    Base geométrica en PLA bicolor y figuras detalladas en resina o PLA fino listas
+                    para exhibir o pintar.
+                  </p>
+                  <div class="mt-auto d-flex justify-content-between align-items-center">
+                    <span class="small fw-semibold text-secondary">Bajo pedido · PLA / Resina</span>
+                    <a
+                      href="#cotizar"
+                      class="btn btn-primary btn-sm"
+                      data-quote-item="Soporte para control / Busto coleccionable"
+                      data-quote-tech="Impresión 3D"
+                    >
+                      Cotizar
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 2 (3D) -->
+            <div class="col-sm-6 col-lg-4" data-category="3d">
+              <div class="card product-card h-100">
+                <div class="product-thumb-wrap">
+                  <img
+                    src="./assets/images/hero-3d-2.jpg"
+                    alt="Kit organizador de escritorio en impresión 3D"
+                  />
+                </div>
+                <div class="card-body p-4 d-flex flex-column">
+                  <p class="text-muted text-uppercase text-xs mb-2">Impresión 3D · Setup &amp; Desk</p>
+                  <h3 class="h5 mb-2">Kit modular de escritorio</h3>
+                  <p class="text-muted small mb-3">
+                    Soporte minimalista para audífonos, vaso geométrico para herramientas y charola
+                    acanalada en tonos mate.
+                  </p>
+                  <div class="mt-auto d-flex justify-content-between align-items-center">
+                    <span class="small fw-semibold text-secondary">Colores a elegir</span>
+                    <a
+                      href="#cotizar"
+                      class="btn btn-primary btn-sm"
+                      data-quote-item="Kit modular de escritorio 3D"
+                      data-quote-tech="Impresión 3D"
+                    >
+                      Cotizar
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 3 (3D) -->
+            <div class="col-sm-6 col-lg-4" data-category="3d">
+              <div class="card product-card h-100">
+                <div class="product-thumb-wrap">
+                  <img
+                    src="./assets/images/hero-3d-3.jpg"
+                    alt="Lámpara litofanía y llaveros personalizados en 3D"
+                  />
+                </div>
+                <div class="card-body p-4 d-flex flex-column">
+                  <p class="text-muted text-uppercase text-xs mb-2">Impresión 3D · Regalos</p>
+                  <h3 class="h5 mb-2">Litofanía con foto &amp; Placas</h3>
+                  <p class="text-muted small mb-3">
+                    Lámpara cilíndrica que revela tu fotografía al encenderse, además de placas de
+                    escritorio y llaveros con nombre o logo.
+                  </p>
+                  <div class="mt-auto d-flex justify-content-between align-items-center">
+                    <span class="small fw-semibold text-secondary">100% Personalizable</span>
+                    <a
+                      href="#cotizar"
+                      class="btn btn-primary btn-sm"
+                      data-quote-item="Litofanía / Placa / Llaveros personalizados 3D"
+                      data-quote-tech="Impresión 3D"
+                    >
+                      Cotizar
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 4 (DTF) -->
+            <div class="col-sm-6 col-lg-4" data-category="dtf">
+              <div class="card product-card h-100">
+                <div class="product-thumb-wrap">
+                  <img
+                    src="./assets/images/custom-dtf.jpg"
+                    alt="Playera negra y tote bag estampadas con técnica DTF"
+                  />
+                </div>
+                <div class="card-body p-4 d-flex flex-column">
+                  <p class="text-muted text-uppercase text-xs mb-2">DTF Textil · Prendas</p>
+                  <h3 class="h5 mb-2">Playeras, Hoodies &amp; Tote Bags</h3>
+                  <p class="text-muted small mb-3">
+                    Estampado Direct-to-Film con colores vivos, detalle fino y excelente elasticidad
+                    sobre algodón o poliéster claro y oscuro.
+                  </p>
+                  <div class="mt-auto d-flex justify-content-between align-items-center">
+                    <span class="small fw-semibold text-secondary">Desde 1 pieza o por lote</span>
+                    <a
+                      href="#cotizar"
+                      class="btn btn-primary btn-sm"
+                      data-quote-item="Playera / Sudadera / Tote bag en DTF"
+                      data-quote-tech="DTF Textil"
+                    >
+                      Cotizar
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 5 (Sublimación) -->
+            <div class="col-sm-6 col-lg-4" data-category="sublimacion">
+              <div class="card product-card h-100">
+                <div class="product-thumb-wrap">
+                  <img
+                    src="./assets/images/custom-sublimacion.jpg"
+                    alt="Taza cerámica, termo metálico y mousepad personalizados por sublimación"
+                  />
+                </div>
+                <div class="card-body p-4 d-flex flex-column">
+                  <p class="text-muted text-uppercase text-xs mb-2">Sublimación · Regalos &amp; Setup</p>
+                  <h3 class="h5 mb-2">Tazas, Termos &amp; Mousepads</h3>
+                  <p class="text-muted small mb-3">
+                    Impresión full color integrada al recubrimiento sin relieve ni deslavado. Ideal
+                    para setups, eventos, empresas y regalos.
+                  </p>
+                  <div class="mt-auto d-flex justify-content-between align-items-center">
+                    <span class="small fw-semibold text-secondary">Full color permanente</span>
+                    <a
+                      href="#cotizar"
+                      class="btn btn-primary btn-sm"
+                      data-quote-item="Taza / Termo / Mousepad en Sublimación"
+                      data-quote-tech="Sublimación"
+                    >
+                      Cotizar
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 6 (Bordado) -->
+            <div class="col-sm-6 col-lg-4" data-category="bordado">
+              <div class="card product-card h-100">
+                <div class="product-thumb-wrap">
+                  <img
+                    src="./assets/images/custom-bordado.jpg"
+                    alt="Gorra estructurada y playera polo con bordado personalizado"
+                  />
+                </div>
+                <div class="card-body p-4 d-flex flex-column">
+                  <p class="text-muted text-uppercase text-xs mb-2">Bordado · Acabado Premium</p>
+                  <h3 class="h5 mb-2">Gorras, Polos &amp; Parches</h3>
+                  <p class="text-muted small mb-3">
+                    Bordado computarizado con hilo de alta resistencia para logotipos, iniciales o
+                    emblemas con relieve real y gran durabilidad.
+                  </p>
+                  <div class="mt-auto d-flex justify-content-between align-items-center">
+                    <span class="small fw-semibold text-secondary">Ponchado a la medida</span>
+                    <a
+                      href="#cotizar"
+                      class="btn btn-primary btn-sm"
+                      data-quote-item="Gorra / Polo / Parche en Bordado"
+                      data-quote-tech="Bordado"
+                    >
+                      Cotizar
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 7 (3D) -->
+            <div class="col-sm-6 col-lg-4" data-category="3d">
+              <div class="card product-card h-100">
+                <div class="product-thumb-wrap">
+                  <img
+                    src="./assets/images/prod-3d-4.jpg"
+                    alt="Dragón articulado y set de posavasos hexagonales impresos en 3D"
+                  />
+                </div>
+                <div class="card-body p-4 d-flex flex-column">
+                  <p class="text-muted text-uppercase text-xs mb-2">Impresión 3D · Decoración</p>
+                  <h3 class="h5 mb-2">Articulados &amp; Posavasos</h3>
+                  <p class="text-muted small mb-3">
+                    Figuras articuladas de escritorio y sets de posavasos hexagonales con acabado
+                    mate o bicolor.
+                  </p>
+                  <div class="mt-auto d-flex justify-content-between align-items-center">
+                    <span class="small fw-semibold text-secondary">Varios acabados</span>
+                    <a
+                      href="#cotizar"
+                      class="btn btn-primary btn-sm"
+                      data-quote-item="Figura articulada / Set de posavasos 3D"
+                      data-quote-tech="Impresión 3D"
+                    >
+                      Cotizar
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 8 (3D) -->
+            <div class="col-sm-6 col-lg-4" data-category="3d">
+              <div class="card product-card h-100">
+                <div class="product-thumb-wrap">
+                  <img
+                    src="./assets/images/workshop-banner.jpg"
+                    alt="Accesorios personalizados para setups de programación y gaming"
+                  />
+                </div>
+                <div class="card-body p-4 d-flex flex-column">
+                  <p class="text-muted text-uppercase text-xs mb-2">Impresión 3D · Setup &amp; Dev</p>
+                  <h3 class="h5 mb-2">Soportes y organizadores a medida</h3>
+                  <p class="text-muted small mb-3">
+                    Adaptadores, clips para cables, bases para laptop o controles pensados para tu
+                    escritorio real.
+                  </p>
+                  <div class="mt-auto d-flex justify-content-between align-items-center">
+                    <span class="small fw-semibold text-secondary">Diseño a medida</span>
+                    <a
+                      href="#cotizar"
+                      class="btn btn-primary btn-sm"
+                      data-quote-item="Accesorio para setup a medida 3D"
+                      data-quote-tech="Impresión 3D"
+                    >
+                      Cotizar
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 9 (3D) -->
+            <div class="col-sm-6 col-lg-4" data-category="3d">
+              <div class="card product-card h-100">
+                <div class="product-thumb-wrap d-flex align-items-center justify-content-center p-4 bg-stone">
+                  <div class="text-center">
+                    <i class="bi bi-file-earmark-code display-4 text-secondary d-block mb-2"></i>
+                    <span class="text-uppercase text-xs fw-bold">Archivo .STL / .OBJ / Vector</span>
+                  </div>
+                </div>
+                <div class="card-body p-4 d-flex flex-column">
+                  <p class="text-muted text-uppercase text-xs mb-2">Servicio · Tu Propio Diseño</p>
+                  <h3 class="h5 mb-2">¿Ya tienes tu archivo o diseño?</h3>
+                  <p class="text-muted small mb-3">
+                    Envíanos tu modelo 3D, PNG o vector y revisamos medidas, material y técnica ideal
+                    (3D, DTF, sublimación o bordado) para cotizarte rápido.
+                  </p>
+                  <div class="mt-auto d-flex justify-content-between align-items-center">
+                    <span class="small fw-semibold text-secondary">Cotización sin costo</span>
+                    <a
+                      href="#cotizar"
+                      class="btn btn-primary btn-sm"
+                      data-quote-item="Producción con archivo o diseño propio"
+                      data-quote-tech="Varias técnicas / Kit personalizado"
+                    >
+                      Enviar idea
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Técnicas de Personalización -->
+      <section id="tecnicas" class="py-lg-9 py-6 bg-stone border-top border-bottom">
+        <div class="container">
+          <div class="row mb-5 align-items-end justify-content-between g-3">
+            <div class="col-lg-7">
+              <span class="text-secondary text-uppercase text-xs fw-bold d-block mb-2"
+                >4 técnicas en un solo taller</span
+              >
+              <h2 class="display-5 mb-0">¿Qué técnica conviene para tu idea?</h2>
+            </div>
+            <div class="col-lg-5">
+              <p class="text-muted mb-0">
+                Combinamos fabricación aditiva y personalización textil/promocional para armar desde
+                un regalo único hasta kits completos para marcas o eventos.
+              </p>
+            </div>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-md-6 col-lg-3">
+              <div class="card border h-100 p-4 bg-white">
+                <div class="mb-3 text-secondary">
+                  <i class="bi bi-box-seam fs-2"></i>
+                </div>
+                <h3 class="h5 mb-2">Impresión 3D</h3>
+                <p class="text-muted small mb-3">
+                  Objetos sólidos, coleccionables, piezas funcionales y litofanías con relieve en PLA,
+                  PETG o resina.
+                </p>
+                <span class="mt-auto text-xs text-uppercase fw-bold text-dark">
+                  Figuras · Setup · Llaveros
+                </span>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+              <div class="card border h-100 p-4 bg-white">
+                <div class="mb-3 text-secondary">
+                  <i class="bi bi-layers fs-2"></i>
+                </div>
+                <h3 class="h5 mb-2">DTF Textil</h3>
+                <p class="text-muted small mb-3">
+                  Estampado a todo color incluso sobre tela negra u oscura, resistente a lavadas y
+                  ideal para ilustraciones detalladas.
+                </p>
+                <span class="mt-auto text-xs text-uppercase fw-bold text-dark">
+                  Playeras · Hoodies · Totes
+                </span>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+              <div class="card border h-100 p-4 bg-white">
+                <div class="mb-3 text-secondary">
+                  <i class="bi bi-cup-hot fs-2"></i>
+                </div>
+                <h3 class="h5 mb-2">Sublimación</h3>
+                <p class="text-muted small mb-3">
+                  Tinta fusionada directamente sobre cerámica, polímero o poliéster blanco; no se
+                  despinta ni se siente al tacto.
+                </p>
+                <span class="mt-auto text-xs text-uppercase fw-bold text-dark">
+                  Tazas · Termos · Mousepads
+                </span>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+              <div class="card border h-100 p-4 bg-white">
+                <div class="mb-3 text-secondary">
+                  <i class="bi bi-patch-check fs-2"></i>
+                </div>
+                <h3 class="h5 mb-2">Bordado</h3>
+                <p class="text-muted small mb-3">
+                  Puntada de alta densidad con acabado elegante y duradero para uniformes, marcas
+                  personales y accesorios.
+                </p>
+                <span class="mt-auto text-xs text-uppercase fw-bold text-dark">
+                  Gorras · Polos · Parches
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Editorial Workshop Banner (estilo card centrada sobre imagen de Furnish) -->
+      <section
+        id="taller"
+        style="
+          background: linear-gradient(rgba(17, 16, 14, 0.55), rgba(17, 16, 14, 0.55)),
+            url('./assets/images/workshop-banner.jpg') no-repeat center center;
+          background-size: cover;
+        "
+        class="py-lg-11 py-6"
+      >
+        <div class="container">
+          <div class="row justify-content-center align-items-center">
+            <div class="col-lg-8">
+              <div class="card border-0 shadow-lg rounded-0">
+                <div class="card-body p-6 text-center">
+                  <p class="fst-italic fs-5 mb-4">
+                    “Cada pieza pasa por calibración, revisión de color y control de acabado antes
+                    de salir del taller: ya sea una impresión 3D, un estampado DTF, sublimación o
+                    bordado, si el detalle importa, no lo sacamos a las prisas.”
+                  </p>
+                  <div class="lh-1">
+                    <h4 class="fs-5 mb-1">Angel Medina — Mardxc</h4>
+                    <small class="text-muted">
+                      Proceso y encargos en
+                      <a
+                        href="https://www.instagram.com/mardxcx/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="text-secondary fw-semibold"
+                        >@mardxcx</a
+                      >
+                    </small>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Cómo funciona (estructura Core Values de about.html en Furnish) -->
+      <section id="proceso" class="py-lg-9 py-6 bg-light">
+        <div class="container text-center">
+          <span class="text-secondary text-uppercase text-xs fw-bold d-block mb-2"
+            >Encargos sin complicaciones</span
+          >
+          <h2 class="display-5 mb-5">¿Cómo funciona tu pedido personalizado?</h2>
+          <div class="row g-4">
+            <div class="col-md-4">
+              <div class="card rounded-0 border-0 shadow-sm h-100 p-4">
+                <div class="card-body">
+                  <div class="mb-4 text-secondary">
+                    <i class="bi bi-chat-square-text fs-1"></i>
+                  </div>
+                  <h3 class="h5 mb-3">1. Idea, foto o archivo</h3>
+                  <p class="text-muted mb-0">
+                    Nos compartes qué quieres personalizar: tu archivo 3D, foto para litofanía o
+                    sublimación, o tu logo/diseño para DTF y bordado.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card rounded-0 border-0 shadow-sm h-100 p-4">
+                <div class="card-body">
+                  <div class="mb-4 text-secondary">
+                    <i class="bi bi-sliders fs-1"></i>
+                  </div>
+                  <h3 class="h5 mb-3">2. Técnica, material y prueba</h3>
+                  <p class="text-muted mb-0">
+                    Definimos el acabado ideal (PLA/resina, DTF, sublimación o bordado), talla o
+                    medidas, color y tiempo de fabricación.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card rounded-0 border-0 shadow-sm h-100 p-4">
+                <div class="card-body">
+                  <div class="mb-4 text-secondary">
+                    <i class="bi bi-box-seam fs-1"></i>
+                  </div>
+                  <h3 class="h5 mb-3">3. Entrega local o envío</h3>
+                  <p class="text-muted mb-0">
+                    Entregas directas en Río Verde, Ciudad Fernández y San Luis Potosí, o envío
+                    empaquetado a todo México.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Cotización y Contacto (inspirado en Newsletter + Contact de Furnish) -->
+      <section id="cotizar" class="py-lg-10 py-6 bg-white">
+        <div class="container">
+          <div class="row g-5 align-items-start">
+            <div class="col-lg-5">
+              <span class="text-secondary text-uppercase text-xs fw-bold d-block mb-2"
+                >Contacto directo</span
+              >
+              <h2 class="display-5 mb-3">Cotiza tu pieza o personalizado</h2>
+              <p class="text-muted mb-4">
+                Cuéntanos qué quieres imprimir, estampar o bordar y te respondemos con opciones de
+                material, tallas, colores y tiempo de entrega.
+              </p>
+
+              <div class="d-flex align-items-start mb-3">
+                <i class="bi bi-geo-alt-fill me-3 text-secondary fs-5"></i>
+                <div>
+                  <h5 class="fw-semibold mb-1 text-uppercase text-xs">Zona de entrega</h5>
+                  <p class="text-muted mb-0">Río Verde, Ciudad Fernández y San Luis Potosí, México</p>
+                </div>
+              </div>
+
+              <div class="d-flex align-items-start mb-3">
+                <i class="bi bi-instagram me-3 text-secondary fs-5"></i>
+                <div>
+                  <h5 class="fw-semibold mb-1 text-uppercase text-xs">Instagram y encargos</h5>
+                  <p class="text-muted mb-0">
+                    <a
+                      href="https://www.instagram.com/mardxcx/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="text-dark fw-medium"
+                      >@mardxcx en Instagram</a
+                    >
+                  </p>
+                </div>
+              </div>
+
+              <div class="d-flex align-items-start">
+                <i class="bi bi-code-slash me-3 text-secondary fs-5"></i>
+                <div>
+                  <h5 class="fw-semibold mb-1 text-uppercase text-xs">¿Buscas software o marca personal?</h5>
+                  <p class="text-muted mb-0">
+                    <a href="../index.html" class="text-dark fw-medium">Sitio Mardxc</a> ·
+                    <a href="../dev/index.html" class="text-dark fw-medium">Portafolio Dev</a>
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-7">
+              <div class="card border bg-stone p-4 p-lg-5">
+                <form action="https://formspree.io/f/xvovnwwn" method="POST">
+                  <input type="hidden" name="origen" value="landing-3d-personalizados" />
+                  <div class="row g-3">
+                    <div class="col-md-6">
+                      <label class="form-label small fw-medium">Nombre</label>
+                      <input
+                        type="text"
+                        name="name"
+                        class="form-control bg-white"
+                        placeholder="Tu nombre"
+                        required
+                      />
+                    </div>
+                    <div class="col-md-6">
+                      <label class="form-label small fw-medium">Correo o WhatsApp</label>
+                      <input
+                        type="text"
+                        name="_replyto"
+                        class="form-control bg-white"
+                        placeholder="correo@ejemplo.com"
+                        required
+                      />
+                    </div>
+                    <div class="col-md-6">
+                      <label class="form-label small fw-medium">Técnica</label>
+                      <select id="quoteTechSelect" name="tecnica" class="form-select bg-white">
+                        <option value="Impresión 3D">Impresión 3D (PLA / Resina)</option>
+                        <option value="DTF Textil">DTF Textil (Playeras / Sudaderas / Totes)</option>
+                        <option value="Sublimación">Sublimación (Tazas / Termos / Mousepads)</option>
+                        <option value="Bordado">Bordado (Gorras / Polos / Parches)</option>
+                        <option value="Varias técnicas / Kit personalizado">Varias técnicas / Kit personalizado</option>
+                      </select>
+                    </div>
+                    <div class="col-md-6">
+                      <label class="form-label small fw-medium">Pieza o artículo</label>
+                      <input
+                        type="text"
+                        id="quoteItemInput"
+                        name="pieza"
+                        class="form-control bg-white"
+                        placeholder="Ej. Litofanía, playera DTF, gorra bordada..."
+                      />
+                    </div>
+                    <div class="col-12">
+                      <label class="form-label small fw-medium">Detalles del encargo</label>
+                      <textarea
+                        name="message"
+                        rows="4"
+                        class="form-control bg-white"
+                        placeholder="Cantidad, tallas o medidas aproximadas, color deseado, fecha límite o enlace a tu diseño..."
+                        required
+                      ></textarea>
+                    </div>
+                    <div class="col-12 text-end">
+                      <button type="submit" class="btn btn-primary px-5">Enviar solicitud</button>
+                    </div>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer (estilo oscuro editorial de Furnish) -->
+    <footer class="bg-dark pt-8 footer">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-4 col-md-4 col-12 mb-4">
+            <a class="navbar-brand text-white" href="#inicio">
+              <span class="d-flex flex-column text-uppercase text-xs fw-bold lh-sm">
+                <span style="letter-spacing: 0.12rem;">Mardxc</span>
+                <span>3D &amp; Custom</span>
+              </span>
+            </a>
+          </div>
+          <div class="col-lg-8 col-md-8 mb-4 d-flex justify-content-start justify-content-md-end">
+            <ul class="list-unstyled lh-lg d-flex flex-column flex-md-row gap-4">
+              <li><a href="#inicio" class="ft-links">Inicio</a></li>
+              <li><a href="#coleccion" class="ft-links">Colección</a></li>
+              <li><a href="#tecnicas" class="ft-links">Técnicas</a></li>
+              <li><a href="#proceso" class="ft-links">Personalizados</a></li>
+              <li><a href="../index.html" class="ft-links">Marca Personal</a></li>
+              <li><a href="../dev/index.html" class="ft-links">Portafolio Dev</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="row justify-content-center align-items-center pt-lg-8 pb-4">
+          <div class="col-lg-7 col-md-6 mb-4">
+            <h2 class="display-4 text-white">Del diseño digital a piezas y prendas únicas</h2>
+          </div>
+          <div class="col-lg-5 col-md-6 mb-4">
+            <div class="d-flex gap-3 justify-content-start justify-content-lg-end">
+              <a
+                href="https://www.instagram.com/mardxcx/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline-light btn-icon"
+                title="Instagram @mardxcx"
+              >
+                <i class="bi bi-instagram"></i>
+              </a>
+              <a
+                href="https://www.facebook.com/mardxcCoding"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline-light btn-icon"
+                title="Facebook mardxcCoding"
+              >
+                <i class="bi bi-facebook"></i>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/mardxc/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline-light btn-icon"
+                title="LinkedIn Mardxc"
+              >
+                <i class="bi bi-linkedin"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="row justify-content-center align-items-center py-4">
+          <div class="col-md-6 mb-3">
+            <div class="d-flex flex-column">
+              <span>Ubicación</span>
+              <span class="h4 fw-light text-white mb-0">Río Verde · San Luis Potosí, MX</span>
+            </div>
+          </div>
+          <div class="col-md-6 mb-3">
+            <div class="d-flex gap-3 justify-content-md-end">
+              <a href="#cotizar" class="btn btn-outline-light">Solicitar cotización</a>
+            </div>
+          </div>
+        </div>
+
+        <hr class="bg-secondary" />
+        <div class="row pb-4 pt-2">
+          <div class="col-md-6 text-center text-md-start">
+            <p class="mb-0">&copy; 2026 Mardxc · Angel Medina Ferretiz. Todos los derechos reservados.</p>
+          </div>
+          <div class="col-md-6 text-center text-md-end">
+            <a href="../index.html" class="ft-links me-3">Marca Personal</a>
+            <a href="../dev/index.html" class="ft-links">Sitio Desarrollador</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Offcanvas Menu -->
+    <div
+      class="offcanvas offcanvas-end"
+      tabindex="-1"
+      id="offcanvasMenu"
+      aria-labelledby="offcanvasMenuLabel"
+    >
+      <div class="offcanvas-header px-4">
+        <a class="navbar-brand" href="#inicio">
+          <span class="d-flex flex-column text-uppercase text-xs fw-bold lh-sm">
+            <span style="letter-spacing: 0.12rem;">Mardxc</span>
+            <span>3D &amp; Custom</span>
+          </span>
+        </a>
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="offcanvas"
+          aria-label="Cerrar"
+        ></button>
+      </div>
+      <div class="offcanvas-body">
+        <div class="navbar-custom">
+          <ul class="navbar-nav me-auto mb-4">
+            <li class="nav-item">
+              <a class="nav-link active" href="#inicio" data-bs-dismiss="offcanvas">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#coleccion" data-bs-dismiss="offcanvas">Colección</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#tecnicas" data-bs-dismiss="offcanvas">Técnicas</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#taller" data-bs-dismiss="offcanvas">Taller</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#proceso" data-bs-dismiss="offcanvas">Personalizados</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#cotizar" data-bs-dismiss="offcanvas">Cotizar</a>
+            </li>
+          </ul>
+          <hr />
+          <div class="d-grid gap-2 mt-3">
+            <a href="https://www.instagram.com/mardxcx/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark btn-sm">
+              <i class="bi bi-instagram me-1"></i> @mardxcx
+            </a>
+            <a href="../index.html" class="btn btn-outline-dark btn-sm">Volver a Mardxc (Marca Personal)</a>
+            <a href="../dev/index.html" class="btn btn-primary btn-sm">Ir a Portafolio Dev</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="./assets/js/main.js"></script>
+  </body>
+</html>
