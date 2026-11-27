@@ -271,3 +271,62 @@ a:hover {
 .brand-bridge-bar a:hover {
   color: var(--bs-secondary);
 }
+
+/* ==========================================================
+   Páginas SEO generadas (scripts/site) — componentes compartidos
+   ========================================================== */
+
+/* Contraste AA: el naranja de marca se oscurece cuando es texto sobre claro */
+.site-taller .text-secondary { color: #9a5212 !important; }
+.site-taller a.text-secondary:hover { color: #000 !important; }
+
+.skip-link { position: absolute; left: 1rem; top: 0.5rem; z-index: 2000; background: #000; color: #fff; padding: 0.5rem 1rem; }
+
+.site-taller .navbar-custom .dropdown-menu { font-size: 0.9rem; }
+.site-taller .navbar-custom .dropdown-item.active,
+.site-taller .navbar-custom .dropdown-item:active { background-color: var(--gray-900); color: #fff; }
+
+.breadcrumb-taller { background: var(--gray-50); border-bottom: 1px solid var(--gray-100); font-size: 0.8rem; padding: 0.6rem 0; }
+.breadcrumb-taller .breadcrumb-item a { color: var(--gray-700); text-decoration: underline; text-underline-offset: 2px; }
+
+.page-hero--taller { padding: 2.5rem 0; background: var(--gray-50); }
+@media (min-width: 992px) { .page-hero--taller { padding: 4.5rem 0; } }
+.page-hero__media { aspect-ratio: 4 / 3; overflow: hidden; background: var(--gray-100); }
+.page-hero__media img { object-fit: cover; display: block; }
+.hero-badge { border: 1px solid var(--gray-200); background: #fff; padding: 0.35rem 0.75rem; font-size: 0.8rem; font-weight: 500; }
+
+.step-num { display: block; font-size: 2rem; font-weight: 600; line-height: 1; margin-bottom: 0.75rem; }
+.card-link { transition: transform 0.2s ease, box-shadow 0.2s ease; }
+.card-link:hover { transform: translateY(-3px); box-shadow: 0 0.75rem 1.5rem rgba(17, 16, 14, 0.08); }
+.checklist li { padding: 0.3rem 0; }
+
+.compare-table { caption-side: top; }
+.compare-table th[scope="col"] { background: var(--gray-900); color: #fff; font-weight: 500; }
+.compare-table th[scope="row"] { font-weight: 600; white-space: nowrap; }
+
+.faq-accordion .accordion-button { font-weight: 500; }
+.faq-accordion .accordion-button:not(.collapsed) { background: var(--gray-100); color: var(--gray-900); box-shadow: none; }
+.faq-accordion .accordion-item, .faq-accordion .accordion-button { border-radius: 0 !important; }
+
+.cta-band--taller { background: var(--gray-900); color: #fff; }
+.cta-band--taller h2 { color: #fff; }
+
+.related-links { border-top: 1px solid var(--gray-100); padding-top: 1.5rem; margin-top: 2rem; }
+
+.prose { max-width: 46rem; font-size: 1.05rem; line-height: 1.75; }
+.prose h2 { font-size: 1.6rem; margin-top: 2.25rem; margin-bottom: 0.75rem; }
+.prose h3 { font-size: 1.25rem; margin-top: 1.75rem; }
+.prose a { text-decoration: underline; text-underline-offset: 2px; }
+
+.offcanvas-nav a { color: var(--gray-800); }
+
+/* Botón flotante de WhatsApp / cotizar en móvil */
+.wa-float { position: fixed; right: 1rem; bottom: 1rem; z-index: 1040; display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.1rem; background: #1f7a3d; color: #fff; font-weight: 600; font-size: 0.95rem; box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.25); }
+.wa-float:hover, .wa-float:focus { color: #fff; background: #17602f; }
+.wa-float i { font-size: 1.3rem; }
+.site-taller main { padding-bottom: 0; }
+@media (max-width: 991.98px) { .site-taller footer { padding-bottom: 4.5rem; } }
+
+/* Calculadora DTF */
+.dtf-calc output { font-size: 1.75rem; font-weight: 600; display: block; color: var(--gray-900); }
+.dtf-calc .calc-result { background: #fff; border: 1px solid var(--gray-200); padding: 1rem; height: 100%; }

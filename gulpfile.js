@@ -10,8 +10,9 @@ const header = require("gulp-header");
 const merge = require("merge-stream");
 const plumber = require("gulp-plumber");
 const rename = require("gulp-rename");
-const sass = require("gulp-sass");
+const sass = require("gulp-sass")(require("sass"));
 const uglify = require("gulp-uglify");
+const { spawn } = require("child_process");
 
 // Load package.json for banner
 const pkg = require("./package.json");
@@ -92,7 +93,9 @@ function css() {
     .pipe(
       sass({
         outputStyle: "expanded",
-        includePaths: "./node_modules",
+        includePaths: ["./node_modules"],
+        quietDeps: true,
+        silenceDeprecations: ["legacy-js-api", "import", "global-builtin", "color-functions"],
       })
     )
     .on("error", sass.logError)
@@ -157,16 +160,30 @@ function js() {
   return merge(devJs, brandJs, custom3dJs);
 }
 
+// SEO pages: genera HTML, sitemap.xml y robots.txt desde src/pages (scripts/site/build.js)
+function runPages(args, done) {
+  const child = spawn(process.execPath, ["scripts/site/build.js", ...args], { stdio: "inherit" });
+  child.on("close", (code) => done(code ? new Error("La generación de páginas falló") : undefined));
+}
+function pages(done) {
+  runPages([], done);
+}
+// En watch, un enlace roto mientras escribes una página nueva no detiene el servidor.
+function pagesLenient(done) {
+  runPages(["--lenient"], () => done());
+}
+
 // Watch files across root and all sub-sections
 function watchFiles() {
   gulp.watch(["./dev/scss/**/*", "./assets/css/*.css", "!./assets/css/*.min.css", "./3d/assets/css/*.css", "!./3d/assets/css/*.min.css"], css);
   gulp.watch(["./dev/js/*.js", "!./dev/js/*.min.js", "./assets/js/*.js", "!./assets/js/*.min.js", "./3d/assets/js/*.js", "!./3d/assets/js/*.min.js"], js);
-  gulp.watch(["./index.html", "./dev/**/*.html", "./3d/**/*.html"], browserSyncReload);
+  gulp.watch(["./src/pages/**/*.js", "./scripts/site/**/*.js"], pagesLenient);
+  gulp.watch(["./index.html", "./404.html", "./dev/**/*.html", "./3d/**/*.html"], browserSyncReload);
 }
 
 // Define complex tasks
 const vendor = gulp.series(clean, modules);
-const build = gulp.series(vendor, gulp.parallel(css, js));
+const build = gulp.series(vendor, gulp.parallel(css, js), pages);
 const watch = gulp.series(build, gulp.parallel(watchFiles, browserSync));
 
 // Export tasks
@@ -176,4 +193,5 @@ exports.clean = clean;
 exports.vendor = vendor;
 exports.build = build;
 exports.watch = watch;
+exports.pages = pages;
 exports.default = build;

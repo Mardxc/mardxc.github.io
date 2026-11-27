@@ -1,17 +1,46 @@
 # Mardxc — Marca Personal (`mardxc.github.io`)
 
 Proyecto Node.js/Gulp unificado y listo para GitHub Pages de **Angel Medina Ferretiz** ([@mardxcx](https://www.instagram.com/mardxcx/)).
+La estrategia SEO completa está en [`estrategia-seo-sitios-web.md`](estrategia-seo-sitios-web.md).
 
-## Estructura del proyecto
+## Estructura: un dominio, dos sitios
 
-- **Raíz (Proyecto Node.js principal):** `package.json`, `gulpfile.js`, `.browserslistrc`, `vendor/`, `.nojekyll`, `index.html`, `assets/`.
-  - `index.html`: Hub de marca personal que conecta los pilares **Dev**, **Maker 3D & Personalizados** y **Gamer**.
-- **Sección `/dev/`:** `dev/index.html`, `dev/scss/`, `dev/css/`, `dev/js/`, `dev/img/` (sin Node.js duplicado; utiliza `../vendor/` y es compilada desde el `gulpfile.js` raíz).
-- **Sección `/3d/`:** `3d/index.html`, `3d/assets/` — Landing de **Impresión 3D y Personalizados** (PLA/resina, DTF textil, sublimación y bordado).
+| Ruta | Sitio | Objetivo |
+|---|---|---|
+| `/` | Hub de marca personal | Enlaza a los dos sitios |
+| `/3d/…` | **Sitio A — Taller**: impresión 3D, DTF, sublimación, bordado, uniformes, regalos, páginas por ciudad, trabajos y ayuda | Cotizaciones (WhatsApp / formulario) |
+| `/dev/…` | **Sitio B — Portafolio**: servicios de desarrollo, proyectos, precios, sobre mí y blog | Solicitudes de proyecto |
 
-## Scripts disponibles (Node.js / Gulp)
+Cada sitio vive en su carpeta con su propia base (`scripts/site/config.js → bases`). Si alguno pasa a dominio propio,
+se cambia la base y el dominio, y todos los enlaces, canonical y el sitemap se regeneran solos.
 
-- `npm start` — Ejecuta `gulp watch` con BrowserSync en `http://localhost:3000` observando raíz, `/dev` y `/3d`.
-- `npm run build` — Ejecuta `gulp` (copia `vendor/`, compila `dev/scss` y minifica CSS/JS de todas las secciones).
+## Páginas generadas (SEO)
 
-> Los archivos compilados (`css/`, `js/`, `vendor/`) se mantienen versionados para que GitHub Pages sirva todo directamente sin requerir build remoto.
+Las páginas HTML **no se editan a mano**: se generan desde `src/pages/` con `npm run pages`.
+
+- `src/pages/{hub,taller,dev}/**.js` — una página por archivo (title, description, FAQ, servicio y cuerpo).
+- `scripts/site/config.js` — **datos del negocio**: WhatsApp, horario, correo, precios "desde", mínimos, ancho DTF, GA4 y Search Console.
+- `scripts/site/helpers.js` — componentes (hero con H1, precio, tabla comparativa, pasos, galería, FAQ, zona, CTA, formulario).
+- `scripts/site/layouts.js` — `<head>` (canonical, Open Graph, `es-MX`, JSON-LD), navegación, migas y footer de cada sitio.
+- `scripts/site/build.js` — escribe `<ruta>/index.html`, `sitemap.xml`, `robots.txt` y `src/PENDIENTES.md`, y **valida**: un solo H1, title/description únicos y con longitud correcta, imágenes con `alt` y enlaces internos existentes.
+
+JSON-LD incluido: `LocalBusiness` (Sitio A), `Person` + `ProfessionalService` (Sitio B), `Service`, `FAQPage`,
+`BreadcrumbList`, y `Product`/`Offer` solo donde hay precio público.
+
+GA4 (`assets/js/site.js`): `whatsapp_click`, `cta_cotizar_click`, `cta_proyecto_click`, `generate_lead` y `file_upload`.
+
+### Datos pendientes
+
+Nada se inventa. Lo que falta (WhatsApp, precios, horario…) está en `null` en `config.js` y listado en
+[`src/PENDIENTES.md`](src/PENDIENTES.md). Mientras falte, el sitio sigue funcionando: los botones de WhatsApp
+llevan al formulario de cotización con el mensaje precargado y los precios dicen "se cotiza". Al completar un
+dato en `config.js` y correr `npm run pages`, se activa en todas las páginas y en el schema.
+
+## Scripts
+
+- `npm start` — `gulp watch` con BrowserSync en `http://localhost:3000`; regenera las páginas al editar `src/pages` o `scripts/site`.
+- `npm run build` — copia `vendor/`, compila `dev/scss`, minifica CSS/JS y genera las páginas (falla si hay enlaces rotos o H1 duplicados).
+- `npm run pages` — solo genera páginas, sitemap y robots.
+- `npm run images` — crea versiones `.webp` de las imágenes (requiere `npm i -D sharp`); las páginas las sirven solas en `<picture>`.
+
+> Los archivos compilados y generados se mantienen versionados para que GitHub Pages sirva todo sin build remoto.

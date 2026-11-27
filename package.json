@@ -3,11 +3,13 @@
   "name": "mardxc.github.io",
   "version": "2.0.0",
   "scripts": {
-    "start": "node_modules/.bin/gulp watch",
-    "build": "node_modules/.bin/gulp",
-    "css": "node_modules/.bin/gulp css",
-    "js": "node_modules/.bin/gulp js",
-    "vendor": "node_modules/.bin/gulp vendor"
+    "start": "gulp watch",
+    "build": "gulp",
+    "css": "gulp css",
+    "js": "gulp js",
+    "vendor": "gulp vendor",
+    "pages": "node scripts/site/build.js",
+    "images": "node scripts/site/images.js"
   },
   "description": "Sitio principal de marca personal de Angel Medina Ferretiz (@mardxcx) con secciones de portafolio Dev (/dev) y 3D & Personalizados en DTF, sublimacion y bordado (/3d).",
   "keywords": [
@@ -35,7 +37,7 @@
     "simple-line-icons": "2.5.5"
   },
   "devDependencies": {
-    "browser-sync": "2.26.13",
+    "browser-sync": "^2.29.3",
     "del": "6.0.0",
     "gulp": "4.0.2",
     "gulp-autoprefixer": "7.0.1",
@@ -43,8 +45,10 @@
     "gulp-header": "2.0.9",
     "gulp-plumber": "^1.2.1",
     "gulp-rename": "2.0.0",
-    "gulp-sass": "4.1.0",
+    "gulp-sass": "^5.1.0",
     "gulp-uglify": "3.0.2",
-    "merge-stream": "2.0.0"
+    "merge-stream": "2.0.0",
+    "sass": "^1.77.6",
+    "sharp": "^0.35.5"
   }
 }
