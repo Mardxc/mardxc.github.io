@@ -20,3 +20,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
   window.addEventListener('scroll', onScroll, { passive: true });
 });
+
+// Menú móvil: al tocar un ancla de la misma página, cerrar el offcanvas y dejar que el navegador haga scroll.
+document.addEventListener('click', (e) => {
+  const link = e.target.closest ? e.target.closest('.offcanvas a[href^="#"]') : null;
+  if (!link || !window.bootstrap) return;
+  const inst = window.bootstrap.Offcanvas.getInstance(link.closest('.offcanvas'));
+  if (inst) inst.hide();
+});

@@ -60,12 +60,15 @@ const DEV_NAV = [
   { label: "Contacto", href: "contacto/" },
 ];
 
-function navHtml(nav, h, { linkCls, dropCls }) {
+/** href de un item: anclas (#…) y URLs absolutas se usan tal cual. */
+const itemHref = (h, p) => (/^(#|https?:)/.test(p) ? p : h.url(p));
+
+function navHtml(nav, h, { dropCls }) {
   const current = h.url(h.page.path);
   return nav
     .map((n, idx) => {
       if (n.href) {
-        const href = h.url(n.href);
+        const href = itemHref(h, n.href);
         const active = current === href;
         return `<li class="nav-item"><a class="nav-link${active ? " active" : ""}" href="${href}"${active ? ' aria-current="page"' : ""}>${n.label}</a></li>`;
       }
@@ -89,8 +92,11 @@ function navHtml(nav, h, { linkCls, dropCls }) {
 function offcanvasLinks(nav, h, cls) {
   return nav
     .map((n) => {
-      if (n.href) return `<li><a class="${cls} fw-semibold" href="${h.url(n.href)}">${n.label}</a></li>`;
-      return `<li class="mt-2"><span class="text-uppercase text-xs fw-bold opacity-75">${n.label}</span>
+      if (n.href) {
+        const href = itemHref(h, n.href);
+        return `<li><a class="${cls} fw-semibold" href="${href}">${n.label}</a></li>`;
+      }
+      return `<li class="mt-2"><span class="eyebrow text-soft">${n.label}</span>
           <ul class="list-unstyled ms-2 mb-2">${n.items
             .map(([l, p]) => `<li><a class="${cls}" href="${h.url(p)}">${l}</a></li>`)
             .join("")}</ul></li>`;
@@ -303,7 +309,7 @@ function head(h, { css = [], preload = "" } = {}) {
     <meta name="robots" content="${page.noindex ? "noindex, follow" : "index, follow, max-image-preview:large"}" />
     <link rel="canonical" href="${canonical}" />
     <meta name="author" content="${esc(config.person.name)}" />
-    <meta name="theme-color" content="${site === "taller" ? "#ffffff" : "#11100e"}" />
+    <meta name="theme-color" content="#f6f5f4" />
     ${config.searchConsoleVerification ? `<meta name="google-site-verification" content="${esc(config.searchConsoleVerification)}" />` : ""}
     <meta property="og:type" content="${page.article ? "article" : "website"}" />
     <meta property="og:locale" content="es_MX" />
@@ -353,103 +359,154 @@ function waFloat(h) {
   return `<a href="${esc(h.waHref())}" class="wa-float d-lg-none" data-track="${h.hasWa() ? "whatsapp_click" : "cta_cotizar_click"}" data-cta-location="boton-flotante" data-servicio="${esc(h.page.servicio || "")}"${ext}><i class="bi ${icon}" aria-hidden="true"></i><span>${label}</span></a>`;
 }
 
-// ---------- layout Sitio A: taller ----------
+// ---------- shell compartido (los tres sitios usan el mismo diseño) ----------
 
-function tallerLayout(h, body) {
-  const { config, page } = h;
-  const c = config.taller;
-  return `${head(h, { css: ["/3d/assets/css/style.min.css", ...(page.css || [])] })}
-  <body class="site-taller">
-    <a class="visually-hidden-focusable skip-link" href="#contenido">Saltar al contenido</a>
-    <div class="brand-bridge-bar py-2">
-      <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
-        <span><i class="bi bi-geo-alt me-1" aria-hidden="true"></i>Río Verde · Ciudad Fernández · San Luis Potosí · Envíos a todo México</span>
-        <a href="${h.url("", "dev")}" class="d-none d-sm-inline">¿Necesitas una página web? Desarrollo web →</a>
+const HUB_NAV = [
+  { label: "Inicio", href: "#inicio" },
+  { label: "Desarrollo", href: "#software" },
+  { label: "Productos", href: "#productos" },
+  { label: "3D & Personalizados", href: "#tres-d" },
+  { label: "Contacto", href: "#contacto" },
+];
+
+/** Enlaces del ecosistema Mardxc: los dos sitios propios y los productos. */
+function ecosystem(h) {
+  return [
+    { key: "dev", label: "Desarrollo", href: h.url("", "dev"), color: "var(--dev)", note: "Sitios, apps y software a medida" },
+    { key: "taller", label: "Taller 3D", href: h.url("", "taller"), color: "var(--maker)", note: "Impresión 3D, DTF, sublimación y bordado" },
+    ...h.config.products.map((p) => ({ key: p.key, label: p.name, href: p.url, color: p.color, note: p.tagline, external: true })),
+  ];
+}
+
+function ecoBar(h) {
+  const items = ecosystem(h)
+    .map((e) => {
+      const current = e.key === h.site;
+      const ext = e.external ? ' target="_blank" rel="noopener"' : "";
+      return `<li><a href="${e.href}" class="eco-bar__link${current ? " is-current" : ""}" style="--dot: ${e.color};"${ext}${current ? ' aria-current="true"' : ""}>${esc(e.label)}${e.external ? '<i class="bi bi-arrow-up-right" aria-hidden="true"></i>' : ""}</a></li>`;
+    })
+    .join("");
+  return `<div class="eco-bar">
+      <div class="container d-flex align-items-center gap-3">
+        <a href="/" class="eco-bar__home${h.site === "hub" ? " is-current" : ""}">Mardxc</a>
+        <nav aria-label="Ecosistema Mardxc" class="eco-bar__nav"><ul>${items}</ul></nav>
+        <span class="eco-bar__meta ms-auto d-none d-xl-inline">Río Verde · San Luis Potosí · México</span>
       </div>
-    </div>
+    </div>`;
+}
 
-    <nav class="navbar navbar-expand-lg bg-white shadow-sm navbar-custom sticky-top" aria-label="Principal">
-      <div class="container">
-        <a class="navbar-brand" href="${h.url("")}">
-          <span class="d-flex flex-column text-uppercase text-xs fw-bold lh-sm">
-            <span style="letter-spacing: 0.12rem;">Mardxc</span>
-            <span>3D &amp; Personalizados</span>
+function lockup(h, sub, { href = h.url(""), light = false } = {}) {
+  return `<a class="navbar-brand brand-lockup${light ? " brand-lockup--light" : ""}" href="${href}">
+          <img src="/assets/img/favicon.svg" width="36" height="36" alt="" />
+          <span class="d-flex flex-column">
+            <span class="brand-lockup__name">Mardxc</span>
+            <span class="brand-lockup__sub">${sub}</span>
           </span>
-        </a>
+        </a>`;
+}
+
+function siteNavbar(h, { sub, nav, cta, menuId }) {
+  return `<nav class="navbar navbar-expand-lg brand-navbar sticky-top" aria-label="Principal">
+      <div class="container">
+        ${lockup(h, sub)}
         <div class="collapse navbar-collapse">
-          <ul class="navbar-nav mx-auto">${navHtml(TALLER_NAV, h, { dropCls: "rounded-0 border-0 shadow" })}</ul>
-          ${h.wa({ where: "navbar", cls: "btn btn-primary btn-sm", label: h.hasWa() ? "WhatsApp" : "Cotizar" })}
+          <ul class="navbar-nav mx-auto gap-lg-1">${navHtml(nav, h, { dropCls: "" })}</ul>
+          <div class="d-flex gap-2">${cta("navbar")}</div>
         </div>
-        <button class="navbar-toggler border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#menuTaller" aria-controls="menuTaller" aria-label="Abrir menú">
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#${menuId}" aria-controls="${menuId}" aria-label="Abrir menú">
           <i class="bi bi-list fs-2" aria-hidden="true"></i>
         </button>
       </div>
     </nav>
 
-    <div class="offcanvas offcanvas-end" tabindex="-1" id="menuTaller" aria-labelledby="menuTallerLabel">
-      <div class="offcanvas-header px-4">
-        <p class="offcanvas-title fw-bold text-uppercase mb-0" id="menuTallerLabel">Mardxc 3D &amp; Personalizados</p>
+    <div class="offcanvas offcanvas-end brand-offcanvas" tabindex="-1" id="${menuId}" aria-labelledby="${menuId}Label">
+      <div class="offcanvas-header">
+        <p class="offcanvas-title fw-semibold mb-0" id="${menuId}Label">Mardxc · ${sub}</p>
         <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
       </div>
-      <div class="offcanvas-body px-4">
-        <ul class="list-unstyled offcanvas-nav">${offcanvasLinks(TALLER_NAV, h, "d-block py-1")}</ul>
-        <hr />
-        <div class="d-grid gap-2">
-          ${h.wa({ where: "menu-movil", cls: "btn btn-primary" })}
-          <a href="${c.instagram}" class="btn btn-outline-dark btn-sm" target="_blank" rel="noopener"><i class="bi bi-instagram me-1" aria-hidden="true"></i> @mardxcx</a>
-          <a href="${h.url("", "dev")}" class="btn btn-outline-dark btn-sm">Desarrollo web y apps</a>
+      <div class="offcanvas-body d-flex flex-column">
+        <ul class="list-unstyled offcanvas-nav">${offcanvasLinks(nav, h, "d-block py-1")}</ul>
+        <div class="d-grid gap-2 my-3">${cta("menu-movil")}</div>
+        <p class="eyebrow text-soft mt-auto mb-2">Ecosistema Mardxc</p>
+        <ul class="list-unstyled eco-list mb-0">${ecosystem(h)
+          .filter((e) => e.key !== h.site)
+          .map((e) => `<li><a href="${e.href}" style="--dot: ${e.color};"${e.external ? ' target="_blank" rel="noopener"' : ""}>${esc(e.label)}<small>${esc(e.note)}</small></a></li>`)
+          .join("")}</ul>
+      </div>
+    </div>`;
+}
+
+function siteFooter(h, { about, columns = [], extra = "" }) {
+  const c = h.config.dev;
+  return `<footer class="site-footer">
+      <div class="container">
+        <div class="row g-4 pb-4">
+          <div class="col-lg-4">
+            ${lockup(h, "Angel Medina Ferretiz", { href: "/", light: true })}
+            <p class="small mt-3 mb-3">${about}</p>
+            ${extra}
+            <div class="d-flex gap-2">
+              <a href="${c.instagram}" class="social-btn" target="_blank" rel="noopener" aria-label="Instagram @mardxcx"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+              <a href="${c.facebook}" class="social-btn" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+              <a href="${c.linkedin}" class="social-btn" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+              <a href="${c.github}" class="social-btn" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github" aria-hidden="true"></i></a>
+            </div>
+          </div>
+          ${columns
+            .map(
+              (col) => `<div class="col-6 col-md-4 col-lg-2">
+            <p class="site-footer__title">${col.title}</p>
+            <ul class="list-unstyled small lh-lg mb-0">${col.links.map(([l, href]) => `<li><a href="${href}">${l}</a></li>`).join("")}</ul>
+          </div>`
+            )
+            .join("")}
+          <div class="col-md-8 col-lg-4 ms-lg-auto">
+            <p class="site-footer__title">Ecosistema Mardxc</p>
+            <ul class="list-unstyled eco-list eco-list--dark mb-0">
+              <li><a href="/" style="--dot: var(--paper);">Mardxc<small>Marca personal</small></a></li>
+              ${ecosystem(h)
+                .map((e) => `<li><a href="${e.href}" style="--dot: ${e.color};"${e.external ? ' target="_blank" rel="noopener"' : ""}>${esc(e.label)}${e.external ? ' <i class="bi bi-arrow-up-right" aria-hidden="true"></i>' : ""}<small>${esc(e.note)}</small></a></li>`)
+                .join("")}
+            </ul>
+          </div>
+        </div>
+        <div class="site-footer__bottom">
+          <span>&copy; ${new Date().getFullYear()} Mardxc · ${esc(h.config.person.name)}</span>
+          <span>Hecho en San Luis Potosí, México</span>
         </div>
       </div>
-    </div>
+    </footer>`;
+}
+
+// ---------- layout Sitio A: taller ----------
+
+function tallerLayout(h, body) {
+  const { config, page } = h;
+  const c = config.taller;
+  const cta = (where) => h.wa({ where, cls: "btn btn-maker btn-sm", label: h.hasWa() ? "WhatsApp" : "Cotizar" });
+  return `${head(h, { css: ["/assets/css/brand.min.css", "/3d/assets/css/style.min.css", ...(page.css || [])] })}
+  <body class="site-taller">
+    <a class="visually-hidden-focusable skip-link" href="#contenido">Saltar al contenido</a>
+    ${ecoBar(h)}
+    ${siteNavbar(h, { sub: "3D &amp; Personalizados", nav: TALLER_NAV, cta, menuId: "menuTaller" })}
 
     ${breadcrumbHtml(h)}
     <main id="contenido">
 ${body}
     </main>
 
-    <footer class="bg-dark pt-6 pt-lg-8 footer">
-      <div class="container">
-        <div class="row g-4 pb-4">
-          <div class="col-lg-4">
-            <p class="text-white text-uppercase fw-bold mb-2" style="letter-spacing: 0.12rem;">${esc(c.brand)}</p>
-            <p class="small mb-3">Impresión 3D por encargo, DTF, sublimación y bordado. Taller en Río Verde, San Luis Potosí, con entregas en Ciudad Fernández y la capital, y envíos a todo México.</p>
-            <ul class="list-unstyled small mb-3">
+    ${siteFooter(h, {
+      about: "Impresión 3D por encargo, DTF, sublimación y bordado. Taller en Río Verde, San Luis Potosí, con entregas en Ciudad Fernández y la capital, y envíos a todo México.",
+      extra: `<ul class="list-unstyled small mb-3">
               <li><i class="bi bi-geo-alt me-2" aria-hidden="true"></i>${c.locality}, ${c.region}, México</li>
-              ${config.whatsapp ? `<li><i class="bi bi-whatsapp me-2" aria-hidden="true"></i><a class="ft-links" href="https://wa.me/${config.whatsapp}" data-track="whatsapp_click" data-cta-location="footer">WhatsApp</a></li>` : h.pending("WhatsApp en footer (NAP)")}
-              ${config.email ? `<li><i class="bi bi-envelope me-2" aria-hidden="true"></i><a class="ft-links" href="mailto:${config.email}">${config.email}</a></li>` : ""}
+              ${config.whatsapp ? `<li><i class="bi bi-whatsapp me-2" aria-hidden="true"></i><a href="https://wa.me/${config.whatsapp}" data-track="whatsapp_click" data-cta-location="footer">WhatsApp</a></li>` : h.pending("WhatsApp en footer (NAP)")}
+              ${config.email ? `<li><i class="bi bi-envelope me-2" aria-hidden="true"></i><a href="mailto:${config.email}">${config.email}</a></li>` : ""}
               ${config.horario ? `<li><i class="bi bi-clock me-2" aria-hidden="true"></i>${esc(config.horario)}</li>` : h.pending("horario de atención")}
-            </ul>
-            <div class="d-flex gap-2">
-              <a href="${c.instagram}" target="_blank" rel="noopener" class="btn btn-outline-light btn-icon" aria-label="Instagram @mardxcx"><i class="bi bi-instagram" aria-hidden="true"></i></a>
-              <a href="${c.facebook}" target="_blank" rel="noopener" class="btn btn-outline-light btn-icon" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
-            </div>
-          </div>
-          ${TALLER_NAV.filter((n) => n.items)
-            .map(
-              (n) => `<div class="col-6 col-md-4 col-lg-2">
-            <p class="text-white fw-semibold small text-uppercase mb-2">${n.label}</p>
-            <ul class="list-unstyled small lh-lg mb-0">${n.items.map(([l, p]) => `<li><a class="ft-links" href="${h.url(p)}">${l}</a></li>`).join("")}</ul>
-          </div>`
-            )
-            .join("")}
-          <div class="col-6 col-md-4 col-lg-2">
-            <p class="text-white fw-semibold small text-uppercase mb-2">Taller</p>
-            <ul class="list-unstyled small lh-lg mb-0">
-              <li><a class="ft-links" href="${h.url("trabajos/")}">Trabajos</a></li>
-              <li><a class="ft-links" href="${h.url("ayuda/")}">Ayuda y preguntas</a></li>
-              <li><a class="ft-links" href="${h.url("contacto/")}">Contacto</a></li>
-            </ul>
-            <p class="text-white fw-semibold small text-uppercase mt-3 mb-2">También hago</p>
-            <ul class="list-unstyled small lh-lg mb-0">
-              <li><a class="ft-links" href="${h.url("", "dev")}">Páginas web y software</a></li>
-              <li><a class="ft-links" href="/">Mardxc · marca personal</a></li>
-            </ul>
-          </div>
-        </div>
-        <hr class="bg-secondary" />
-        <p class="small text-center text-md-start pb-4 mb-0">&copy; ${new Date().getFullYear()} ${esc(c.brand)} · ${esc(config.person.name)}</p>
-      </div>
-    </footer>
+            </ul>`,
+      columns: [
+        ...TALLER_NAV.filter((n) => n.items && n.label !== "Zonas").map((n) => ({ title: n.label, links: n.items.map(([l, p]) => [l, h.url(p)]) })),
+      ],
+    })}
 
     ${waFloat(h)}
     ${scripts(h, page.scripts || [])}
@@ -461,80 +518,27 @@ ${body}
 // ---------- layout Sitio B: desarrollo ----------
 
 function devLayout(h, body) {
-  const { config, page } = h;
-  const c = config.dev;
+  const { page } = h;
+  const cta = (where) =>
+    `<a href="${h.url("contacto/")}" class="btn btn-dev btn-sm" data-track="cta_proyecto_click" data-cta-location="${where}">Cotizar proyecto</a>`;
   return `${head(h, { css: ["/assets/css/brand.min.css", ...(page.css || [])] })}
   <body class="site-dev">
     <a class="visually-hidden-focusable skip-link" href="#contenido">Saltar al contenido</a>
-    <nav class="navbar navbar-expand-lg navbar-dark brand-navbar sticky-top py-3" aria-label="Principal">
-      <div class="container">
-        <a class="navbar-brand d-flex flex-column lh-sm" href="${h.url("")}">
-          <span class="fw-bold text-uppercase" style="letter-spacing: 0.16em;">Mardxc Dev</span>
-          <span class="font-mono text-uppercase text-soft" style="font-size: 0.68rem;">Angel Medina Ferretiz</span>
-        </a>
-        <div class="collapse navbar-collapse">
-          <ul class="navbar-nav mx-auto gap-lg-1">${navHtml(DEV_NAV, h, { dropCls: "dropdown-menu-dark rounded-0" })}</ul>
-          <a href="${h.url("contacto/")}" class="btn btn-dev btn-sm" data-track="cta_proyecto_click" data-cta-location="navbar">Cotizar proyecto</a>
-        </div>
-        <button class="navbar-toggler border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#menuDev" aria-controls="menuDev" aria-label="Abrir menú">
-          <i class="bi bi-list fs-2 text-white" aria-hidden="true"></i>
-        </button>
-      </div>
-    </nav>
-
-    <div class="offcanvas offcanvas-end bg-dark text-white" tabindex="-1" id="menuDev" aria-labelledby="menuDevLabel">
-      <div class="offcanvas-header">
-        <p class="offcanvas-title text-uppercase fw-bold mb-0" id="menuDevLabel">Mardxc Dev</p>
-        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
-      </div>
-      <div class="offcanvas-body">
-        <ul class="list-unstyled offcanvas-nav">${offcanvasLinks(DEV_NAV, h, "d-block py-1 text-white")}</ul>
-        <hr />
-        <div class="d-grid gap-2">
-          <a href="${h.url("contacto/")}" class="btn btn-dev" data-track="cta_proyecto_click" data-cta-location="menu-movil">Cotizar proyecto</a>
-          <a href="${h.url("", "taller")}" class="btn btn-outline-light btn-sm">Impresión 3D y personalizados</a>
-        </div>
-      </div>
-    </div>
+    ${ecoBar(h)}
+    ${siteNavbar(h, { sub: "Desarrollo web", nav: DEV_NAV, cta, menuId: "menuDev" })}
 
     ${breadcrumbHtml(h)}
     <main id="contenido">
 ${body}
     </main>
 
-    <footer class="py-5 border-top border-secondary border-opacity-25 footer-dev">
-      <div class="container">
-        <div class="row g-4">
-          <div class="col-lg-5">
-            <p class="fw-bold text-uppercase mb-2" style="letter-spacing: 0.12em;">${esc(config.person.name)}</p>
-            <p class="small text-soft mb-3">Desarrollador web freelance: sitios para negocios, landing pages, tiendas en línea y software a medida. Trabajo remoto para todo México desde San Luis Potosí.</p>
-            <div class="d-flex gap-2">
-              <a href="${c.linkedin}" class="social-btn" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
-              <a href="${c.github}" class="social-btn" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github" aria-hidden="true"></i></a>
-              <a href="${c.instagram}" class="social-btn" target="_blank" rel="noopener" aria-label="Instagram @mardxcx"><i class="bi bi-instagram" aria-hidden="true"></i></a>
-            </div>
-          </div>
-          <div class="col-6 col-lg-3">
-            <p class="fw-semibold small text-uppercase mb-2">Servicios</p>
-            <ul class="list-unstyled small lh-lg mb-0">${DEV_NAV[0].items.map(([l, p]) => `<li><a class="text-soft" href="${h.url(p)}">${l}</a></li>`).join("")}</ul>
-          </div>
-          <div class="col-6 col-lg-2">
-            <p class="fw-semibold small text-uppercase mb-2">Más</p>
-            <ul class="list-unstyled small lh-lg mb-0">${DEV_NAV.filter((n) => n.href)
-              .map((n) => `<li><a class="text-soft" href="${h.url(n.href)}">${n.label}</a></li>`)
-              .join("")}</ul>
-          </div>
-          <div class="col-lg-2">
-            <p class="fw-semibold small text-uppercase mb-2">También hago</p>
-            <ul class="list-unstyled small lh-lg mb-0">
-              <li><a class="text-soft" href="${h.url("", "taller")}">Impresión 3D y personalizados</a></li>
-              <li><a class="text-soft" href="/">Mardxc · marca personal</a></li>
-            </ul>
-          </div>
-        </div>
-        <p class="small text-soft mt-4 mb-0">&copy; ${new Date().getFullYear()} ${esc(config.person.name)} (Mardxc)</p>
-      </div>
-    </footer>
+    ${siteFooter(h, {
+      about: "Desarrollador web freelance: sitios para negocios, landing pages, tiendas en línea y software a medida. Trabajo remoto para todo México desde San Luis Potosí.",
+      columns: [
+        { title: "Servicios", links: DEV_NAV[0].items.map(([l, p]) => [l, h.url(p)]) },
+        { title: "Más", links: DEV_NAV.filter((n) => n.href).map((n) => [n.label, h.url(n.href)]) },
+      ],
+    })}
 
     ${scripts(h, page.scripts || [])}
   </body>
@@ -542,16 +546,27 @@ ${body}
 `;
 }
 
-// ---------- layout hub (raíz): la página trae su propio nav/footer ----------
+// ---------- layout hub (raíz) ----------
 
 function hubLayout(h, body) {
+  const cta = (where) =>
+    `<a href="/dev/" class="btn btn-sm btn-outline-dark" data-cta-location="${where}"><i class="bi bi-code-slash me-1" aria-hidden="true"></i>Desarrollo</a><a href="/3d/" class="btn btn-sm btn-maker" data-cta-location="${where}"><i class="bi bi-box-seam me-1" aria-hidden="true"></i>Taller 3D</a>`;
   return `${head(h, { css: ["/assets/css/brand.min.css", ...(h.page.css || [])] })}
   <body class="site-hub">
+    <a class="visually-hidden-focusable skip-link" href="#contenido">Saltar al contenido</a>
+    ${ecoBar(h)}
+    ${siteNavbar(h, { sub: "Angel Medina Ferretiz", nav: HUB_NAV, cta, menuId: "menuHub" })}
 ${body}
+    ${siteFooter(h, {
+      about: "Desarrollo de software, productos digitales propios y piezas físicas personalizadas, todo bajo una misma marca personal desde San Luis Potosí, México.",
+      columns: [
+        { title: "En esta página", links: HUB_NAV.slice(1).map((n) => [n.label, n.href]) },
+      ],
+    })}
     ${scripts(h, h.page.scripts || [])}
   </body>
 </html>
 `;
 }
 
-module.exports = { tallerLayout, devLayout, hubLayout, TALLER_NAV, DEV_NAV };
+module.exports = { tallerLayout, devLayout, hubLayout, TALLER_NAV, DEV_NAV, HUB_NAV };

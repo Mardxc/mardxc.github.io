@@ -8,7 +8,7 @@
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <link rel="canonical" href="https://mardxc.github.io/dev/" />
     <meta name="author" content="Angel Medina Ferretiz" />
-    <meta name="theme-color" content="#11100e" />
+    <meta name="theme-color" content="#f6f5f4" />
     
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="es_MX" />
@@ -41,40 +41,48 @@
   </head>
   <body class="site-dev">
     <a class="visually-hidden-focusable skip-link" href="#contenido">Saltar al contenido</a>
-    <nav class="navbar navbar-expand-lg navbar-dark brand-navbar sticky-top py-3" aria-label="Principal">
+    <div class="eco-bar">
+      <div class="container d-flex align-items-center gap-3">
+        <a href="/" class="eco-bar__home">Mardxc</a>
+        <nav aria-label="Ecosistema Mardxc" class="eco-bar__nav"><ul><li><a href="/dev/" class="eco-bar__link is-current" style="--dot: var(--dev);" aria-current="true">Desarrollo</a></li><li><a href="/3d/" class="eco-bar__link" style="--dot: var(--maker);">Taller 3D</a></li><li><a href="https://getzynia.com/" class="eco-bar__link" style="--dot: #8e3b5a;" target="_blank" rel="noopener">Zynia<i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></li><li><a href="https://mard3dcalc.web.app/" class="eco-bar__link" style="--dot: #167d8d;" target="_blank" rel="noopener">Mard3DCalc<i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></li></ul></nav>
+        <span class="eco-bar__meta ms-auto d-none d-xl-inline">Río Verde · San Luis Potosí · México</span>
+      </div>
+    </div>
+    <nav class="navbar navbar-expand-lg brand-navbar sticky-top" aria-label="Principal">
       <div class="container">
-        <a class="navbar-brand d-flex flex-column lh-sm" href="/dev/">
-          <span class="fw-bold text-uppercase" style="letter-spacing: 0.16em;">Mardxc Dev</span>
-          <span class="font-mono text-uppercase text-soft" style="font-size: 0.68rem;">Angel Medina Ferretiz</span>
+        <a class="navbar-brand brand-lockup" href="/dev/">
+          <img src="/assets/img/favicon.svg" width="36" height="36" alt="" />
+          <span class="d-flex flex-column">
+            <span class="brand-lockup__name">Mardxc</span>
+            <span class="brand-lockup__sub">Desarrollo web</span>
+          </span>
         </a>
         <div class="collapse navbar-collapse">
           <ul class="navbar-nav mx-auto gap-lg-1"><li class="nav-item dropdown">
             <a class="nav-link dropdown-toggle" href="#" id="nav-dd-0" role="button" data-bs-toggle="dropdown" aria-expanded="false">Servicios</a>
-            <ul class="dropdown-menu dropdown-menu-dark rounded-0" aria-labelledby="nav-dd-0">
+            <ul class="dropdown-menu " aria-labelledby="nav-dd-0">
               <li><a class="dropdown-item" href="/dev/servicios/">Todos los servicios</a></li><li><a class="dropdown-item" href="/dev/servicios/sitios-web-para-negocios/">Sitios web para negocios</a></li><li><a class="dropdown-item" href="/dev/servicios/landing-pages/">Landing pages</a></li><li><a class="dropdown-item" href="/dev/servicios/tiendas-en-linea/">Tiendas en línea</a></li><li><a class="dropdown-item" href="/dev/servicios/software-a-medida/">Software a medida</a></li>
             </ul>
           </li><li class="nav-item"><a class="nav-link" href="/dev/proyectos/">Proyectos</a></li><li class="nav-item"><a class="nav-link" href="/dev/precios/">Precios</a></li><li class="nav-item"><a class="nav-link" href="/dev/sobre-mi/">Sobre mí</a></li><li class="nav-item"><a class="nav-link" href="/dev/blog/">Blog</a></li><li class="nav-item"><a class="nav-link" href="/dev/contacto/">Contacto</a></li></ul>
-          <a href="/dev/contacto/" class="btn btn-dev btn-sm" data-track="cta_proyecto_click" data-cta-location="navbar">Cotizar proyecto</a>
+          <div class="d-flex gap-2"><a href="/dev/contacto/" class="btn btn-dev btn-sm" data-track="cta_proyecto_click" data-cta-location="navbar">Cotizar proyecto</a></div>
         </div>
         <button class="navbar-toggler border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#menuDev" aria-controls="menuDev" aria-label="Abrir menú">
-          <i class="bi bi-list fs-2 text-white" aria-hidden="true"></i>
+          <i class="bi bi-list fs-2" aria-hidden="true"></i>
         </button>
       </div>
     </nav>
 
-    <div class="offcanvas offcanvas-end bg-dark text-white" tabindex="-1" id="menuDev" aria-labelledby="menuDevLabel">
+    <div class="offcanvas offcanvas-end brand-offcanvas" tabindex="-1" id="menuDev" aria-labelledby="menuDevLabel">
       <div class="offcanvas-header">
-        <p class="offcanvas-title text-uppercase fw-bold mb-0" id="menuDevLabel">Mardxc Dev</p>
-        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+        <p class="offcanvas-title fw-semibold mb-0" id="menuDevLabel">Mardxc · Desarrollo web</p>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
       </div>
-      <div class="offcanvas-body">
-        <ul class="list-unstyled offcanvas-nav"><li class="mt-2"><span class="text-uppercase text-xs fw-bold opacity-75">Servicios</span>
-          <ul class="list-unstyled ms-2 mb-2"><li><a class="d-block py-1 text-white" href="/dev/servicios/">Todos los servicios</a></li><li><a class="d-block py-1 text-white" href="/dev/servicios/sitios-web-para-negocios/">Sitios web para negocios</a></li><li><a class="d-block py-1 text-white" href="/dev/servicios/landing-pages/">Landing pages</a></li><li><a class="d-block py-1 text-white" href="/dev/servicios/tiendas-en-linea/">Tiendas en línea</a></li><li><a class="d-block py-1 text-white" href="/dev/servicios/software-a-medida/">Software a medida</a></li></ul></li><li><a class="d-block py-1 text-white fw-semibold" href="/dev/proyectos/">Proyectos</a></li><li><a class="d-block py-1 text-white fw-semibold" href="/dev/precios/">Precios</a></li><li><a class="d-block py-1 text-white fw-semibold" href="/dev/sobre-mi/">Sobre mí</a></li><li><a class="d-block py-1 text-white fw-semibold" href="/dev/blog/">Blog</a></li><li><a class="d-block py-1 text-white fw-semibold" href="/dev/contacto/">Contacto</a></li></ul>
-        <hr />
-        <div class="d-grid gap-2">
-          <a href="/dev/contacto/" class="btn btn-dev" data-track="cta_proyecto_click" data-cta-location="menu-movil">Cotizar proyecto</a>
-          <a href="/3d/" class="btn btn-outline-light btn-sm">Impresión 3D y personalizados</a>
-        </div>
+      <div class="offcanvas-body d-flex flex-column">
+        <ul class="list-unstyled offcanvas-nav"><li class="mt-2"><span class="eyebrow text-soft">Servicios</span>
+          <ul class="list-unstyled ms-2 mb-2"><li><a class="d-block py-1" href="/dev/servicios/">Todos los servicios</a></li><li><a class="d-block py-1" href="/dev/servicios/sitios-web-para-negocios/">Sitios web para negocios</a></li><li><a class="d-block py-1" href="/dev/servicios/landing-pages/">Landing pages</a></li><li><a class="d-block py-1" href="/dev/servicios/tiendas-en-linea/">Tiendas en línea</a></li><li><a class="d-block py-1" href="/dev/servicios/software-a-medida/">Software a medida</a></li></ul></li><li><a class="d-block py-1 fw-semibold" href="/dev/proyectos/">Proyectos</a></li><li><a class="d-block py-1 fw-semibold" href="/dev/precios/">Precios</a></li><li><a class="d-block py-1 fw-semibold" href="/dev/sobre-mi/">Sobre mí</a></li><li><a class="d-block py-1 fw-semibold" href="/dev/blog/">Blog</a></li><li><a class="d-block py-1 fw-semibold" href="/dev/contacto/">Contacto</a></li></ul>
+        <div class="d-grid gap-2 my-3"><a href="/dev/contacto/" class="btn btn-dev btn-sm" data-track="cta_proyecto_click" data-cta-location="menu-movil">Cotizar proyecto</a></div>
+        <p class="eyebrow text-soft mt-auto mb-2">Ecosistema Mardxc</p>
+        <ul class="list-unstyled eco-list mb-0"><li><a href="/3d/" style="--dot: var(--maker);">Taller 3D<small>Impresión 3D, DTF, sublimación y bordado</small></a></li><li><a href="https://getzynia.com/" style="--dot: #8e3b5a;" target="_blank" rel="noopener">Zynia<small>Agenda para barberías y salones</small></a></li><li><a href="https://mard3dcalc.web.app/" style="--dot: #167d8d;" target="_blank" rel="noopener">Mard3DCalc<small>Calculadora de costos de impresión 3D</small></a></li></ul>
       </div>
     </div>
 
@@ -86,11 +94,11 @@
         <div class="container">
           <div class="row align-items-center g-4 g-lg-5">
             <div class="col-lg-6">
-              <span class="font-mono small text-uppercase d-block mb-2 text-dev">Desarrollo web freelance · Todo México</span>
+              <span class="eyebrow d-block mb-2 text-dev">Desarrollo web freelance · Todo México</span>
               <h1 class="display-5 mb-3">Desarrollador web freelance en México: sitios, landing pages y software para negocios</h1>
               <p class="lead text-soft mb-4">Soy Angel Medina Ferretiz (Mardxc). Construyo páginas web que traen clientes y sistemas que ordenan la operación de tu negocio, con trabajo remoto para todo México.</p>
               <ul class="list-unstyled d-flex flex-wrap gap-2 mb-4"><li class="hero-badge">Web y móvil</li><li class="hero-badge">SEO técnico incluido</li><li class="hero-badge">Trabajo remoto</li></ul>
-              <div class="d-flex flex-wrap gap-2"><a href="/dev/contacto/" class="btn btn-dev" data-track="cta_proyecto_click" data-cta-location="hero">Cotizar mi proyecto</a><a href="/dev/proyectos/" class="btn btn-outline-light">Ver proyectos</a></div>
+              <div class="d-flex flex-wrap gap-2"><a href="/dev/contacto/" class="btn btn-dev" data-track="cta_proyecto_click" data-cta-location="hero">Cotizar mi proyecto</a><a href="/dev/proyectos/" class="btn btn-outline-dark">Ver proyectos</a></div>
             </div>
             <div class="col-lg-6">
               <div class="page-hero__media"><picture><source srcset="/dev/img/home/logistica-erp.webp" type="image/webp" sizes="(min-width: 992px) 50vw, 100vw" /><img src="/dev/img/home/logistica-erp.PNG" alt="Pantalla del sistema web de logística con rastreo GPS desarrollado por Mardxc" class="w-100 h-100" width="700" height="467" fetchpriority="high" decoding="async" /></picture></div>
@@ -104,7 +112,7 @@
         <div class="container">
           <div class="row mb-4 mb-lg-5">
             <div class="col-lg-8">
-              <span class="font-mono small text-uppercase d-block mb-2 text-dev">Servicios</span>
+              <span class="eyebrow d-block mb-2 text-dev">Servicios</span>
               <h2 class="display-6 mb-3">Qué construyo para tu negocio</h2>
               <p class="lead text-soft mb-0">Cada servicio tiene su página con qué incluye, de qué depende el precio y preguntas frecuentes.</p>
             </div>
@@ -161,7 +169,7 @@
         <div class="container">
           <div class="row mb-4 mb-lg-5">
             <div class="col-lg-8">
-              <span class="font-mono small text-uppercase d-block mb-2 text-dev">Proyectos</span>
+              <span class="eyebrow d-block mb-2 text-dev">Proyectos</span>
               <h2 class="display-6 mb-3">Sistemas y apps reales</h2>
               <p class="lead text-soft mb-0">Cada proyecto tiene su página con el problema, la solución y el resultado.</p>
             </div>
@@ -210,16 +218,73 @@
           </div>
         </div>
       </div>
-  <p class="mt-4 mb-0"><a class="btn btn-outline-light" href="/dev/proyectos/">Ver todos los proyectos</a></p>
+  <p class="mt-4 mb-0"><a class="btn btn-outline-dark" href="/dev/proyectos/">Ver todos los proyectos</a></p>
         </div>
       </section>
 
 
-      <section id="para-quien" class="py-5 py-lg-6 ">
+      <section id="productos" class="py-5 py-lg-6 ">
         <div class="container">
           <div class="row mb-4 mb-lg-5">
             <div class="col-lg-8">
-              <span class="font-mono small text-uppercase d-block mb-2 text-dev">Para quién</span>
+              <span class="eyebrow d-block mb-2 text-dev">Productos propios</span>
+              <h2 class="display-6 mb-3">Apps que diseño, programo y opero</h2>
+              <p class="lead text-soft mb-0">Además de proyectos para clientes, mantengo mis propios productos en producción. Son la mejor muestra de cómo trabajo de punta a punta.</p>
+            </div>
+          </div>
+          
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <article class="product-tile h-100" style="--product: #8e3b5a; --product-soft: #fbe7ef;">
+            <div class="product-tile__media"><picture><source srcset="/assets/img/productos/zynia-salon.webp" type="image/webp" sizes="(min-width: 992px) 50vw, 100vw" /><img src="/assets/img/productos/zynia-salon.jpg" alt="Estilista atendiendo a una clienta en un salón de belleza" class="w-100 h-100" width="1376" height="919" loading="lazy" decoding="async" /></picture></div>
+            <div class="product-tile__body">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <span class="product-tile__logo"><img src="/assets/img/productos/zynia-simbolo.svg" alt="" width="40" height="40" /></span>
+                <div class="me-auto">
+                  <h3 class="h4 mb-0">Zynia</h3>
+                  <p class="product-tile__tagline mb-0">Agenda para barberías y salones</p>
+                </div>
+                <span class="product-tile__status d-none d-sm-inline-flex">Beta en producción</span>
+              </div>
+              <p class="text-soft mb-3">Citas, clientes, servicios, equipo, inventario y reportes en una sola app, con catálogo público para que los clientes reserven sin cuenta.</p>
+              <p class="font-mono small text-soft mb-4">SaaS · Web y Android · getzynia.com</p>
+              <div class="d-flex flex-wrap gap-2 mt-auto">
+                <a href="https://getzynia.com/" class="btn btn-product" target="_blank" rel="noopener" data-track="product_click" data-cta-location="dev-inicio" data-servicio="zynia">Abrir Zynia <i class="bi bi-box-arrow-up-right ms-1" aria-hidden="true"></i></a>
+                <a href="/dev/proyectos/zynia/" class="btn btn-outline-dark">Caso de estudio</a>
+              </div>
+            </div>
+          </article>
+        </div><div class="col-lg-6">
+          <article class="product-tile h-100" style="--product: #167d8d; --product-soft: #e3f4f5;">
+            <div class="product-tile__media"><picture><source srcset="/assets/img/productos/mard3dcalc-piezas.webp" type="image/webp" sizes="(min-width: 992px) 50vw, 100vw" /><img src="/assets/img/productos/mard3dcalc-piezas.jpg" alt="Piezas geométricas y funcionales impresas en 3D sobre fondo azul marino" class="w-100 h-100" width="1376" height="768" loading="lazy" decoding="async" /></picture></div>
+            <div class="product-tile__body">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <span class="product-tile__logo"><img src="/assets/img/productos/mard3dcalc-mark.svg" alt="" width="40" height="40" /></span>
+                <div class="me-auto">
+                  <h3 class="h4 mb-0">Mard3DCalc</h3>
+                  <p class="product-tile__tagline mb-0">Calculadora de costos de impresión 3D</p>
+                </div>
+                <span class="product-tile__status d-none d-sm-inline-flex">Gratis · En línea</span>
+              </div>
+              <p class="text-soft mb-3">Costo real de cada impresión (material, luz, desgaste, fallos y margen), cotizaciones, inventario de filamentos y perfiles para makers y talleres.</p>
+              <p class="font-mono small text-soft mb-4">App · Web, Android e iOS · mard3dcalc.web.app</p>
+              <div class="d-flex flex-wrap gap-2 mt-auto">
+                <a href="https://mard3dcalc.web.app/" class="btn btn-product" target="_blank" rel="noopener" data-track="product_click" data-cta-location="dev-inicio" data-servicio="mard3dcalc">Abrir Mard3DCalc <i class="bi bi-box-arrow-up-right ms-1" aria-hidden="true"></i></a>
+                <a href="/dev/proyectos/mard3dcalc/" class="btn btn-outline-dark">Caso de estudio</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+        </div>
+      </section>
+
+
+      <section id="para-quien" class="py-5 py-lg-6 section-surface ">
+        <div class="container">
+          <div class="row mb-4 mb-lg-5">
+            <div class="col-lg-8">
+              <span class="eyebrow d-block mb-2 text-dev">Para quién</span>
               <h2 class="display-6 mb-3">Páginas web por giro de negocio</h2>
               <p class="lead text-soft mb-0">Un sitio funciona mejor cuando habla el idioma de tus clientes. Estos son giros donde una página bien hecha cambia la forma de conseguir clientes:</p>
             </div>
@@ -272,11 +337,11 @@
       </section>
 
 
-      <section id="proceso" class="py-5 py-lg-6 section-surface ">
+      <section id="proceso" class="py-5 py-lg-6 ">
         <div class="container">
           <div class="row mb-4 mb-lg-5">
             <div class="col-lg-8">
-              <span class="font-mono small text-uppercase d-block mb-2 text-dev">Proceso</span>
+              <span class="eyebrow d-block mb-2 text-dev">Proceso</span>
               <h2 class="display-6 mb-3">Cómo trabajamos un proyecto</h2>
               
             </div>
@@ -313,11 +378,11 @@
       </section>
 
 
-      <section id="preguntas" class="py-5 py-lg-6 ">
+      <section id="preguntas" class="py-5 py-lg-6 section-surface ">
         <div class="container">
           <div class="row mb-4 mb-lg-5">
             <div class="col-lg-8">
-              <span class="font-mono small text-uppercase d-block mb-2 text-dev">Dudas comunes</span>
+              <span class="eyebrow d-block mb-2 text-dev">Dudas comunes</span>
               <h2 class="display-6 mb-3">Preguntas frecuentes</h2>
               
             </div>
@@ -383,35 +448,45 @@
 
     </main>
 
-    <footer class="py-5 border-top border-secondary border-opacity-25 footer-dev">
+    <footer class="site-footer">
       <div class="container">
-        <div class="row g-4">
-          <div class="col-lg-5">
-            <p class="fw-bold text-uppercase mb-2" style="letter-spacing: 0.12em;">Angel Medina Ferretiz</p>
-            <p class="small text-soft mb-3">Desarrollador web freelance: sitios para negocios, landing pages, tiendas en línea y software a medida. Trabajo remoto para todo México desde San Luis Potosí.</p>
+        <div class="row g-4 pb-4">
+          <div class="col-lg-4">
+            <a class="navbar-brand brand-lockup brand-lockup--light" href="/">
+          <img src="/assets/img/favicon.svg" width="36" height="36" alt="" />
+          <span class="d-flex flex-column">
+            <span class="brand-lockup__name">Mardxc</span>
+            <span class="brand-lockup__sub">Angel Medina Ferretiz</span>
+          </span>
+        </a>
+            <p class="small mt-3 mb-3">Desarrollador web freelance: sitios para negocios, landing pages, tiendas en línea y software a medida. Trabajo remoto para todo México desde San Luis Potosí.</p>
+            
             <div class="d-flex gap-2">
+              <a href="https://www.instagram.com/mardxcx/" class="social-btn" target="_blank" rel="noopener" aria-label="Instagram @mardxcx"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+              <a href="https://www.facebook.com/mardxcCoding" class="social-btn" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
               <a href="https://www.linkedin.com/in/mardxc/" class="social-btn" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
               <a href="https://github.com/Mardxc" class="social-btn" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github" aria-hidden="true"></i></a>
-              <a href="https://www.instagram.com/mardxcx/" class="social-btn" target="_blank" rel="noopener" aria-label="Instagram @mardxcx"><i class="bi bi-instagram" aria-hidden="true"></i></a>
             </div>
           </div>
-          <div class="col-6 col-lg-3">
-            <p class="fw-semibold small text-uppercase mb-2">Servicios</p>
-            <ul class="list-unstyled small lh-lg mb-0"><li><a class="text-soft" href="/dev/servicios/">Todos los servicios</a></li><li><a class="text-soft" href="/dev/servicios/sitios-web-para-negocios/">Sitios web para negocios</a></li><li><a class="text-soft" href="/dev/servicios/landing-pages/">Landing pages</a></li><li><a class="text-soft" href="/dev/servicios/tiendas-en-linea/">Tiendas en línea</a></li><li><a class="text-soft" href="/dev/servicios/software-a-medida/">Software a medida</a></li></ul>
+          <div class="col-6 col-md-4 col-lg-2">
+            <p class="site-footer__title">Servicios</p>
+            <ul class="list-unstyled small lh-lg mb-0"><li><a href="/dev/servicios/">Todos los servicios</a></li><li><a href="/dev/servicios/sitios-web-para-negocios/">Sitios web para negocios</a></li><li><a href="/dev/servicios/landing-pages/">Landing pages</a></li><li><a href="/dev/servicios/tiendas-en-linea/">Tiendas en línea</a></li><li><a href="/dev/servicios/software-a-medida/">Software a medida</a></li></ul>
+          </div><div class="col-6 col-md-4 col-lg-2">
+            <p class="site-footer__title">Más</p>
+            <ul class="list-unstyled small lh-lg mb-0"><li><a href="/dev/proyectos/">Proyectos</a></li><li><a href="/dev/precios/">Precios</a></li><li><a href="/dev/sobre-mi/">Sobre mí</a></li><li><a href="/dev/blog/">Blog</a></li><li><a href="/dev/contacto/">Contacto</a></li></ul>
           </div>
-          <div class="col-6 col-lg-2">
-            <p class="fw-semibold small text-uppercase mb-2">Más</p>
-            <ul class="list-unstyled small lh-lg mb-0"><li><a class="text-soft" href="/dev/proyectos/">Proyectos</a></li><li><a class="text-soft" href="/dev/precios/">Precios</a></li><li><a class="text-soft" href="/dev/sobre-mi/">Sobre mí</a></li><li><a class="text-soft" href="/dev/blog/">Blog</a></li><li><a class="text-soft" href="/dev/contacto/">Contacto</a></li></ul>
-          </div>
-          <div class="col-lg-2">
-            <p class="fw-semibold small text-uppercase mb-2">También hago</p>
-            <ul class="list-unstyled small lh-lg mb-0">
-              <li><a class="text-soft" href="/3d/">Impresión 3D y personalizados</a></li>
-              <li><a class="text-soft" href="/">Mardxc · marca personal</a></li>
+          <div class="col-md-8 col-lg-4 ms-lg-auto">
+            <p class="site-footer__title">Ecosistema Mardxc</p>
+            <ul class="list-unstyled eco-list eco-list--dark mb-0">
+              <li><a href="/" style="--dot: var(--paper);">Mardxc<small>Marca personal</small></a></li>
+              <li><a href="/dev/" style="--dot: var(--dev);">Desarrollo<small>Sitios, apps y software a medida</small></a></li><li><a href="/3d/" style="--dot: var(--maker);">Taller 3D<small>Impresión 3D, DTF, sublimación y bordado</small></a></li><li><a href="https://getzynia.com/" style="--dot: #8e3b5a;" target="_blank" rel="noopener">Zynia <i class="bi bi-arrow-up-right" aria-hidden="true"></i><small>Agenda para barberías y salones</small></a></li><li><a href="https://mard3dcalc.web.app/" style="--dot: #167d8d;" target="_blank" rel="noopener">Mard3DCalc <i class="bi bi-arrow-up-right" aria-hidden="true"></i><small>Calculadora de costos de impresión 3D</small></a></li>
             </ul>
           </div>
         </div>
-        <p class="small text-soft mt-4 mb-0">&copy; 2026 Angel Medina Ferretiz (Mardxc)</p>
+        <div class="site-footer__bottom">
+          <span>&copy; 2026 Mardxc · Angel Medina Ferretiz</span>
+          <span>Hecho en San Luis Potosí, México</span>
+        </div>
       </div>
     </footer>
 

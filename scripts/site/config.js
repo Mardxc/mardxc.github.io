@@ -65,6 +65,48 @@ module.exports = {
     defaultImage: "/dev/img/home/logistica-erp.PNG",
   },
 
+  // Productos propios (apps SaaS). Se muestran en el hub, en /dev y en la barra
+  // de ecosistema y el footer de todos los sitios. Mantienen su marca (color y
+  // logo) dentro del sistema de diseño de Mardxc.
+  products: [
+    {
+      key: "zynia",
+      name: "Zynia",
+      tagline: "Agenda para barberías y salones",
+      summary:
+        "Citas, clientes, servicios, equipo, inventario y reportes en una sola app, con catálogo público para que los clientes reserven sin cuenta.",
+      url: "https://getzynia.com/",
+      domain: "getzynia.com",
+      status: "Beta en producción",
+      kind: "SaaS · Web y Android",
+      color: "#8e3b5a",
+      colorSoft: "#fbe7ef",
+      logo: "/assets/img/productos/zynia-simbolo.svg",
+      image: "/assets/img/productos/zynia-salon.jpg",
+      imageAlt: "Estilista atendiendo a una clienta en un salón de belleza",
+      og: "/assets/img/productos/zynia-og.png",
+      caseStudy: "proyectos/zynia/",
+    },
+    {
+      key: "mard3dcalc",
+      name: "Mard3DCalc",
+      tagline: "Calculadora de costos de impresión 3D",
+      summary:
+        "Costo real de cada impresión (material, luz, desgaste, fallos y margen), cotizaciones, inventario de filamentos y perfiles para makers y talleres.",
+      url: "https://mard3dcalc.web.app/",
+      domain: "mard3dcalc.web.app",
+      status: "Gratis · En línea",
+      kind: "App · Web, Android e iOS",
+      color: "#167d8d",
+      colorSoft: "#e3f4f5",
+      logo: "/assets/img/productos/mard3dcalc-mark.svg",
+      image: "/assets/img/productos/mard3dcalc-piezas.jpg",
+      imageAlt: "Piezas geométricas y funcionales impresas en 3D sobre fondo azul marino",
+      og: "/assets/img/productos/mard3dcalc-og.png",
+      caseStudy: "proyectos/mard3dcalc/",
+    },
+  ],
+
   // Precios propios en MXN. null = [PENDIENTE]; la página muestra "se cotiza".
   prices: {
     dtfMetro: null, // precio por metro lineal de DTF

@@ -35,7 +35,7 @@ ${h.hero({
   eyebrow: "Contacto",
   title: "Cotiza tu página web, tienda en línea o sistema",
   lead: "Cuéntame qué necesitas y te respondo con una propuesta por escrito: alcance, precio y fechas.",
-  ctas: `<a href="#cotizar" class="btn btn-dev">Ir al formulario</a>${h.wa({ where: "hero", cls: "btn btn-outline-light", label: h.hasWa() ? "Escribir por WhatsApp" : "Mandar mensaje" })}`,
+  ctas: `<a href="#cotizar" class="btn btn-dev">Ir al formulario</a>${h.wa({ where: "hero", cls: "btn btn-outline-dark", label: h.hasWa() ? "Escribir por WhatsApp" : "Mandar mensaje" })}`,
 })}
 
 <section id="cotizar" class="${h.t.section}">

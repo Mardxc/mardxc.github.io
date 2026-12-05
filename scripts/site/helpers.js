@@ -71,10 +71,10 @@ const THEMES = {
     section: "py-lg-9 py-6 bg-white",
     sectionAlt: "py-lg-9 py-6 bg-stone border-top border-bottom",
     card: "card border h-100 bg-white",
-    btn: "btn btn-primary",
+    btn: "btn btn-maker",
     btnAlt: "btn btn-outline-dark",
     muted: "text-muted",
-    eyebrow: "text-secondary text-uppercase text-xs fw-bold d-block mb-2",
+    eyebrow: "eyebrow d-block mb-2 text-secondary",
     table: "table table-bordered bg-white align-middle mb-0",
     accent: "text-secondary",
     heading: "display-6",
@@ -88,10 +88,10 @@ const THEMES = {
     sectionAlt: "py-5 py-lg-6 section-surface",
     card: "card card-dark h-100",
     btn: "btn btn-dev",
-    btnAlt: "btn btn-outline-light",
+    btnAlt: "btn btn-outline-dark",
     muted: "text-soft",
-    eyebrow: "font-mono small text-uppercase d-block mb-2 text-dev",
-    table: "table table-dark table-bordered align-middle mb-0",
+    eyebrow: "eyebrow d-block mb-2 text-dev",
+    table: "table table-bordered bg-white align-middle mb-0",
     accent: "text-dev",
     heading: "display-6",
     formControl: "form-control form-control-dark",
@@ -384,6 +384,39 @@ function createHelpers(ctx) {
           </div>
         </div>
       </section>`;
+
+  /**
+   * Tarjetas de los productos propios (config.products). Cada una conserva el
+   * color y el logo de su marca dentro del sistema de diseño de Mardxc.
+   */
+  h.products = ({ where = "productos", headingTag = "h3" } = {}) => `
+      <div class="row g-4">
+        ${config.products
+          .map(
+            (p) => `<div class="col-lg-6">
+          <article class="product-tile h-100" style="--product: ${p.color}; --product-soft: ${p.colorSoft};">
+            <div class="product-tile__media">${h.img(p.image, p.imageAlt, { cls: "w-100 h-100", sizes: "(min-width: 992px) 50vw, 100vw" })}</div>
+            <div class="product-tile__body">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <span class="product-tile__logo"><img src="${p.logo}" alt="" width="40" height="40" /></span>
+                <div class="me-auto">
+                  <${headingTag} class="h4 mb-0">${esc(p.name)}</${headingTag}>
+                  <p class="product-tile__tagline mb-0">${esc(p.tagline)}</p>
+                </div>
+                <span class="product-tile__status d-none d-sm-inline-flex">${esc(p.status)}</span>
+              </div>
+              <p class="text-soft mb-3">${esc(p.summary)}</p>
+              <p class="font-mono small text-soft mb-4">${esc(p.kind)} · ${esc(p.domain)}</p>
+              <div class="d-flex flex-wrap gap-2 mt-auto">
+                <a href="${p.url}" class="btn btn-product" target="_blank" rel="noopener" data-track="product_click" data-cta-location="${esc(where)}" data-servicio="${p.key}">Abrir ${esc(p.name)} <i class="bi bi-box-arrow-up-right ms-1" aria-hidden="true"></i></a>
+                <a href="${h.url(p.caseStudy, "dev")}" class="btn btn-outline-dark">Caso de estudio</a>
+              </div>
+            </div>
+          </article>
+        </div>`
+          )
+          .join("")}
+      </div>`;
 
   /** Enlaces relacionados. */
   h.related = (links, title = "También te puede interesar") => `

@@ -8,7 +8,7 @@
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <link rel="canonical" href="https://mardxc.github.io/3d/san-luis-potosi/" />
     <meta name="author" content="Angel Medina Ferretiz" />
-    <meta name="theme-color" content="#ffffff" />
+    <meta name="theme-color" content="#f6f5f4" />
     
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="es_MX" />
@@ -28,6 +28,7 @@
     
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="/assets/css/brand.min.css" />
     <link rel="stylesheet" href="/3d/assets/css/style.min.css" />
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"LocalBusiness","@id":"https://mardxc.github.io/3d/#negocio","name":"Mardxc 3D & Personalizados","url":"https://mardxc.github.io/3d/","image":"https://mardxc.github.io/3d/assets/images/workshop-banner.jpg","description":"Taller de impresión 3D por encargo y personalizados en DTF, sublimación y bordado en Río Verde, San Luis Potosí. Envíos a todo México.","address":{"@type":"PostalAddress","addressLocality":"Río Verde","addressRegion":"San Luis Potosí","addressCountry":"MX"},"areaServed":[{"@type":"City","name":"Río Verde","containedInPlace":{"@type":"State","name":"San Luis Potosí"}},{"@type":"City","name":"Ciudad Fernández","containedInPlace":{"@type":"State","name":"San Luis Potosí"}},{"@type":"City","name":"San Luis Potosí","containedInPlace":{"@type":"State","name":"San Luis Potosí"}},{"@type":"Country","name":"México"}],"sameAs":["https://www.instagram.com/mardxcx/","https://www.facebook.com/mardxcCoding"],"founder":{"@id":"https://mardxc.github.io/dev/#persona"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://mardxc.github.io/3d/"},{"@type":"ListItem","position":2,"name":"San Luis Potosí","item":"https://mardxc.github.io/3d/san-luis-potosi/"}]},{"@type":"Service","name":"Impresión 3D personalizada y personalizados en San Luis Potosí","serviceType":"Impresión 3D por encargo y artículos personalizados","description":"Impresión 3D de una sola pieza, figuras, regalos y playeras personalizadas con cotización en línea y entrega en San Luis Potosí capital.","url":"https://mardxc.github.io/3d/san-luis-potosi/","provider":{"@id":"https://mardxc.github.io/3d/#negocio"},"areaServed":[{"@type":"City","name":"Río Verde","containedInPlace":{"@type":"State","name":"San Luis Potosí"}},{"@type":"City","name":"Ciudad Fernández","containedInPlace":{"@type":"State","name":"San Luis Potosí"}},{"@type":"City","name":"San Luis Potosí","containedInPlace":{"@type":"State","name":"San Luis Potosí"}},{"@type":"Country","name":"México"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Imprimen en 3D una sola pieza en San Luis Potosí?","acceptedAnswer":{"@type":"Answer","text":"Sí. El taller trabaja bajo pedido, así que una figura, una litofanía o una refacción se cotizan igual que un lote."}},{"@type":"Question","name":"¿Cómo cotizo si estoy en la capital?","acceptedAnswer":{"@type":"Answer","text":"Todo es a distancia: mandas tu archivo, foto o idea por mensaje o en el cotizador 3D y te respondemos con precio y tiempo."}},{"@type":"Question","name":"¿Cómo recibo mi pedido en la capital?","acceptedAnswer":{"@type":"Answer","text":"Por paquetería a tu domicilio o con una entrega directa coordinada; lo definimos al confirmar el pedido."}},{"@type":"Question","name":"¿Hacen producción industrial por volumen?","acceptedAnswer":{"@type":"Answer","text":"El taller se enfoca en piezas personalizadas y pedidos de una a pocas piezas: figuras, regalos, refacciones puntuales y prototipos. Si tu proyecto es de volumen, escríbenos y te decimos con honestidad si podemos cumplirlo."}}]}]}</script>
     <!-- Google Analytics 4: eventos whatsapp_click, cta_cotizar_click, generate_lead y file_upload en /assets/js/site.min.js -->
@@ -41,39 +42,40 @@
   </head>
   <body class="site-taller">
     <a class="visually-hidden-focusable skip-link" href="#contenido">Saltar al contenido</a>
-    <div class="brand-bridge-bar py-2">
-      <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
-        <span><i class="bi bi-geo-alt me-1" aria-hidden="true"></i>Río Verde · Ciudad Fernández · San Luis Potosí · Envíos a todo México</span>
-        <a href="/dev/" class="d-none d-sm-inline">¿Necesitas una página web? Desarrollo web →</a>
+    <div class="eco-bar">
+      <div class="container d-flex align-items-center gap-3">
+        <a href="/" class="eco-bar__home">Mardxc</a>
+        <nav aria-label="Ecosistema Mardxc" class="eco-bar__nav"><ul><li><a href="/dev/" class="eco-bar__link" style="--dot: var(--dev);">Desarrollo</a></li><li><a href="/3d/" class="eco-bar__link is-current" style="--dot: var(--maker);" aria-current="true">Taller 3D</a></li><li><a href="https://getzynia.com/" class="eco-bar__link" style="--dot: #8e3b5a;" target="_blank" rel="noopener">Zynia<i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></li><li><a href="https://mard3dcalc.web.app/" class="eco-bar__link" style="--dot: #167d8d;" target="_blank" rel="noopener">Mard3DCalc<i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></li></ul></nav>
+        <span class="eco-bar__meta ms-auto d-none d-xl-inline">Río Verde · San Luis Potosí · México</span>
       </div>
     </div>
-
-    <nav class="navbar navbar-expand-lg bg-white shadow-sm navbar-custom sticky-top" aria-label="Principal">
+    <nav class="navbar navbar-expand-lg brand-navbar sticky-top" aria-label="Principal">
       <div class="container">
-        <a class="navbar-brand" href="/3d/">
-          <span class="d-flex flex-column text-uppercase text-xs fw-bold lh-sm">
-            <span style="letter-spacing: 0.12rem;">Mardxc</span>
-            <span>3D &amp; Personalizados</span>
+        <a class="navbar-brand brand-lockup" href="/3d/">
+          <img src="/assets/img/favicon.svg" width="36" height="36" alt="" />
+          <span class="d-flex flex-column">
+            <span class="brand-lockup__name">Mardxc</span>
+            <span class="brand-lockup__sub">3D &amp; Personalizados</span>
           </span>
         </a>
         <div class="collapse navbar-collapse">
-          <ul class="navbar-nav mx-auto"><li class="nav-item dropdown">
+          <ul class="navbar-nav mx-auto gap-lg-1"><li class="nav-item dropdown">
             <a class="nav-link dropdown-toggle" href="#" id="nav-dd-0" role="button" data-bs-toggle="dropdown" aria-expanded="false">Impresión 3D</a>
-            <ul class="dropdown-menu rounded-0 border-0 shadow" aria-labelledby="nav-dd-0">
+            <ul class="dropdown-menu " aria-labelledby="nav-dd-0">
               <li><a class="dropdown-item" href="/3d/impresion-3d/">Impresión 3D por encargo</a></li><li><a class="dropdown-item" href="/3d/impresion-3d/cotizar/">Cotizar impresión 3D</a></li><li><a class="dropdown-item" href="/3d/impresion-3d/figuras-personalizadas/">Figuras personalizadas</a></li><li><a class="dropdown-item" href="/3d/impresion-3d/resina/">Impresión en resina</a></li><li><a class="dropdown-item" href="/3d/impresion-3d/refacciones-y-piezas-funcionales/">Refacciones y piezas funcionales</a></li><li><a class="dropdown-item" href="/3d/impresion-3d/diseno-y-modelado-3d/">Diseño y modelado 3D</a></li>
             </ul>
           </li><li class="nav-item dropdown">
             <a class="nav-link dropdown-toggle" href="#" id="nav-dd-1" role="button" data-bs-toggle="dropdown" aria-expanded="false">Personalizados</a>
-            <ul class="dropdown-menu rounded-0 border-0 shadow" aria-labelledby="nav-dd-1">
+            <ul class="dropdown-menu " aria-labelledby="nav-dd-1">
               <li><a class="dropdown-item" href="/3d/playeras-personalizadas/">Playeras personalizadas</a></li><li><a class="dropdown-item" href="/3d/dtf/">DTF textil</a></li><li><a class="dropdown-item" href="/3d/dtf/por-metro/">DTF por metro</a></li><li><a class="dropdown-item" href="/3d/dtf/mayoreo/">DTF por mayoreo</a></li><li><a class="dropdown-item" href="/3d/sublimacion/">Sublimación</a></li><li><a class="dropdown-item" href="/3d/bordado/">Bordado</a></li><li><a class="dropdown-item" href="/3d/uniformes/">Uniformes</a></li><li><a class="dropdown-item" href="/3d/regalos-personalizados/">Regalos personalizados</a></li>
             </ul>
           </li><li class="nav-item"><a class="nav-link" href="/3d/trabajos/">Trabajos</a></li><li class="nav-item"><a class="nav-link" href="/3d/ayuda/">Ayuda</a></li><li class="nav-item dropdown">
             <a class="nav-link dropdown-toggle active" href="#" id="nav-dd-4" role="button" data-bs-toggle="dropdown" aria-expanded="false">Zonas</a>
-            <ul class="dropdown-menu rounded-0 border-0 shadow" aria-labelledby="nav-dd-4">
+            <ul class="dropdown-menu " aria-labelledby="nav-dd-4">
               <li><a class="dropdown-item" href="/3d/rio-verde/">Río Verde</a></li><li><a class="dropdown-item" href="/3d/ciudad-fernandez/">Ciudad Fernández</a></li><li><a class="dropdown-item active" href="/3d/san-luis-potosi/" aria-current="page">San Luis Potosí</a></li>
             </ul>
           </li><li class="nav-item"><a class="nav-link" href="/3d/contacto/">Contacto</a></li></ul>
-          <a href="/3d/contacto/?msg=Hola%2C%20estoy%20en%20San%20Luis%20Potos%C3%AD%20y%20quiero%20cotizar%20una%20pieza%20personalizada.#cotizar" class="btn btn-primary btn-sm" data-track="cta_cotizar_click" data-cta-location="navbar" data-servicio="san-luis-potosi"><i class="bi bi-chat-dots me-2" aria-hidden="true"></i>Cotizar</a>
+          <div class="d-flex gap-2"><a href="/3d/contacto/?msg=Hola%2C%20estoy%20en%20San%20Luis%20Potos%C3%AD%20y%20quiero%20cotizar%20una%20pieza%20personalizada.#cotizar" class="btn btn-maker btn-sm" data-track="cta_cotizar_click" data-cta-location="navbar" data-servicio="san-luis-potosi"><i class="bi bi-chat-dots me-2" aria-hidden="true"></i>Cotizar</a></div>
         </div>
         <button class="navbar-toggler border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#menuTaller" aria-controls="menuTaller" aria-label="Abrir menú">
           <i class="bi bi-list fs-2" aria-hidden="true"></i>
@@ -81,22 +83,19 @@
       </div>
     </nav>
 
-    <div class="offcanvas offcanvas-end" tabindex="-1" id="menuTaller" aria-labelledby="menuTallerLabel">
-      <div class="offcanvas-header px-4">
-        <p class="offcanvas-title fw-bold text-uppercase mb-0" id="menuTallerLabel">Mardxc 3D &amp; Personalizados</p>
+    <div class="offcanvas offcanvas-end brand-offcanvas" tabindex="-1" id="menuTaller" aria-labelledby="menuTallerLabel">
+      <div class="offcanvas-header">
+        <p class="offcanvas-title fw-semibold mb-0" id="menuTallerLabel">Mardxc · 3D &amp; Personalizados</p>
         <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
       </div>
-      <div class="offcanvas-body px-4">
-        <ul class="list-unstyled offcanvas-nav"><li class="mt-2"><span class="text-uppercase text-xs fw-bold opacity-75">Impresión 3D</span>
-          <ul class="list-unstyled ms-2 mb-2"><li><a class="d-block py-1" href="/3d/impresion-3d/">Impresión 3D por encargo</a></li><li><a class="d-block py-1" href="/3d/impresion-3d/cotizar/">Cotizar impresión 3D</a></li><li><a class="d-block py-1" href="/3d/impresion-3d/figuras-personalizadas/">Figuras personalizadas</a></li><li><a class="d-block py-1" href="/3d/impresion-3d/resina/">Impresión en resina</a></li><li><a class="d-block py-1" href="/3d/impresion-3d/refacciones-y-piezas-funcionales/">Refacciones y piezas funcionales</a></li><li><a class="d-block py-1" href="/3d/impresion-3d/diseno-y-modelado-3d/">Diseño y modelado 3D</a></li></ul></li><li class="mt-2"><span class="text-uppercase text-xs fw-bold opacity-75">Personalizados</span>
-          <ul class="list-unstyled ms-2 mb-2"><li><a class="d-block py-1" href="/3d/playeras-personalizadas/">Playeras personalizadas</a></li><li><a class="d-block py-1" href="/3d/dtf/">DTF textil</a></li><li><a class="d-block py-1" href="/3d/dtf/por-metro/">DTF por metro</a></li><li><a class="d-block py-1" href="/3d/dtf/mayoreo/">DTF por mayoreo</a></li><li><a class="d-block py-1" href="/3d/sublimacion/">Sublimación</a></li><li><a class="d-block py-1" href="/3d/bordado/">Bordado</a></li><li><a class="d-block py-1" href="/3d/uniformes/">Uniformes</a></li><li><a class="d-block py-1" href="/3d/regalos-personalizados/">Regalos personalizados</a></li></ul></li><li><a class="d-block py-1 fw-semibold" href="/3d/trabajos/">Trabajos</a></li><li><a class="d-block py-1 fw-semibold" href="/3d/ayuda/">Ayuda</a></li><li class="mt-2"><span class="text-uppercase text-xs fw-bold opacity-75">Zonas</span>
+      <div class="offcanvas-body d-flex flex-column">
+        <ul class="list-unstyled offcanvas-nav"><li class="mt-2"><span class="eyebrow text-soft">Impresión 3D</span>
+          <ul class="list-unstyled ms-2 mb-2"><li><a class="d-block py-1" href="/3d/impresion-3d/">Impresión 3D por encargo</a></li><li><a class="d-block py-1" href="/3d/impresion-3d/cotizar/">Cotizar impresión 3D</a></li><li><a class="d-block py-1" href="/3d/impresion-3d/figuras-personalizadas/">Figuras personalizadas</a></li><li><a class="d-block py-1" href="/3d/impresion-3d/resina/">Impresión en resina</a></li><li><a class="d-block py-1" href="/3d/impresion-3d/refacciones-y-piezas-funcionales/">Refacciones y piezas funcionales</a></li><li><a class="d-block py-1" href="/3d/impresion-3d/diseno-y-modelado-3d/">Diseño y modelado 3D</a></li></ul></li><li class="mt-2"><span class="eyebrow text-soft">Personalizados</span>
+          <ul class="list-unstyled ms-2 mb-2"><li><a class="d-block py-1" href="/3d/playeras-personalizadas/">Playeras personalizadas</a></li><li><a class="d-block py-1" href="/3d/dtf/">DTF textil</a></li><li><a class="d-block py-1" href="/3d/dtf/por-metro/">DTF por metro</a></li><li><a class="d-block py-1" href="/3d/dtf/mayoreo/">DTF por mayoreo</a></li><li><a class="d-block py-1" href="/3d/sublimacion/">Sublimación</a></li><li><a class="d-block py-1" href="/3d/bordado/">Bordado</a></li><li><a class="d-block py-1" href="/3d/uniformes/">Uniformes</a></li><li><a class="d-block py-1" href="/3d/regalos-personalizados/">Regalos personalizados</a></li></ul></li><li><a class="d-block py-1 fw-semibold" href="/3d/trabajos/">Trabajos</a></li><li><a class="d-block py-1 fw-semibold" href="/3d/ayuda/">Ayuda</a></li><li class="mt-2"><span class="eyebrow text-soft">Zonas</span>
           <ul class="list-unstyled ms-2 mb-2"><li><a class="d-block py-1" href="/3d/rio-verde/">Río Verde</a></li><li><a class="d-block py-1" href="/3d/ciudad-fernandez/">Ciudad Fernández</a></li><li><a class="d-block py-1" href="/3d/san-luis-potosi/">San Luis Potosí</a></li></ul></li><li><a class="d-block py-1 fw-semibold" href="/3d/contacto/">Contacto</a></li></ul>
-        <hr />
-        <div class="d-grid gap-2">
-          <a href="/3d/contacto/?msg=Hola%2C%20estoy%20en%20San%20Luis%20Potos%C3%AD%20y%20quiero%20cotizar%20una%20pieza%20personalizada.#cotizar" class="btn btn-primary" data-track="cta_cotizar_click" data-cta-location="menu-movil" data-servicio="san-luis-potosi"><i class="bi bi-chat-dots me-2" aria-hidden="true"></i>Pedir cotización</a>
-          <a href="https://www.instagram.com/mardxcx/" class="btn btn-outline-dark btn-sm" target="_blank" rel="noopener"><i class="bi bi-instagram me-1" aria-hidden="true"></i> @mardxcx</a>
-          <a href="/dev/" class="btn btn-outline-dark btn-sm">Desarrollo web y apps</a>
-        </div>
+        <div class="d-grid gap-2 my-3"><a href="/3d/contacto/?msg=Hola%2C%20estoy%20en%20San%20Luis%20Potos%C3%AD%20y%20quiero%20cotizar%20una%20pieza%20personalizada.#cotizar" class="btn btn-maker btn-sm" data-track="cta_cotizar_click" data-cta-location="menu-movil" data-servicio="san-luis-potosi"><i class="bi bi-chat-dots me-2" aria-hidden="true"></i>Cotizar</a></div>
+        <p class="eyebrow text-soft mt-auto mb-2">Ecosistema Mardxc</p>
+        <ul class="list-unstyled eco-list mb-0"><li><a href="/dev/" style="--dot: var(--dev);">Desarrollo<small>Sitios, apps y software a medida</small></a></li><li><a href="https://getzynia.com/" style="--dot: #8e3b5a;" target="_blank" rel="noopener">Zynia<small>Agenda para barberías y salones</small></a></li><li><a href="https://mard3dcalc.web.app/" style="--dot: #167d8d;" target="_blank" rel="noopener">Mard3DCalc<small>Calculadora de costos de impresión 3D</small></a></li></ul>
       </div>
     </div>
 
@@ -114,11 +113,11 @@
         <div class="container">
           <div class="row align-items-center g-4 g-lg-5">
             <div class="col-lg-6">
-              <span class="text-secondary text-uppercase text-xs fw-bold d-block mb-2">San Luis Potosí capital</span>
+              <span class="eyebrow d-block mb-2 text-secondary">San Luis Potosí capital</span>
               <h1 class="display-5 mb-3">Impresión 3D personalizada en San Luis Potosí, desde una pieza</h1>
               <p class="lead text-muted mb-4">Figuras, litofanías, regalos y refacciones puntuales para personas, no solo para la industria. Cotizas en línea desde la capital y recibes tu pedido por envío o entrega coordinada.</p>
               <ul class="list-unstyled d-flex flex-wrap gap-2 mb-4"><li class="hero-badge">1 sola pieza</li><li class="hero-badge">Cotización en línea</li><li class="hero-badge">Envío o entrega coordinada</li></ul>
-              <div class="d-flex flex-wrap gap-2"><a href="/3d/contacto/?msg=Hola%2C%20estoy%20en%20San%20Luis%20Potos%C3%AD%20y%20quiero%20cotizar%20una%20pieza%20personalizada.#cotizar" class="btn btn-primary" data-track="cta_cotizar_click" data-cta-location="hero" data-servicio="san-luis-potosi"><i class="bi bi-chat-dots me-2" aria-hidden="true"></i>Pedir cotización</a><a href="/3d/impresion-3d/cotizar/" class="btn btn-outline-dark" data-track="cta_cotizar_click" data-cta-location="hero-cotizador">Subir mi archivo</a></div>
+              <div class="d-flex flex-wrap gap-2"><a href="/3d/contacto/?msg=Hola%2C%20estoy%20en%20San%20Luis%20Potos%C3%AD%20y%20quiero%20cotizar%20una%20pieza%20personalizada.#cotizar" class="btn btn-maker" data-track="cta_cotizar_click" data-cta-location="hero" data-servicio="san-luis-potosi"><i class="bi bi-chat-dots me-2" aria-hidden="true"></i>Pedir cotización</a><a href="/3d/impresion-3d/cotizar/" class="btn btn-outline-dark" data-track="cta_cotizar_click" data-cta-location="hero-cotizador">Subir mi archivo</a></div>
             </div>
             <div class="col-lg-6">
               <div class="page-hero__media"><picture><source srcset="/3d/assets/images/hero-3d-3.webp" type="image/webp" sizes="(min-width: 992px) 50vw, 100vw" /><img src="/3d/assets/images/hero-3d-3.jpg" alt="Lámpara litofanía con fotografía y llaveros con nombre impresos en 3D" class="w-100 h-100" width="1200" height="896" fetchpriority="high" decoding="async" /></picture></div>
@@ -133,7 +132,7 @@
         <div class="container">
           <div class="row mb-4 mb-lg-5">
             <div class="col-lg-8">
-              <span class="text-secondary text-uppercase text-xs fw-bold d-block mb-2">Para quién es</span>
+              <span class="eyebrow d-block mb-2 text-secondary">Para quién es</span>
               <h2 class="display-6 mb-3">Para quien necesita una pieza, no mil</h2>
               <p class="lead text-muted mb-0">Si buscas una figura de tu personaje favorito, un regalo con foto o reemplazar una pieza rota, el pedido mínimo no debería ser un obstáculo.</p>
             </div>
@@ -190,7 +189,7 @@
         <div class="container">
           <div class="row mb-4 mb-lg-5">
             <div class="col-lg-8">
-              <span class="text-secondary text-uppercase text-xs fw-bold d-block mb-2">Pedido a distancia</span>
+              <span class="eyebrow d-block mb-2 text-secondary">Pedido a distancia</span>
               <h2 class="display-6 mb-3">Cómo pedir desde la capital</h2>
               
             </div>
@@ -231,7 +230,7 @@
         <div class="container">
           <div class="row mb-4 mb-lg-5">
             <div class="col-lg-8">
-              <span class="text-secondary text-uppercase text-xs fw-bold d-block mb-2">Materiales</span>
+              <span class="eyebrow d-block mb-2 text-secondary">Materiales</span>
               <h2 class="display-6 mb-3">¿PLA, PETG o resina?</h2>
               
             </div>
@@ -253,7 +252,7 @@
         <div class="container">
           <div class="row mb-4 mb-lg-5">
             <div class="col-lg-8">
-              <span class="text-secondary text-uppercase text-xs fw-bold d-block mb-2">Dudas comunes</span>
+              <span class="eyebrow d-block mb-2 text-secondary">Dudas comunes</span>
               <h2 class="display-6 mb-3">Preguntas frecuentes</h2>
               
             </div>
@@ -322,12 +321,18 @@
 
     </main>
 
-    <footer class="bg-dark pt-6 pt-lg-8 footer">
+    <footer class="site-footer">
       <div class="container">
         <div class="row g-4 pb-4">
           <div class="col-lg-4">
-            <p class="text-white text-uppercase fw-bold mb-2" style="letter-spacing: 0.12rem;">Mardxc 3D &amp; Personalizados</p>
-            <p class="small mb-3">Impresión 3D por encargo, DTF, sublimación y bordado. Taller en Río Verde, San Luis Potosí, con entregas en Ciudad Fernández y la capital, y envíos a todo México.</p>
+            <a class="navbar-brand brand-lockup brand-lockup--light" href="/">
+          <img src="/assets/img/favicon.svg" width="36" height="36" alt="" />
+          <span class="d-flex flex-column">
+            <span class="brand-lockup__name">Mardxc</span>
+            <span class="brand-lockup__sub">Angel Medina Ferretiz</span>
+          </span>
+        </a>
+            <p class="small mt-3 mb-3">Impresión 3D por encargo, DTF, sublimación y bordado. Taller en Río Verde, San Luis Potosí, con entregas en Ciudad Fernández y la capital, y envíos a todo México.</p>
             <ul class="list-unstyled small mb-3">
               <li><i class="bi bi-geo-alt me-2" aria-hidden="true"></i>Río Verde, San Luis Potosí, México</li>
               <!-- [PENDIENTE] WhatsApp en footer (NAP) -->
@@ -335,36 +340,31 @@
               <!-- [PENDIENTE] horario de atención -->
             </ul>
             <div class="d-flex gap-2">
-              <a href="https://www.instagram.com/mardxcx/" target="_blank" rel="noopener" class="btn btn-outline-light btn-icon" aria-label="Instagram @mardxcx"><i class="bi bi-instagram" aria-hidden="true"></i></a>
-              <a href="https://www.facebook.com/mardxcCoding" target="_blank" rel="noopener" class="btn btn-outline-light btn-icon" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+              <a href="https://www.instagram.com/mardxcx/" class="social-btn" target="_blank" rel="noopener" aria-label="Instagram @mardxcx"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+              <a href="https://www.facebook.com/mardxcCoding" class="social-btn" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+              <a href="https://www.linkedin.com/in/mardxc/" class="social-btn" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+              <a href="https://github.com/Mardxc" class="social-btn" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github" aria-hidden="true"></i></a>
             </div>
           </div>
           <div class="col-6 col-md-4 col-lg-2">
-            <p class="text-white fw-semibold small text-uppercase mb-2">Impresión 3D</p>
-            <ul class="list-unstyled small lh-lg mb-0"><li><a class="ft-links" href="/3d/impresion-3d/">Impresión 3D por encargo</a></li><li><a class="ft-links" href="/3d/impresion-3d/cotizar/">Cotizar impresión 3D</a></li><li><a class="ft-links" href="/3d/impresion-3d/figuras-personalizadas/">Figuras personalizadas</a></li><li><a class="ft-links" href="/3d/impresion-3d/resina/">Impresión en resina</a></li><li><a class="ft-links" href="/3d/impresion-3d/refacciones-y-piezas-funcionales/">Refacciones y piezas funcionales</a></li><li><a class="ft-links" href="/3d/impresion-3d/diseno-y-modelado-3d/">Diseño y modelado 3D</a></li></ul>
+            <p class="site-footer__title">Impresión 3D</p>
+            <ul class="list-unstyled small lh-lg mb-0"><li><a href="/3d/impresion-3d/">Impresión 3D por encargo</a></li><li><a href="/3d/impresion-3d/cotizar/">Cotizar impresión 3D</a></li><li><a href="/3d/impresion-3d/figuras-personalizadas/">Figuras personalizadas</a></li><li><a href="/3d/impresion-3d/resina/">Impresión en resina</a></li><li><a href="/3d/impresion-3d/refacciones-y-piezas-funcionales/">Refacciones y piezas funcionales</a></li><li><a href="/3d/impresion-3d/diseno-y-modelado-3d/">Diseño y modelado 3D</a></li></ul>
           </div><div class="col-6 col-md-4 col-lg-2">
-            <p class="text-white fw-semibold small text-uppercase mb-2">Personalizados</p>
-            <ul class="list-unstyled small lh-lg mb-0"><li><a class="ft-links" href="/3d/playeras-personalizadas/">Playeras personalizadas</a></li><li><a class="ft-links" href="/3d/dtf/">DTF textil</a></li><li><a class="ft-links" href="/3d/dtf/por-metro/">DTF por metro</a></li><li><a class="ft-links" href="/3d/dtf/mayoreo/">DTF por mayoreo</a></li><li><a class="ft-links" href="/3d/sublimacion/">Sublimación</a></li><li><a class="ft-links" href="/3d/bordado/">Bordado</a></li><li><a class="ft-links" href="/3d/uniformes/">Uniformes</a></li><li><a class="ft-links" href="/3d/regalos-personalizados/">Regalos personalizados</a></li></ul>
-          </div><div class="col-6 col-md-4 col-lg-2">
-            <p class="text-white fw-semibold small text-uppercase mb-2">Zonas</p>
-            <ul class="list-unstyled small lh-lg mb-0"><li><a class="ft-links" href="/3d/rio-verde/">Río Verde</a></li><li><a class="ft-links" href="/3d/ciudad-fernandez/">Ciudad Fernández</a></li><li><a class="ft-links" href="/3d/san-luis-potosi/">San Luis Potosí</a></li></ul>
+            <p class="site-footer__title">Personalizados</p>
+            <ul class="list-unstyled small lh-lg mb-0"><li><a href="/3d/playeras-personalizadas/">Playeras personalizadas</a></li><li><a href="/3d/dtf/">DTF textil</a></li><li><a href="/3d/dtf/por-metro/">DTF por metro</a></li><li><a href="/3d/dtf/mayoreo/">DTF por mayoreo</a></li><li><a href="/3d/sublimacion/">Sublimación</a></li><li><a href="/3d/bordado/">Bordado</a></li><li><a href="/3d/uniformes/">Uniformes</a></li><li><a href="/3d/regalos-personalizados/">Regalos personalizados</a></li></ul>
           </div>
-          <div class="col-6 col-md-4 col-lg-2">
-            <p class="text-white fw-semibold small text-uppercase mb-2">Taller</p>
-            <ul class="list-unstyled small lh-lg mb-0">
-              <li><a class="ft-links" href="/3d/trabajos/">Trabajos</a></li>
-              <li><a class="ft-links" href="/3d/ayuda/">Ayuda y preguntas</a></li>
-              <li><a class="ft-links" href="/3d/contacto/">Contacto</a></li>
-            </ul>
-            <p class="text-white fw-semibold small text-uppercase mt-3 mb-2">También hago</p>
-            <ul class="list-unstyled small lh-lg mb-0">
-              <li><a class="ft-links" href="/dev/">Páginas web y software</a></li>
-              <li><a class="ft-links" href="/">Mardxc · marca personal</a></li>
+          <div class="col-md-8 col-lg-4 ms-lg-auto">
+            <p class="site-footer__title">Ecosistema Mardxc</p>
+            <ul class="list-unstyled eco-list eco-list--dark mb-0">
+              <li><a href="/" style="--dot: var(--paper);">Mardxc<small>Marca personal</small></a></li>
+              <li><a href="/dev/" style="--dot: var(--dev);">Desarrollo<small>Sitios, apps y software a medida</small></a></li><li><a href="/3d/" style="--dot: var(--maker);">Taller 3D<small>Impresión 3D, DTF, sublimación y bordado</small></a></li><li><a href="https://getzynia.com/" style="--dot: #8e3b5a;" target="_blank" rel="noopener">Zynia <i class="bi bi-arrow-up-right" aria-hidden="true"></i><small>Agenda para barberías y salones</small></a></li><li><a href="https://mard3dcalc.web.app/" style="--dot: #167d8d;" target="_blank" rel="noopener">Mard3DCalc <i class="bi bi-arrow-up-right" aria-hidden="true"></i><small>Calculadora de costos de impresión 3D</small></a></li>
             </ul>
           </div>
         </div>
-        <hr class="bg-secondary" />
-        <p class="small text-center text-md-start pb-4 mb-0">&copy; 2026 Mardxc 3D &amp; Personalizados · Angel Medina Ferretiz</p>
+        <div class="site-footer__bottom">
+          <span>&copy; 2026 Mardxc · Angel Medina Ferretiz</span>
+          <span>Hecho en San Luis Potosí, México</span>
+        </div>
       </div>
     </footer>
 

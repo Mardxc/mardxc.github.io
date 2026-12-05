@@ -14,6 +14,17 @@ La estrategia SEO completa está en [`estrategia-seo-sitios-web.md`](estrategia-
 Cada sitio vive en su carpeta con su propia base (`scripts/site/config.js → bases`). Si alguno pasa a dominio propio,
 se cambia la base y el dominio, y todos los enlaces, canonical y el sitemap se regeneran solos.
 
+**Productos propios** (`config.products`): [Zynia](https://getzynia.com/) (agenda para barberías y salones) y
+[Mard3DCalc](https://mard3dcalc.web.app/) (calculadora de costos de impresión 3D). Aparecen en el hub, en la portada de `/dev`,
+con caso de estudio en `/dev/proyectos/zynia/` y `/dev/proyectos/mard3dcalc/`, y en la barra de ecosistema y el footer de todos los sitios.
+
+## Sistema de diseño único
+
+Los tres sitios comparten `assets/css/brand.css`: paleta cálida clara, Poppins + JetBrains Mono, y el mismo shell
+(barra de ecosistema, navbar y footer, en `scripts/site/layouts.js`). Cada sitio solo cambia su acento
+(`--accent`: naranja maker en `/` y `/3d`, teal en `/dev`); los productos conservan su color de marca en
+`.product-tile`. `3d/assets/css/style.css` solo guarda componentes propios del taller (slider, calculadora DTF).
+
 ## Páginas generadas (SEO)
 
 Las páginas HTML **no se editan a mano**: se generan desde `src/pages/` con `npm run pages`.

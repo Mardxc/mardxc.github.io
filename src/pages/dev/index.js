@@ -41,7 +41,7 @@ ${h.hero({
   image: "/dev/img/home/logistica-erp.PNG",
   alt: "Pantalla del sistema web de logística con rastreo GPS desarrollado por Mardxc",
   badges: ["Web y móvil", "SEO técnico incluido", "Trabajo remoto"],
-  ctas: `<a href="${h.url("contacto/")}" class="btn btn-dev" data-track="cta_proyecto_click" data-cta-location="hero">Cotizar mi proyecto</a><a href="${h.url("proyectos/")}" class="btn btn-outline-light">Ver proyectos</a>`,
+  ctas: `<a href="${h.url("contacto/")}" class="btn btn-dev" data-track="cta_proyecto_click" data-cta-location="hero">Cotizar mi proyecto</a><a href="${h.url("proyectos/")}" class="btn btn-outline-dark">Ver proyectos</a>`,
 })}
 
 ${h.section({
@@ -75,11 +75,20 @@ ${h.section({
     ],
     { cols: 4 }
   )}
-  <p class="mt-4 mb-0"><a class="btn btn-outline-light" href="${h.url("proyectos/")}">Ver todos los proyectos</a></p>`,
+  <p class="mt-4 mb-0"><a class="btn btn-outline-dark" href="${h.url("proyectos/")}">Ver todos los proyectos</a></p>`,
+})}
+
+${h.section({
+  id: "productos",
+  eyebrow: "Productos propios",
+  title: "Apps que diseño, programo y opero",
+  intro: "Además de proyectos para clientes, mantengo mis propios productos en producción. Son la mejor muestra de cómo trabajo de punta a punta.",
+  inner: h.products({ where: "dev-inicio" }),
 })}
 
 ${h.section({
   id: "para-quien",
+  alt: true,
   eyebrow: "Para quién",
   title: "Páginas web por giro de negocio",
   intro: "Un sitio funciona mejor cuando habla el idioma de tus clientes. Estos son giros donde una página bien hecha cambia la forma de conseguir clientes:",
@@ -96,7 +105,6 @@ ${h.section({
 
 ${h.section({
   id: "proceso",
-  alt: true,
   eyebrow: "Proceso",
   title: "Cómo trabajamos un proyecto",
   inner: h.steps([
@@ -107,7 +115,7 @@ ${h.section({
   ]),
 })}
 
-${h.faq({ alt: false })}
+${h.faq()}
 ${h.ctaBand({
   title: "¿Tienes un proyecto en mente?",
   text: "Cuéntame qué necesitas y te respondo con una propuesta. También hago impresión 3D y personalizados en el taller.",

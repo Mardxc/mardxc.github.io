@@ -1,113 +1,16 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap');
+/* ==========================================================
+   Taller 3D (/3d) — solo componentes propios del taller.
+   Colores, tipografía, navbar, footer, botones, tarjetas, FAQ,
+   formularios y héroes vienen del sistema común:
+   /assets/css/brand.css (se carga antes que este archivo).
+   ========================================================== */
 
-:root {
-  --gray-50: #f6f5f4;
-  --gray-100: #ecebe9;
-  --gray-200: #dad7d2;
-  --gray-300: #c5c0b9;
-  --gray-400: #b3aca3;
-  --gray-500: #a0988d;
-  --gray-600: #837a6d;
-  --gray-700: #615b51;
-  --gray-800: #433e38;
-  --gray-900: #211f1c;
-  --gray-950: #11100e;
-  --bs-primary: #000000;
-  --bs-primary-rgb: 0, 0, 0;
-  --bs-secondary: #d47f31;
-  --bs-secondary-rgb: 212, 127, 49;
-  --bs-light: var(--gray-100);
-  --bs-light-rgb: 236, 235, 233;
-  --bs-border-color: var(--gray-100);
-  --bs-border-radius: 0;
-  --bs-border-radius-sm: 0;
-  --bs-border-radius-lg: 0;
-  --bs-font-sans-serif: 'Poppins', sans-serif;
-  --swiper-theme-color: #000000;
-}
+.site-taller { --swiper-theme-color: var(--ink); --swiper-navigation-color: var(--ink); }
 
-body {
-  font-family: 'Poppins', sans-serif;
-  color: var(--gray-800);
-  background-color: #ffffff;
-}
-
-h1, h2, h3, h4, h5, h6,
-.display-3, .display-4, .display-5 {
-  font-weight: 400;
-  color: var(--gray-900);
-}
-
-a {
-  text-decoration: none;
-  color: inherit;
-  transition: color 0.2s ease;
-}
-
-a:hover {
-  color: var(--bs-secondary);
-}
-
-.btn {
-  border-radius: 0;
-  padding: 0.85rem 1.5rem;
-  font-weight: 500;
-}
-
-.btn-sm {
-  padding: 0.55rem 1.1rem;
-}
-
-.btn-primary {
-  background-color: #000000;
-  border-color: #000000;
-  color: #ffffff;
-}
-
-.btn-primary:hover,
-.btn-primary:focus {
-  background-color: var(--gray-800);
-  border-color: var(--gray-800);
-  color: #ffffff;
-}
-
-.btn-outline-dark {
-  border-radius: 0;
-  border-color: #000000;
-  color: #000000;
-}
-
-.btn-outline-dark:hover {
-  background-color: #000000;
-  color: #ffffff;
-}
-
-.card,
-.form-control,
-.form-select,
-.offcanvas {
-  border-radius: 0;
-}
-
-.text-secondary {
-  color: var(--bs-secondary) !important;
-}
-
-.bg-light {
-  background-color: var(--gray-100) !important;
-}
-
-.bg-stone {
-  background-color: var(--gray-50) !important;
-}
-
-.bg-dark {
-  background-color: var(--gray-900) !important;
-}
-
-/* Custom spacing matching Furnish template */
+/* Espaciados de la plantilla original usados por las páginas del taller */
 .py-6 { padding-top: 2.5rem; padding-bottom: 2.5rem; }
 .pt-6 { padding-top: 2.5rem; }
+.pb-6 { padding-bottom: 2.5rem; }
 .pt-8 { padding-top: 4rem; }
 .pb-8 { padding-bottom: 4rem; }
 .pb-10 { padding-bottom: 6rem; }
@@ -119,6 +22,7 @@ a:hover {
   .py-lg-10 { padding-top: 6rem; padding-bottom: 6rem; }
   .py-lg-11 { padding-top: 8rem; padding-bottom: 8rem; }
   .pt-lg-8 { padding-top: 4rem; }
+  .pb-lg-8 { padding-bottom: 4rem; }
   .px-lg-11 { padding-left: 8rem; padding-right: 8rem; }
   .px-md-8 { padding-left: 4rem; padding-right: 4rem; }
   .mx-lg-8 { margin-left: 4rem; margin-right: 4rem; }
@@ -128,205 +32,43 @@ a:hover {
   .w-lg-50 { width: 50% !important; }
 }
 
-/* Navbar (Furnish custom) */
-.navbar-custom {
-  background-color: #ffffff;
-}
+/* Secciones del taller: alternan blanco y papel */
+.site-taller main > section.bg-white { background: var(--white) !important; }
 
-.navbar-custom .navbar-nav {
-  line-height: 1;
-}
-
-.navbar-custom .navbar-nav .nav-item .nav-link {
-  font-size: 0.875rem;
-  text-transform: uppercase;
-  padding: 0.75rem 1rem;
-  color: var(--gray-700);
-  font-weight: 500;
-}
-
-.navbar-custom .navbar-nav .nav-item .nav-link:hover,
-.navbar-custom .navbar-nav .nav-item .nav-link.active {
-  color: var(--gray-900);
-}
-
-.text-xs {
-  font-size: 0.75rem;
-}
-
-.btn-icon {
-  height: 3rem;
-  width: 3rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: 0;
-}
-
-/* Hero Slider Overlay */
+/* Slider del inicio */
 .hero-slide-card {
-  background-color: var(--gray-50);
+  background-color: var(--paper);
   min-height: 460px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
 }
-
-.hero-slide-img {
-  width: 100%;
-  max-height: 480px;
-  object-fit: cover;
-  display: block;
-}
-
+.hero-slide-img { width: 100%; max-height: 480px; object-fit: cover; display: block; }
 .hero-overlay-top {
   background: linear-gradient(180deg, rgba(246, 245, 244, 0.92) 0%, rgba(246, 245, 244, 0.6) 70%, rgba(246, 245, 244, 0) 100%);
   padding: 2rem 1.5rem 3rem;
 }
-
 .hero-overlay-bottom {
   background: linear-gradient(0deg, rgba(246, 245, 244, 0.96) 0%, rgba(246, 245, 244, 0.86) 72%, rgba(246, 245, 244, 0) 100%);
   padding: 2.5rem 1.5rem 1.75rem;
 }
 
-/* Product Cards */
-.product-card {
-  border: 1px solid var(--gray-100);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
+/* Tarjetas de producto */
+.product-card { transition: transform 0.25s ease, box-shadow 0.25s ease; }
+.product-card:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
 
-.product-card:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 0.75rem 1.5rem rgba(17, 16, 14, 0.08);
-}
-
-.product-thumb-wrap {
-  background-color: var(--gray-50);
-  aspect-ratio: 4 / 3;
-  overflow: hidden;
-}
-
-.product-thumb-wrap img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform 0.35s ease;
-}
-
-.product-card:hover .product-thumb-wrap img {
-  transform: scale(1.03);
-}
-
-/* Swiper overrides matching Furnish */
+/* Swiper */
 .swiper-pagination-bullet {
   width: 10px;
   height: 10px;
-  display: inline-block;
   border-radius: 50%;
   background: transparent;
   opacity: 0.35;
-  border: 2px solid #000000;
+  border: 2px solid var(--ink);
 }
-
-.swiper-pagination-bullet-active {
-  opacity: 1;
-  background: #000000;
-  border-color: #000000;
-}
-
-.swiper-button-prev,
-.swiper-button-next {
-  width: 44px;
-  height: 44px;
-  color: #000000;
-}
-
-.swiper-button-prev::after,
-.swiper-button-next::after {
-  font-size: 26px;
-  font-weight: 700;
-}
-
-/* Footer */
-.footer {
-  color: var(--gray-500);
-}
-
-.footer .ft-links {
-  color: var(--gray-400);
-}
-
-.footer .ft-links:hover {
-  color: #ffffff;
-}
-
-/* Parent Brand Top Strip */
-.brand-bridge-bar {
-  background-color: var(--gray-950);
-  color: var(--gray-200);
-  font-size: 0.8rem;
-}
-
-.brand-bridge-bar a {
-  color: var(--gray-200);
-}
-
-.brand-bridge-bar a:hover {
-  color: var(--bs-secondary);
-}
-
-/* ==========================================================
-   Páginas SEO generadas (scripts/site) — componentes compartidos
-   ========================================================== */
-
-/* Contraste AA: el naranja de marca se oscurece cuando es texto sobre claro */
-.site-taller .text-secondary { color: #9a5212 !important; }
-.site-taller a.text-secondary:hover { color: #000 !important; }
-
-.skip-link { position: absolute; left: 1rem; top: 0.5rem; z-index: 2000; background: #000; color: #fff; padding: 0.5rem 1rem; }
-
-.site-taller .navbar-custom .dropdown-menu { font-size: 0.9rem; }
-.site-taller .navbar-custom .dropdown-item.active,
-.site-taller .navbar-custom .dropdown-item:active { background-color: var(--gray-900); color: #fff; }
-
-.breadcrumb-taller { background: var(--gray-50); border-bottom: 1px solid var(--gray-100); font-size: 0.8rem; padding: 0.6rem 0; }
-.breadcrumb-taller .breadcrumb-item a { color: var(--gray-700); text-decoration: underline; text-underline-offset: 2px; }
-
-.page-hero--taller { padding: 2.5rem 0; background: var(--gray-50); }
-@media (min-width: 992px) { .page-hero--taller { padding: 4.5rem 0; } }
-.page-hero__media { aspect-ratio: 4 / 3; overflow: hidden; background: var(--gray-100); }
-.page-hero__media img { object-fit: cover; display: block; }
-.hero-badge { border: 1px solid var(--gray-200); background: #fff; padding: 0.35rem 0.75rem; font-size: 0.8rem; font-weight: 500; }
-
-.step-num { display: block; font-size: 2rem; font-weight: 600; line-height: 1; margin-bottom: 0.75rem; }
-.card-link { transition: transform 0.2s ease, box-shadow 0.2s ease; }
-.card-link:hover { transform: translateY(-3px); box-shadow: 0 0.75rem 1.5rem rgba(17, 16, 14, 0.08); }
-.checklist li { padding: 0.3rem 0; }
-
-.compare-table { caption-side: top; }
-.compare-table th[scope="col"] { background: var(--gray-900); color: #fff; font-weight: 500; }
-.compare-table th[scope="row"] { font-weight: 600; white-space: nowrap; }
-
-.faq-accordion .accordion-button { font-weight: 500; }
-.faq-accordion .accordion-button:not(.collapsed) { background: var(--gray-100); color: var(--gray-900); box-shadow: none; }
-.faq-accordion .accordion-item, .faq-accordion .accordion-button { border-radius: 0 !important; }
-
-.cta-band--taller { background: var(--gray-900); color: #fff; }
-.cta-band--taller h2 { color: #fff; }
-
-.related-links { border-top: 1px solid var(--gray-100); padding-top: 1.5rem; margin-top: 2rem; }
-
-.prose { max-width: 46rem; font-size: 1.05rem; line-height: 1.75; }
-.prose h2 { font-size: 1.6rem; margin-top: 2.25rem; margin-bottom: 0.75rem; }
-.prose h3 { font-size: 1.25rem; margin-top: 1.75rem; }
-.prose a { text-decoration: underline; text-underline-offset: 2px; }
-
-.offcanvas-nav a { color: var(--gray-800); }
-
-/* Botón flotante de WhatsApp / cotizar en móvil */
-.wa-float { position: fixed; right: 1rem; bottom: 1rem; z-index: 1040; display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.1rem; background: #1f7a3d; color: #fff; font-weight: 600; font-size: 0.95rem; box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.25); }
-.wa-float:hover, .wa-float:focus { color: #fff; background: #17602f; }
-.wa-float i { font-size: 1.3rem; }
-.site-taller main { padding-bottom: 0; }
-@media (max-width: 991.98px) { .site-taller footer { padding-bottom: 4.5rem; } }
+.swiper-pagination-bullet-active { opacity: 1; background: var(--maker); border-color: var(--maker); }
+.swiper-button-prev, .swiper-button-next { width: 44px; height: 44px; color: var(--ink); }
+.swiper-button-prev::after, .swiper-button-next::after { font-size: 26px; font-weight: 700; }
 
 /* Calculadora DTF */
-.dtf-calc output { font-size: 1.75rem; font-weight: 600; display: block; color: var(--gray-900); }
-.dtf-calc .calc-result { background: #fff; border: 1px solid var(--gray-200); padding: 1rem; height: 100%; }
+.dtf-calc output { font-size: 1.75rem; font-weight: 600; display: block; color: var(--ink); }
+.dtf-calc .calc-result { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem; height: 100%; }

@@ -51,7 +51,7 @@ ${h.hero({
   image: "/dev/img/home/app-gestion-personal.PNG",
   alt: "Pantallas de la app móvil de gestión de personal para iOS y Android",
   badges: ["Web, iOS y Android", "Por etapas", "Hecho a tu proceso"],
-  ctas: `<a href="${h.url("contacto/")}?servicio=Software%20a%20medida" class="btn btn-dev" data-track="cta_proyecto_click" data-cta-location="hero" data-servicio="software-a-medida">Cotizar mi sistema</a>${h.wa({ where: "hero", cls: "btn btn-outline-light", label: h.hasWa() ? "Escribir por WhatsApp" : "Mandar mensaje" })}`,
+  ctas: `<a href="${h.url("contacto/")}?servicio=Software%20a%20medida" class="btn btn-dev" data-track="cta_proyecto_click" data-cta-location="hero" data-servicio="software-a-medida">Cotizar mi sistema</a>${h.wa({ where: "hero", cls: "btn btn-outline-dark", label: h.hasWa() ? "Escribir por WhatsApp" : "Mandar mensaje" })}`,
 })}
 
 ${h.section({

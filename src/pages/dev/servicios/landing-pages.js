@@ -52,7 +52,7 @@ ${h.hero({
   image: "/dev/img/home/logistica-erp.PNG",
   alt: "Pantalla de un sistema web desarrollado por Angel Medina Ferretiz",
   badges: ["Mobile-first", "SEO técnico incluido", "GA4 y eventos"],
-  ctas: `<a href="${h.url("contacto/")}?servicio=Landing%20page" class="btn btn-dev" data-track="cta_proyecto_click" data-cta-location="hero" data-servicio="landing-page">Cotizar mi landing page</a>${h.wa({ where: "hero", cls: "btn btn-outline-light", label: h.hasWa() ? "Escribir por WhatsApp" : "Mandar mensaje" })}`,
+  ctas: `<a href="${h.url("contacto/")}?servicio=Landing%20page" class="btn btn-dev" data-track="cta_proyecto_click" data-cta-location="hero" data-servicio="landing-page">Cotizar mi landing page</a>${h.wa({ where: "hero", cls: "btn btn-outline-dark", label: h.hasWa() ? "Escribir por WhatsApp" : "Mandar mensaje" })}`,
 })}
 
 ${h.section({

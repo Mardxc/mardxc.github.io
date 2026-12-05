@@ -19,7 +19,7 @@ try {
 }
 
 const ROOT = path.resolve(__dirname, "..", "..");
-const DIRS = ["3d/assets/images", "dev/img/home"];
+const DIRS = ["3d/assets/images", "dev/img/home", "assets/img/productos"];
 
 (async () => {
   for (const dir of DIRS) {

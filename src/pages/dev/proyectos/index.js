@@ -6,7 +6,7 @@ module.exports = {
   path: "proyectos/",
   title: "Proyectos de desarrollo web y apps en México | Mardxc Dev",
   description:
-    "Portafolio de Angel Medina Ferretiz: sistema de logística con GPS, apps de personal y nómina y la tienda Akire Shop. Problema, solución y resultado de cada uno.",
+    "Portafolio de Angel Medina Ferretiz: las apps propias Zynia y Mard3DCalc, logística con GPS, apps de personal y nómina y Akire Shop, con problema y resultado.",
   image: "/dev/img/home/logistica-erp.PNG",
   imageAlt: "Sistema web de logística desarrollado por Angel Medina Ferretiz",
   crumbs: [["Proyectos", "proyectos/"]],

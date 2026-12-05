@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="es-MX">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mard3DCalc: calculadora de costos de impresión 3D | Mardxc Dev</title>
+    <meta name="description" content="Caso de Mard3DCalc, la app gratuita de Mardxc para calcular el costo real de impresiones 3D: material, luz, desgaste, fallos, margen, lotes y cotizaciones." />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://mardxc.github.io/dev/proyectos/mard3dcalc/" />
+    <meta name="author" content="Angel Medina Ferretiz" />
+    <meta name="theme-color" content="#f6f5f4" />
+    
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_MX" />
+    <meta property="og:site_name" content="Angel Medina Ferretiz · Desarrollo web freelance" />
+    <meta property="og:title" content="Mard3DCalc: calculadora de costos de impresión 3D | Mardxc Dev" />
+    <meta property="og:description" content="Caso de Mard3DCalc, la app gratuita de Mardxc para calcular el costo real de impresiones 3D: material, luz, desgaste, fallos, margen, lotes y cotizaciones." />
+    <meta property="og:url" content="https://mardxc.github.io/dev/proyectos/mard3dcalc/" />
+    <meta property="og:image" content="https://mardxc.github.io/assets/img/productos/mard3dcalc-taller.jpg" />
+    <meta property="og:image:alt" content="Impresora 3D con carretes de filamento y piezas impresas en tonos azul y verde azulado" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Mard3DCalc: calculadora de costos de impresión 3D | Mardxc Dev" />
+    <meta name="twitter:description" content="Caso de Mard3DCalc, la app gratuita de Mardxc para calcular el costo real de impresiones 3D: material, luz, desgaste, fallos, margen, lotes y cotizaciones." />
+    <meta name="twitter:image" content="https://mardxc.github.io/assets/img/productos/mard3dcalc-taller.jpg" />
+    <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="/assets/css/brand.min.css" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://mardxc.github.io/dev/#persona","name":"Angel Medina Ferretiz","alternateName":"Mardxc","jobTitle":"Desarrollador web y de software freelance","url":"https://mardxc.github.io/dev/","image":"https://mardxc.github.io/dev/img/home/logistica-erp.PNG","address":{"@type":"PostalAddress","addressRegion":"San Luis Potosí","addressCountry":"MX"},"sameAs":["https://www.linkedin.com/in/mardxc/","https://github.com/Mardxc","https://www.instagram.com/mardxcx/","https://www.facebook.com/mardxcCoding"],"knowsAbout":["Desarrollo web","Landing pages","Tiendas en línea","Aplicaciones móviles","Software a medida"]},{"@type":"ProfessionalService","@id":"https://mardxc.github.io/dev/#servicio-profesional","name":"Angel Medina Ferretiz · Desarrollo web freelance","url":"https://mardxc.github.io/dev/","image":"https://mardxc.github.io/dev/img/home/logistica-erp.PNG","founder":{"@id":"https://mardxc.github.io/dev/#persona"},"areaServed":{"@type":"Country","name":"México"},"address":{"@type":"PostalAddress","addressRegion":"San Luis Potosí","addressCountry":"MX"},"sameAs":["https://www.linkedin.com/in/mardxc/","https://github.com/Mardxc"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Desarrollo web","item":"https://mardxc.github.io/dev/"},{"@type":"ListItem","position":2,"name":"Proyectos","item":"https://mardxc.github.io/dev/proyectos/"},{"@type":"ListItem","position":3,"name":"Mard3DCalc","item":"https://mardxc.github.io/dev/proyectos/mard3dcalc/"}]},{"@type":"CreativeWork","name":"Mard3DCalc","description":"Producto propio para makers, emprendedores y pequeños talleres: calcula el costo real de cada impresión, guarda cotizaciones y organiza filamentos, equipo y perfiles de impresión. Gratis en mard3dcalc.web.app.","image":"https://mardxc.github.io/assets/img/productos/mard3dcalc-taller.jpg","url":"https://mardxc.github.io/dev/proyectos/mard3dcalc/","creator":{"@id":"https://mardxc.github.io/dev/#persona"},"inLanguage":"es-MX"}]}</script>
+    <!-- Google Analytics 4: eventos whatsapp_click, cta_cotizar_click, generate_lead y file_upload en /assets/js/site.min.js -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-EGTPRFRJ6B"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-EGTPRFRJ6B');
+    </script>
+  </head>
+  <body class="site-dev">
+    <a class="visually-hidden-focusable skip-link" href="#contenido">Saltar al contenido</a>
+    <div class="eco-bar">
+      <div class="container d-flex align-items-center gap-3">
+        <a href="/" class="eco-bar__home">Mardxc</a>
+        <nav aria-label="Ecosistema Mardxc" class="eco-bar__nav"><ul><li><a href="/dev/" class="eco-bar__link is-current" style="--dot: var(--dev);" aria-current="true">Desarrollo</a></li><li><a href="/3d/" class="eco-bar__link" style="--dot: var(--maker);">Taller 3D</a></li><li><a href="https://getzynia.com/" class="eco-bar__link" style="--dot: #8e3b5a;" target="_blank" rel="noopener">Zynia<i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></li><li><a href="https://mard3dcalc.web.app/" class="eco-bar__link" style="--dot: #167d8d;" target="_blank" rel="noopener">Mard3DCalc<i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></li></ul></nav>
+        <span class="eco-bar__meta ms-auto d-none d-xl-inline">Río Verde · San Luis Potosí · México</span>
+      </div>
+    </div>
+    <nav class="navbar navbar-expand-lg brand-navbar sticky-top" aria-label="Principal">
+      <div class="container">
+        <a class="navbar-brand brand-lockup" href="/dev/">
+          <img src="/assets/img/favicon.svg" width="36" height="36" alt="" />
+          <span class="d-flex flex-column">
+            <span class="brand-lockup__name">Mardxc</span>
+            <span class="brand-lockup__sub">Desarrollo web</span>
+          </span>
+        </a>
+        <div class="collapse navbar-collapse">
+          <ul class="navbar-nav mx-auto gap-lg-1"><li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="nav-dd-0" role="button" data-bs-toggle="dropdown" aria-expanded="false">Servicios</a>
+            <ul class="dropdown-menu " aria-labelledby="nav-dd-0">
+              <li><a class="dropdown-item" href="/dev/servicios/">Todos los servicios</a></li><li><a class="dropdown-item" href="/dev/servicios/sitios-web-para-negocios/">Sitios web para negocios</a></li><li><a class="dropdown-item" href="/dev/servicios/landing-pages/">Landing pages</a></li><li><a class="dropdown-item" href="/dev/servicios/tiendas-en-linea/">Tiendas en línea</a></li><li><a class="dropdown-item" href="/dev/servicios/software-a-medida/">Software a medida</a></li>
+            </ul>
+          </li><li class="nav-item"><a class="nav-link" href="/dev/proyectos/">Proyectos</a></li><li class="nav-item"><a class="nav-link" href="/dev/precios/">Precios</a></li><li class="nav-item"><a class="nav-link" href="/dev/sobre-mi/">Sobre mí</a></li><li class="nav-item"><a class="nav-link" href="/dev/blog/">Blog</a></li><li class="nav-item"><a class="nav-link" href="/dev/contacto/">Contacto</a></li></ul>
+          <div class="d-flex gap-2"><a href="/dev/contacto/" class="btn btn-dev btn-sm" data-track="cta_proyecto_click" data-cta-location="navbar">Cotizar proyecto</a></div>
+        </div>
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#menuDev" aria-controls="menuDev" aria-label="Abrir menú">
+          <i class="bi bi-list fs-2" aria-hidden="true"></i>
+        </button>
+      </div>
+    </nav>
+
+    <div class="offcanvas offcanvas-end brand-offcanvas" tabindex="-1" id="menuDev" aria-labelledby="menuDevLabel">
+      <div class="offcanvas-header">
+        <p class="offcanvas-title fw-semibold mb-0" id="menuDevLabel">Mardxc · Desarrollo web</p>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+      </div>
+      <div class="offcanvas-body d-flex flex-column">
+        <ul class="list-unstyled offcanvas-nav"><li class="mt-2"><span class="eyebrow text-soft">Servicios</span>
+          <ul class="list-unstyled ms-2 mb-2"><li><a class="d-block py-1" href="/dev/servicios/">Todos los servicios</a></li><li><a class="d-block py-1" href="/dev/servicios/sitios-web-para-negocios/">Sitios web para negocios</a></li><li><a class="d-block py-1" href="/dev/servicios/landing-pages/">Landing pages</a></li><li><a class="d-block py-1" href="/dev/servicios/tiendas-en-linea/">Tiendas en línea</a></li><li><a class="d-block py-1" href="/dev/servicios/software-a-medida/">Software a medida</a></li></ul></li><li><a class="d-block py-1 fw-semibold" href="/dev/proyectos/">Proyectos</a></li><li><a class="d-block py-1 fw-semibold" href="/dev/precios/">Precios</a></li><li><a class="d-block py-1 fw-semibold" href="/dev/sobre-mi/">Sobre mí</a></li><li><a class="d-block py-1 fw-semibold" href="/dev/blog/">Blog</a></li><li><a class="d-block py-1 fw-semibold" href="/dev/contacto/">Contacto</a></li></ul>
+        <div class="d-grid gap-2 my-3"><a href="/dev/contacto/" class="btn btn-dev btn-sm" data-track="cta_proyecto_click" data-cta-location="menu-movil">Cotizar proyecto</a></div>
+        <p class="eyebrow text-soft mt-auto mb-2">Ecosistema Mardxc</p>
+        <ul class="list-unstyled eco-list mb-0"><li><a href="/3d/" style="--dot: var(--maker);">Taller 3D<small>Impresión 3D, DTF, sublimación y bordado</small></a></li><li><a href="https://getzynia.com/" style="--dot: #8e3b5a;" target="_blank" rel="noopener">Zynia<small>Agenda para barberías y salones</small></a></li><li><a href="https://mard3dcalc.web.app/" style="--dot: #167d8d;" target="_blank" rel="noopener">Mard3DCalc<small>Calculadora de costos de impresión 3D</small></a></li></ul>
+      </div>
+    </div>
+
+    <nav aria-label="Ruta de navegación" class="breadcrumb-dev">
+      <div class="container">
+        <ol class="breadcrumb mb-0">
+          <li class="breadcrumb-item"><a href="/dev/">Desarrollo web</a></li><li class="breadcrumb-item"><a href="/dev/proyectos/">Proyectos</a></li><li class="breadcrumb-item active" aria-current="page">Mard3DCalc</li>
+        </ol>
+      </div>
+    </nav>
+    <main id="contenido">
+
+
+      <section class="page-hero page-hero--dev">
+        <div class="container">
+          <div class="row align-items-center g-4 g-lg-5">
+            <div class="col-lg-6">
+              <span class="eyebrow d-block mb-2 text-dev">Proyecto · Producto propio · App</span>
+              <h1 class="display-5 mb-3">Mard3DCalc: calculadora de costos para impresión 3D</h1>
+              <p class="lead text-soft mb-4">Producto propio para makers, emprendedores y pequeños talleres: calcula el costo real de cada impresión, guarda cotizaciones y organiza filamentos, equipo y perfiles de impresión. Gratis en mard3dcalc.web.app.</p>
+              <ul class="list-unstyled d-flex flex-wrap gap-2 mb-4"><li class="hero-badge">Web, Android e iOS</li><li class="hero-badge">Gratis</li><li class="hero-badge">Modo claro y oscuro</li></ul>
+              <div class="d-flex flex-wrap gap-2"><a href="/dev/contacto/?servicio=Software%20a%20medida" class="btn btn-dev" data-track="cta_proyecto_click" data-cta-location="hero" data-servicio="software-a-medida">Quiero algo similar</a><a href="/dev/servicios/software-a-medida/" class="btn btn-outline-dark">Ver el servicio</a></div>
+            </div>
+            <div class="col-lg-6">
+              <div class="page-hero__media"><picture><source srcset="/assets/img/productos/mard3dcalc-taller.webp" type="image/webp" sizes="(min-width: 992px) 50vw, 100vw" /><img src="/assets/img/productos/mard3dcalc-taller.jpg" alt="Impresora 3D con carretes de filamento y piezas impresas en tonos azul y verde azulado" class="w-100 h-100" width="1376" height="768" fetchpriority="high" decoding="async" /></picture></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <section id="caso" class="py-5 py-lg-6 ">
+        <div class="container">
+          
+          <div class="row g-4">
+    <div class="col-lg-4">
+      <div class="card card-dark h-100 p-4">
+        <span class="step-num text-dev">01</span>
+        <h2 class="h4 mb-2">Problema</h2>
+        <p class="text-soft mb-0">Quien imprime en 3D suele cobrar "a ojo": cuenta el filamento pero olvida la luz, el desgaste de la máquina, las piezas fallidas y su margen, y termina perdiendo dinero en cada pedido.</p>
+      </div>
+    </div>
+    <div class="col-lg-4">
+      <div class="card card-dark h-100 p-4">
+        <span class="step-num text-dev">02</span>
+        <h2 class="h4 mb-2">Solución</h2>
+        <p class="text-soft mb-3">Una calculadora pensada para el trabajo diario de un taller:</p>
+        <ul class="checklist list-unstyled mb-0"><li><i class="bi bi-check2 text-dev me-2" aria-hidden="true"></i>Costeo multi-pieza: gramos, precio por kg, horas, kWh, desgaste, fallos y márgenes.</li><li><i class="bi bi-check2 text-dev me-2" aria-hidden="true"></i>Cálculo por lotes para producción repetitiva.</li><li><i class="bi bi-check2 text-dev me-2" aria-hidden="true"></i>Historial de cotizaciones con desglose para compartir con el cliente.</li><li><i class="bi bi-check2 text-dev me-2" aria-hidden="true"></i>Inventario de filamentos y equipo, y perfiles de impresión reutilizables.</li><li><i class="bi bi-check2 text-dev me-2" aria-hidden="true"></i>Comunidad y blog técnico para makers.</li></ul>
+      </div>
+    </div>
+    <div class="col-lg-4">
+      <div class="card card-dark h-100 p-4">
+        <span class="step-num text-dev">03</span>
+        <h2 class="h4 mb-2">Resultado</h2>
+        <p class="text-soft mb-0">Mard3DCalc está en línea en mard3dcalc.web.app: se usa gratis y sin registro, con inicio de sesión con Google para guardar cotizaciones e inventario.<!-- [PENDIENTE] métrica de resultado del proyecto &quot;Mard3DCalc&quot; --></p>
+      </div>
+    </div>
+  </div>
+  <div class="d-flex flex-wrap align-items-center gap-2 mt-4"><span class="eyebrow text-soft me-2">Stack</span><span class="hero-badge">Flutter</span><span class="hero-badge">GetX</span><span class="hero-badge">Firebase Auth</span><span class="hero-badge">Cloud Firestore</span><span class="hero-badge">Firebase Hosting</span></div>
+        </div>
+      </section>
+
+      <section class="py-5 py-lg-6">
+        <div class="container">
+          <div class="product-band p-4 p-lg-5" style="--product: #167d8d;">
+            <div class="row align-items-center g-4 g-lg-5">
+              <div class="col-lg-9">
+                <div class="d-flex align-items-center gap-3 mb-3">
+                  <span class="product-tile__logo" style="--product-soft: #fff;"><img src="/assets/img/productos/mard3dcalc-mark.svg" alt="" width="40" height="40" /></span>
+                  <span class="eyebrow">Gratis · En línea · App · Web, Android e iOS</span>
+                </div>
+                <h2 class="display-6 mb-3">Calcula tu próxima impresión</h2>
+                <p class="lead mb-4">Material, luz, desgaste, fallos y margen en un solo cálculo. Calcula. Imprime. Crece.</p>
+                <div class="d-flex flex-wrap gap-2">
+                  <a href="https://mard3dcalc.web.app/" class="btn btn-light btn-lg" target="_blank" rel="noopener" data-track="product_click" data-cta-location="caso" data-servicio="mard3dcalc">Abrir mard3dcalc.web.app <i class="bi bi-box-arrow-up-right ms-1" aria-hidden="true"></i></a>
+                  <a href="/dev/contacto/" class="btn btn-outline-light btn-lg" data-track="cta_proyecto_click" data-cta-location="caso-producto">Quiero un producto así</a>
+                </div>
+              </div>
+              
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <section id="relacionados" class="py-5 py-lg-6 section-surface ">
+        <div class="container">
+          <div class="row mb-4 mb-lg-5">
+            <div class="col-lg-8">
+              <span class="eyebrow d-block mb-2 text-dev">Más proyectos</span>
+              <h2 class="display-6 mb-3">Otros trabajos del portafolio</h2>
+              
+            </div>
+          </div>
+          
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="card card-dark h-100 card-link">
+            <div class="project-thumb"><picture><source srcset="/assets/img/productos/zynia-salon.webp" type="image/webp" sizes="(min-width: 992px) 33vw, 100vw" /><img src="/assets/img/productos/zynia-salon.jpg" alt="Salón de belleza que usa la agenda Zynia" class="w-100 h-100" width="1376" height="919" loading="lazy" decoding="async" /></picture></div>
+            <div class="card-body p-4 d-flex flex-column">
+              
+              <p class="text-uppercase text-xs fw-bold text-dev mb-2">Producto propio · SaaS</p>
+              <h3 class="h5 mb-2"><a href="/dev/proyectos/zynia/" class="stretched-link">Zynia</a></h3>
+              <p class="text-soft small mb-0">Agenda para barberías y salones con catálogo público de reservas.</p>
+            </div>
+          </div>
+        </div><div class="col-md-6 col-lg-4">
+          <div class="card card-dark h-100 card-link">
+            <div class="project-thumb"><picture><source srcset="/dev/img/home/logistica-erp.webp" type="image/webp" sizes="(min-width: 992px) 33vw, 100vw" /><img src="/dev/img/home/logistica-erp.PNG" alt="Sistema web de logística con rastreo GPS" class="w-100 h-100" width="700" height="467" loading="lazy" decoding="async" /></picture></div>
+            <div class="card-body p-4 d-flex flex-column">
+              
+              <p class="text-uppercase text-xs fw-bold text-dev mb-2">Web · ERP y GPS</p>
+              <h3 class="h5 mb-2"><a href="/dev/proyectos/sistema-de-logistica/" class="stretched-link">Sistema de logística</a></h3>
+              <p class="text-soft small mb-0">Operación y administración con rastreo GPS de unidades.</p>
+            </div>
+          </div>
+        </div><div class="col-md-6 col-lg-4">
+          <div class="card card-dark h-100 card-link">
+            <div class="project-thumb"><picture><source srcset="/dev/img/home/app-gestion-personal.webp" type="image/webp" sizes="(min-width: 992px) 33vw, 100vw" /><img src="/dev/img/home/app-gestion-personal.PNG" alt="App móvil de gestión de personal" class="w-100 h-100" width="700" height="467" loading="lazy" decoding="async" /></picture></div>
+            <div class="card-body p-4 d-flex flex-column">
+              
+              <p class="text-uppercase text-xs fw-bold text-dev mb-2">Móvil · iOS y Android</p>
+              <h3 class="h5 mb-2"><a href="/dev/proyectos/gestion-de-personal/" class="stretched-link">Gestión de personal</a></h3>
+              <p class="text-soft small mb-0">Incidencias del personal desde el celular.</p>
+            </div>
+          </div>
+        </div><div class="col-md-6 col-lg-4">
+          <div class="card card-dark h-100 card-link">
+            <div class="project-thumb"><picture><source srcset="/dev/img/home/app-gestion-nomina.webp" type="image/webp" sizes="(min-width: 992px) 33vw, 100vw" /><img src="/dev/img/home/app-gestion-nomina.PNG" alt="App de consulta de nómina" class="w-100 h-100" width="700" height="467" loading="lazy" decoding="async" /></picture></div>
+            <div class="card-body p-4 d-flex flex-column">
+              
+              <p class="text-uppercase text-xs fw-bold text-dev mb-2">Empresarial · RR. HH.</p>
+              <h3 class="h5 mb-2"><a href="/dev/proyectos/gestion-de-nominas/" class="stretched-link">Gestión de nóminas</a></h3>
+              <p class="text-soft small mb-0">Nómina, referidos, quizzes y puntos.</p>
+            </div>
+          </div>
+        </div><div class="col-md-6 col-lg-4">
+          <div class="card card-dark h-100 card-link">
+            <div class="project-thumb"><picture><source srcset="/dev/img/home/app-tienda-ropa.webp" type="image/webp" sizes="(min-width: 992px) 33vw, 100vw" /><img src="/dev/img/home/app-tienda-ropa.PNG" alt="App de comercio electrónico Akire Shop" class="w-100 h-100" width="700" height="467" loading="lazy" decoding="async" /></picture></div>
+            <div class="card-body p-4 d-flex flex-column">
+              
+              <p class="text-uppercase text-xs fw-bold text-dev mb-2">Ecommerce · Móvil</p>
+              <h3 class="h5 mb-2"><a href="/dev/proyectos/akire-shop/" class="stretched-link">Akire Shop</a></h3>
+              <p class="text-soft small mb-0">Tienda de moda con favoritos y notificaciones.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+  
+      <nav aria-label="También te puede interesar" class="related-links">
+        <p class="fw-semibold mb-2">También te puede interesar</p>
+        <ul class="list-inline mb-0"><li class="list-inline-item mb-2"><a class="btn btn-outline-dark btn-sm" href="/dev/servicios/software-a-medida/">Software a medida</a></li><li class="list-inline-item mb-2"><a class="btn btn-outline-dark btn-sm" href="/dev/proyectos/">Todos los proyectos</a></li><li class="list-inline-item mb-2"><a class="btn btn-outline-dark btn-sm" href="/dev/precios/">Precios</a></li></ul>
+      </nav>
+        </div>
+      </section>
+
+
+      <section class="cta-band cta-band--dev py-5 py-lg-6">
+        <div class="container">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-7">
+              <h2 class="h1 mb-2">¿Tienes una idea de app para tu nicho?</h2>
+              <p class="mb-0 opacity-75">Cuéntame tu proceso y te propongo una primera etapa con alcance, precio y fechas.</p>
+            </div>
+            <div class="col-lg-5 d-flex flex-wrap gap-2 justify-content-lg-end">
+              <a href="/dev/contacto/?msg=Hola%2C%20vi%20Mard3DCalc%20y%20quiero%20una%20herramienta%20para%20mi%20negocio.#cotizar" class="btn btn-dev btn-lg" data-track="cta_cotizar_click" data-cta-location="cta-final" data-servicio="software-a-medida"><i class="bi bi-chat-dots me-2" aria-hidden="true"></i>Pedir cotización</a>
+              
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row g-4 pb-4">
+          <div class="col-lg-4">
+            <a class="navbar-brand brand-lockup brand-lockup--light" href="/">
+          <img src="/assets/img/favicon.svg" width="36" height="36" alt="" />
+          <span class="d-flex flex-column">
+            <span class="brand-lockup__name">Mardxc</span>
+            <span class="brand-lockup__sub">Angel Medina Ferretiz</span>
+          </span>
+        </a>
+            <p class="small mt-3 mb-3">Desarrollador web freelance: sitios para negocios, landing pages, tiendas en línea y software a medida. Trabajo remoto para todo México desde San Luis Potosí.</p>
+            
+            <div class="d-flex gap-2">
+              <a href="https://www.instagram.com/mardxcx/" class="social-btn" target="_blank" rel="noopener" aria-label="Instagram @mardxcx"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+              <a href="https://www.facebook.com/mardxcCoding" class="social-btn" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+              <a href="https://www.linkedin.com/in/mardxc/" class="social-btn" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+              <a href="https://github.com/Mardxc" class="social-btn" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github" aria-hidden="true"></i></a>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg-2">
+            <p class="site-footer__title">Servicios</p>
+            <ul class="list-unstyled small lh-lg mb-0"><li><a href="/dev/servicios/">Todos los servicios</a></li><li><a href="/dev/servicios/sitios-web-para-negocios/">Sitios web para negocios</a></li><li><a href="/dev/servicios/landing-pages/">Landing pages</a></li><li><a href="/dev/servicios/tiendas-en-linea/">Tiendas en línea</a></li><li><a href="/dev/servicios/software-a-medida/">Software a medida</a></li></ul>
+          </div><div class="col-6 col-md-4 col-lg-2">
+            <p class="site-footer__title">Más</p>
+            <ul class="list-unstyled small lh-lg mb-0"><li><a href="/dev/proyectos/">Proyectos</a></li><li><a href="/dev/precios/">Precios</a></li><li><a href="/dev/sobre-mi/">Sobre mí</a></li><li><a href="/dev/blog/">Blog</a></li><li><a href="/dev/contacto/">Contacto</a></li></ul>
+          </div>
+          <div class="col-md-8 col-lg-4 ms-lg-auto">
+            <p class="site-footer__title">Ecosistema Mardxc</p>
+            <ul class="list-unstyled eco-list eco-list--dark mb-0">
+              <li><a href="/" style="--dot: var(--paper);">Mardxc<small>Marca personal</small></a></li>
+              <li><a href="/dev/" style="--dot: var(--dev);">Desarrollo<small>Sitios, apps y software a medida</small></a></li><li><a href="/3d/" style="--dot: var(--maker);">Taller 3D<small>Impresión 3D, DTF, sublimación y bordado</small></a></li><li><a href="https://getzynia.com/" style="--dot: #8e3b5a;" target="_blank" rel="noopener">Zynia <i class="bi bi-arrow-up-right" aria-hidden="true"></i><small>Agenda para barberías y salones</small></a></li><li><a href="https://mard3dcalc.web.app/" style="--dot: #167d8d;" target="_blank" rel="noopener">Mard3DCalc <i class="bi bi-arrow-up-right" aria-hidden="true"></i><small>Calculadora de costos de impresión 3D</small></a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="site-footer__bottom">
+          <span>&copy; 2026 Mardxc · Angel Medina Ferretiz</span>
+          <span>Hecho en San Luis Potosí, México</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+    <script src="/assets/js/site.min.js" defer></script>
+  </body>
+</html>

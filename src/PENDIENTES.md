@@ -5,7 +5,7 @@ funciona con un comportamiento seguro (CTA → formulario, precios → "se cotiz
 
 ## En config.js / contenido
 
-- **número de WhatsApp (los CTA llevan al formulario)** — 37 página(s): /404.html, /3d/ayuda/index.html, /3d/bordado/index.html, /3d/ciudad-fernandez/index.html, …
+- **número de WhatsApp (los CTA llevan al formulario)** — 39 página(s): /404.html, /3d/ayuda/index.html, /3d/bordado/index.html, /3d/ciudad-fernandez/index.html, …
 - **WhatsApp en footer (NAP)** — 22 página(s): /404.html, /3d/ayuda/index.html, /3d/bordado/index.html, /3d/ciudad-fernandez/index.html, …
 - **horario de atención** — 22 página(s): /404.html, /3d/ayuda/index.html, /3d/bordado/index.html, /3d/ciudad-fernandez/index.html, …
 - **mínimo de mayoreo de bordado (minimos.bordadoMayoreoPiezas)** — 1 página(s): /3d/bordado/index.html
@@ -39,9 +39,11 @@ funciona con un comportamiento seguro (CTA → formulario, precios → "se cotiz
 - **métrica de resultado del proyecto "Gestión de personal"** — 1 página(s): /dev/proyectos/gestion-de-personal/index.html
 - **stack tecnológico del proyecto "Gestión de personal"** — 1 página(s): /dev/proyectos/gestion-de-personal/index.html
 - **enlace al proyecto "Gestión de personal" en vivo o en tienda de apps** — 1 página(s): /dev/proyectos/gestion-de-personal/index.html
+- **métrica de resultado del proyecto "Mard3DCalc"** — 1 página(s): /dev/proyectos/mard3dcalc/index.html
 - **métrica de resultado del proyecto "Sistema de logística"** — 1 página(s): /dev/proyectos/sistema-de-logistica/index.html
 - **stack tecnológico del proyecto "Sistema de logística"** — 1 página(s): /dev/proyectos/sistema-de-logistica/index.html
 - **enlace al proyecto "Sistema de logística" en vivo o en tienda de apps** — 1 página(s): /dev/proyectos/sistema-de-logistica/index.html
+- **métrica de resultado del proyecto "Zynia"** — 1 página(s): /dev/proyectos/zynia/index.html
 - **trayectoria: años de experiencia, formación y clientes que autoricen ser mencionados** — 1 página(s): /dev/sobre-mi/index.html
 
 ## Tareas fuera del código

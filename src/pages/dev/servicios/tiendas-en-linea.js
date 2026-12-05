@@ -51,7 +51,7 @@ ${h.hero({
   image: "/dev/img/home/app-tienda-ropa.PNG",
   alt: "Pantallas de la app de comercio electrónico Akire Shop",
   badges: ["Catálogo y carrito", "Pagos en línea", "Panel de administración"],
-  ctas: `<a href="${h.url("contacto/")}?servicio=Tienda%20en%20l%C3%ADnea" class="btn btn-dev" data-track="cta_proyecto_click" data-cta-location="hero" data-servicio="tienda-en-linea">Cotizar mi tienda</a>${h.wa({ where: "hero", cls: "btn btn-outline-light", label: h.hasWa() ? "Escribir por WhatsApp" : "Mandar mensaje" })}`,
+  ctas: `<a href="${h.url("contacto/")}?servicio=Tienda%20en%20l%C3%ADnea" class="btn btn-dev" data-track="cta_proyecto_click" data-cta-location="hero" data-servicio="tienda-en-linea">Cotizar mi tienda</a>${h.wa({ where: "hero", cls: "btn btn-outline-dark", label: h.hasWa() ? "Escribir por WhatsApp" : "Mandar mensaje" })}`,
 })}
 
 ${h.section({

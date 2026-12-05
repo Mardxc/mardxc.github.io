@@ -23,7 +23,7 @@ ${h.hero({
   eyebrow: "Sobre mí",
   title: "Angel Medina Ferretiz, desarrollador web y de software freelance",
   lead: "Soy Mardxc (@mardxcx). Diseño y programo páginas web, aplicaciones móviles y sistemas a la medida para negocios de todo México, desde San Luis Potosí.",
-  ctas: `<a href="${h.url("contacto/")}" class="btn btn-dev" data-track="cta_proyecto_click" data-cta-location="hero">Platícame tu proyecto</a><a href="${h.url("proyectos/")}" class="btn btn-outline-light">Ver proyectos</a>`,
+  ctas: `<a href="${h.url("contacto/")}" class="btn btn-dev" data-track="cta_proyecto_click" data-cta-location="hero">Platícame tu proyecto</a><a href="${h.url("proyectos/")}" class="btn btn-outline-dark">Ver proyectos</a>`,
 })}
 
 ${h.section({
